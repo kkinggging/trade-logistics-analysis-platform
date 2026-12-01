@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-11-30T23:11:42.493Z",
+  "generated_at": "2026-12-01T15:56:43.781Z",
   "schedule": "全量每天 18:00；我的钢铁网快讯每天 08:10、09:00；潮汐早报与霍尔木兹专题每天 09:00（Asia/Shanghai）",
   "scheduler": "cron 或 launchd（由部署环境安装；本仓库不自动启动后台服务）",
   "sources": {
@@ -82,7 +82,7 @@
     "mysteel-fast-news": {
       "source_id": "mysteel-fast-news",
       "state": "fallback",
-      "attempted_at": "2026-11-30T23:09:48.785Z",
+      "attempted_at": "2026-12-01T15:55:31.563Z",
       "success_at": "2026-11-30T09:44:30.044Z",
       "snapshot_captured_at": "2026-11-30T09:44:29.957Z",
       "coverage_end": "2026-11-30",
