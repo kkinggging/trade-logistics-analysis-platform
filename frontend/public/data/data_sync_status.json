@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-02T21:26:30.935Z",
+  "generated_at": "2026-12-02T22:39:18.105Z",
   "schedule": "全量每天 18:00；我的钢铁网快讯每天 08:10、09:00；潮汐早报与霍尔木兹专题每天 09:00（Asia/Shanghai）",
   "scheduler": "cron 或 launchd（由部署环境安装；本仓库不自动启动后台服务）",
   "sources": {
@@ -82,7 +82,7 @@
     "mysteel-fast-news": {
       "source_id": "mysteel-fast-news",
       "state": "fallback",
-      "attempted_at": "2026-12-02T21:26:23.679Z",
+      "attempted_at": "2026-12-02T22:38:01.272Z",
       "success_at": "2026-12-02T07:37:10.150Z",
       "snapshot_captured_at": "2026-12-02T07:37:10.072Z",
       "coverage_end": "2026-12-02",
@@ -97,10 +97,10 @@
         "历史上的今天：未取得可验证的人物/事件结构化数据，未虚构内容；请检查 Kagi 历史批次页访问与解析状态"
       ],
       "history_status": "unavailable",
-      "attempted_at": "2026-12-02T07:35:57.771Z",
-      "success_at": "2026-12-02T07:37:13.216Z",
-      "snapshot_captured_at": "2026-12-02T07:37:10.176Z",
-      "coverage_end": "2026-12-01T06:42:28.000Z",
+      "attempted_at": "2026-12-02T22:38:01.272Z",
+      "success_at": "2026-12-02T22:39:18.105Z",
+      "snapshot_captured_at": "2026-12-02T22:39:13.383Z",
+      "coverage_end": "2026-12-02T07:30:23.000Z",
       "retry": {
         "attempts": 2,
         "timeoutMs": 180000,
