@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-04T01:56:11.230Z",
+  "generated_at": "2026-12-04T18:48:02.035Z",
   "schedule": "全量每天 18:00；我的钢铁网快讯每天 08:10、09:00；潮汐早报与霍尔木兹专题每天 09:00（Asia/Shanghai）",
   "scheduler": "cron 或 launchd（由部署环境安装；本仓库不自动启动后台服务）",
   "sources": {
@@ -9,10 +9,10 @@
       "state": "fresh",
       "quality_state": "complete",
       "quality_warnings": [],
-      "attempted_at": "2026-12-03T12:19:53.716Z",
-      "success_at": "2026-12-03T12:19:56.240Z",
-      "snapshot_captured_at": "2026-12-03T12:19:56.187Z",
-      "coverage_end": "2026-11-27",
+      "attempted_at": "2026-12-04T18:46:55.806Z",
+      "success_at": "2026-12-04T18:46:58.118Z",
+      "snapshot_captured_at": "2026-12-04T18:46:58.066Z",
+      "coverage_end": "2026-12-04",
       "retry": {
         "attempts": 2,
         "timeoutMs": 180000,
@@ -25,9 +25,9 @@
       "state": "fresh",
       "quality_state": "complete",
       "quality_warnings": [],
-      "attempted_at": "2026-12-03T12:19:53.716Z",
-      "success_at": "2026-12-03T12:20:12.758Z",
-      "snapshot_captured_at": "2026-12-03T12:20:12.666Z",
+      "attempted_at": "2026-12-04T18:46:55.806Z",
+      "success_at": "2026-12-04T18:47:12.580Z",
+      "snapshot_captured_at": "2026-12-04T18:47:12.488Z",
       "coverage_end": "2026-10",
       "retry": {
         "attempts": 2,
@@ -41,10 +41,10 @@
       "state": "fresh",
       "quality_state": "complete",
       "quality_warnings": [],
-      "attempted_at": "2026-12-03T12:19:53.716Z",
-      "success_at": "2026-12-03T12:20:16.845Z",
-      "snapshot_captured_at": "2026-12-03T12:20:16.827Z",
-      "coverage_end": "2026-12-01",
+      "attempted_at": "2026-12-04T18:46:55.806Z",
+      "success_at": "2026-12-04T18:47:15.147Z",
+      "snapshot_captured_at": "2026-12-04T18:47:15.129Z",
+      "coverage_end": "2026-12-03",
       "retry": {
         "attempts": 2,
         "timeoutMs": 180000,
@@ -55,7 +55,7 @@
     "taric-quota-dashboard-public": {
       "source_id": "taric-quota-dashboard-public",
       "state": "fallback",
-      "attempted_at": "2026-12-03T12:19:53.716Z",
+      "attempted_at": "2026-12-04T18:46:55.806Z",
       "success_at": "2026-09-23T14:44:35.500Z",
       "snapshot_captured_at": "2026-09-23T14:44:29.428Z",
       "coverage_end": "2026-09-09",
@@ -64,7 +64,7 @@
     "shipping-index-dashboard-public": {
       "source_id": "shipping-index-dashboard-public",
       "state": "fallback",
-      "attempted_at": "2026-12-03T12:19:53.716Z",
+      "attempted_at": "2026-12-04T18:46:55.806Z",
       "success_at": "2026-09-08T14:12:07.358Z",
       "snapshot_captured_at": "2026-09-08T14:12:07.286Z",
       "coverage_end": "2026-09-07",
@@ -73,7 +73,7 @@
     "trade-remedy-dashboard-public": {
       "source_id": "trade-remedy-dashboard-public",
       "state": "fallback",
-      "attempted_at": "2026-12-03T12:19:53.716Z",
+      "attempted_at": "2026-12-04T18:46:55.806Z",
       "success_at": "2026-09-08T14:12:13.320Z",
       "snapshot_captured_at": "2026-09-08T14:12:13.237Z",
       "coverage_end": "2026-09-04",
@@ -81,21 +81,12 @@
     },
     "mysteel-fast-news": {
       "source_id": "mysteel-fast-news",
-      "state": "fresh",
-      "quality_state": "partial",
-      "quality_warnings": [
-        "API 报告总量超过本次分页采集量；快照仅覆盖目标日期窗口，需按分类/地区拆分请求补全。"
-      ],
-      "attempted_at": "2026-12-04T01:56:02.129Z",
+      "state": "fallback",
+      "attempted_at": "2026-12-04T18:46:55.806Z",
       "success_at": "2026-12-04T01:56:06.618Z",
       "snapshot_captured_at": "2026-12-04T01:56:06.592Z",
       "coverage_end": "2026-12-04",
-      "retry": {
-        "attempts": 2,
-        "timeoutMs": 180000,
-        "baseDelayMs": 3000,
-        "maxDelayMs": 15000
-      }
+      "error": "本次抓取失败，继续使用上一次成功快照"
     },
     "tide-global-news": {
       "source_id": "tide-global-news",
@@ -106,10 +97,10 @@
         "历史上的今天：未取得可验证的人物/事件结构化数据，未虚构内容；请检查 Kagi 历史批次页访问与解析状态"
       ],
       "history_status": "unavailable",
-      "attempted_at": "2026-12-04T01:56:02.129Z",
-      "success_at": "2026-12-04T01:56:11.230Z",
-      "snapshot_captured_at": "2026-12-04T01:56:06.642Z",
-      "coverage_end": "2026-12-03T06:46:28.000Z",
+      "attempted_at": "2026-12-04T18:46:55.806Z",
+      "success_at": "2026-12-04T18:48:02.035Z",
+      "snapshot_captured_at": "2026-12-04T18:47:56.316Z",
+      "coverage_end": "2026-12-04T05:52:00.000Z",
       "retry": {
         "attempts": 2,
         "timeoutMs": 180000,
