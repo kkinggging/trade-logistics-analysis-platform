@@ -6,10 +6,10 @@
     "dashboard_url": "https://www.mysteel.com/fastcomment/#/",
     "api_url": "https://openapi.mysteel.com/without_sign/newsflash/flashnews/query_by_tags.htm",
     "taxonomy_url": "https://a.mysteelcdn.com/common/publish/newsflash/newsflash_column.json",
-    "captured_at": "2026-12-05T07:32:10.092Z",
+    "captured_at": "2026-12-05T08:56:20.457Z",
     "coverage_start": "2026-12-05",
     "coverage_end": "2026-12-05",
-    "latest_published_at": "2026-12-05T06:13:31.508Z",
+    "latest_published_at": "2026-12-05T08:25:48.701Z",
     "timezone": "Asia/Shanghai",
     "fetch_mode": "api",
     "request_params": {
@@ -23,17 +23,17 @@
         ]
       ]
     },
-    "raw_sha256": "613fa53b48054d13863f31310cf515b60a306ca9ccdb4629dfe6f16293ad642c",
+    "raw_sha256": "3a1b04c3403fab4b4d91aa5e2fdb48bbc760b4206c2ef72510499b82f26388e2",
     "taxonomy_sha256": "c98f5bfdacde3401c98ea8f43bac3ca63d35b569f6aad3e1fff2f39b58a0dbf3",
     "response_sha256": [
-      "90e4bcd7ee8af66f3fa26b1cbcaf791202203a7b077c929fc6d845e58ed23e39"
+      "24835215e898102db5105cdfed1846aa4394ebe4a1fe46dc5a6f002d20f3426d"
     ],
     "page_count": 1,
     "reported_total": 10000,
     "truncation_detected": true,
     "watermark": {
-      "publisher_time_ms": 1796451211508,
-      "id": "5029526"
+      "publisher_time_ms": 1796459148701,
+      "id": "5029528"
     },
     "retry": {
       "attempts": 3,
@@ -43,6 +43,103 @@
     }
   },
   "items": [
+    {
+      "news_id": "5029528",
+      "published_at": "2026-12-05T08:25:48.701Z",
+      "published_at_ms": 1796459148701,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月5日Mysteel调研国内43家原生铅冶炼企业样本，总涉及产能531.7万吨。2026年11月国内原生铅产量为27.33万吨（-2.48），环比减少8.32%，同比减少17.43%。预计2026年12月国内原生铅产量为27.43万吨（+0.1）。",
+      "content_html": "12月5日Mysteel调研国内43家原生铅冶炼企业样本，总涉及产能531.7万吨。2026年11月国内原生铅产量为27.33万吨（-2.48），环比减少8.32%，同比减少17.43%。预计2026年12月国内原生铅产量为27.43万吨（+0.1）。",
+      "raw_content": "12月5日Mysteel调研国内43家原生铅冶炼企业样本，总涉及产能531.7万吨。2026年11月国内原生铅产量为27.33万吨（-2.48），环比减少8.32%，同比减少17.43%。预计2026年12月国内原生铅产量为27.43万吨（+0.1）。",
+      "category": {
+        "id": 4,
+        "name": "4"
+      },
+      "section": {
+        "id": 4,
+        "name": "4"
+      },
+      "products": [
+        {
+          "id": "020301",
+          "name": "原生铅",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01030107",
+          "name": "济源"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 222557,
+      "relation_id": 7791462,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5029527",
+      "published_at": "2026-12-05T08:18:23.552Z",
+      "published_at_ms": 1796458703552,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月5日唐山迁安松汀钢铁普方坯资源下调10，执行2850含税出厂。（元/吨）",
+      "content_html": "12月5日唐山迁安松汀钢铁普方坯资源下调10，执行2850含税出厂。（元/吨）",
+      "raw_content": "12月5日唐山迁安松汀钢铁普方坯资源下调10，执行2850含税出厂。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "0307",
+          "name": "钢坯",
+          "source": "relationBreed"
+        },
+        {
+          "id": "方坯",
+          "name": "方坯",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010403",
+          "name": "河北"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221259,
+      "relation_id": 7791461,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
     {
       "news_id": "5029526",
       "published_at": "2026-12-05T06:13:31.508Z",
@@ -3604,12 +3701,12 @@
   ],
   "quality": {
     "raw_count": 100,
-    "accepted_count": 55,
-    "rejected_count": 45,
+    "accepted_count": 57,
+    "rejected_count": 43,
     "deduped_count": 0,
-    "missing_source_link_count": 44,
+    "missing_source_link_count": 46,
     "missing_product_count": 1,
-    "malformed_content_count": 45,
+    "malformed_content_count": 43,
     "duplicate_group_count": 0,
     "warnings": [
       "API 报告总量超过本次分页采集量；快照仅覆盖目标日期窗口，需按分类/地区拆分请求补全。"
