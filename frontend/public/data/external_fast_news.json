@@ -6,7 +6,7 @@
     "dashboard_url": "https://www.mysteel.com/fastcomment/#/",
     "api_url": "https://openapi.mysteel.com/without_sign/newsflash/flashnews/query_by_tags.htm",
     "taxonomy_url": "https://a.mysteelcdn.com/common/publish/newsflash/newsflash_column.json",
-    "captured_at": "2026-12-10T14:19:40.261Z",
+    "captured_at": "2026-12-10T15:15:02.982Z",
     "coverage_start": "2026-12-10",
     "coverage_end": "2026-12-10",
     "latest_published_at": "2026-12-10T14:17:28.971Z",
@@ -23,17 +23,17 @@
         ]
       ]
     },
-    "raw_sha256": "230035ffc81d096d1674a9c6b65623eca9832adca490d0dfec403451784353a2",
+    "raw_sha256": "11e14ea4f2202e591f0881178763f0a14e2f128071a6882b540dc61df3cd1b26",
     "taxonomy_sha256": "c98f5bfdacde3401c98ea8f43bac3ca63d35b569f6aad3e1fff2f39b58a0dbf3",
     "response_sha256": [
       "cc2f69977cf5dfdaebb376b363e6ff452738923bff8f17a85f808215e0ceacb1",
       "a9f95da9c87c49c67e0e04b34c8f343250b3575316598dbb4297bd05ddf95fd1",
       "dcb2418dc0e8174f78b5866c9b724fd85315e48c482b3fc4f4ecdd58cac0d9ff",
       "7fdf02d0191c57e5085668ccf544b58dbdbd8ffc566ce8941abb2eb23d94b0e0",
-      "a635f35c88afc31960c7b603bf1efd7b1fc2ced4851ad4f23a09643a3b48acd3",
-      "67223db0f1a52cc98bbd0e24348c7669416ecd3a283baaf444b6eeac0ff0d63f",
+      "d3c29ecefda981e29b3143b4803d6ca64fbe6dbe404a0e9e958876bdc97904c7",
+      "97e782dad5fcb8fe9dfb2107a8b49ccd179c1be307b65658c517bbe9dcbfc924",
       "021aaa4f3d12a5cbc174e105acbb42648f1d2d790778214cc4758245440481b6",
-      "1de6243825fe1d518fd2ac8c310116138716bd9b01c099c285aecd6e47c6033f",
+      "04fab63c99e0bb1fde28b49c84f29e583f70725ee24867d00b15dcf4dbc98f06",
       "542d843648fb2729a80ab469e81ac5e82053b929465460eac4ecfe7807099a05",
       "f160021d80797746ebb97dd4af275d3cdaec4737fa1731c46476e3765a3cb28e",
       "fcd9977fa1e5c8e5cc37af6902364a5495beb6331156d0ff705afae404c67966",
@@ -26197,13 +26197,13 @@
       },
       "products": [
         {
-          "id": "010220",
-          "name": "金属制品",
+          "id": "01022002",
+          "name": "钢绞线",
           "source": "relationBreed"
         },
         {
-          "id": "01022002",
-          "name": "钢绞线",
+          "id": "010220",
+          "name": "金属制品",
           "source": "relationBreed"
         }
       ],
@@ -30507,13 +30507,13 @@
           "source": "relationBreed"
         },
         {
-          "id": "01010601",
-          "name": "取向硅钢",
+          "id": "01010602",
+          "name": "无取向硅钢",
           "source": "relationBreed"
         },
         {
-          "id": "01010602",
-          "name": "无取向硅钢",
+          "id": "01010601",
+          "name": "取向硅钢",
           "source": "relationBreed"
         },
         {
