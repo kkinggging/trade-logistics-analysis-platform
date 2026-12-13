@@ -6,15 +6,15 @@
     "dashboard_url": "https://www.mysteel.com/fastcomment/#/",
     "api_url": "https://openapi.mysteel.com/without_sign/newsflash/flashnews/query_by_tags.htm",
     "taxonomy_url": "https://a.mysteelcdn.com/common/publish/newsflash/newsflash_column.json",
-    "captured_at": "2026-12-12T15:31:38.621Z",
-    "coverage_start": "2026-12-12",
-    "coverage_end": "2026-12-12",
-    "latest_published_at": "2026-12-12T13:06:20.289Z",
+    "captured_at": "2026-12-13T01:51:55.163Z",
+    "coverage_start": "2026-12-13",
+    "coverage_end": "2026-12-13",
+    "latest_published_at": "2026-12-13T01:50:48.993Z",
     "timezone": "Asia/Shanghai",
     "fetch_mode": "api",
     "request_params": {
       "pageSize": 100,
-      "target_date": "2026-12-12",
+      "target_date": "2026-12-13",
       "columnIds": [
         [
           2,
@@ -23,17 +23,17 @@
         ]
       ]
     },
-    "raw_sha256": "5fff9759288abf9a7063c0d09261a2ed4021ceea381ab33a1a9ba56a75c967d3",
+    "raw_sha256": "5510ff2e22c9fc0be7e38d478c60a27e2c0b53788883d405f5ea05a7e12b25cc",
     "taxonomy_sha256": "c98f5bfdacde3401c98ea8f43bac3ca63d35b569f6aad3e1fff2f39b58a0dbf3",
     "response_sha256": [
-      "52d374ec7f19dd1998642bbb16ca425fabb365db82f696afc814db3e024f14e3"
+      "49997fc8821afb94d23250fe8e61ed602f16c6f09f33afd28e77df1169bf8be5"
     ],
     "page_count": 1,
     "reported_total": 10000,
     "truncation_detected": true,
     "watermark": {
-      "publisher_time_ms": 1797080780289,
-      "id": "5044676"
+      "publisher_time_ms": 1797126648993,
+      "id": "5044692"
     },
     "retry": {
       "attempts": 3,
@@ -44,13 +44,114 @@
   },
   "items": [
     {
-      "news_id": "5044676",
-      "published_at": "2026-12-12T13:06:20.289Z",
-      "published_at_ms": 1797080780289,
+      "news_id": "5044692",
+      "published_at": "2026-12-13T01:50:48.993Z",
+      "published_at_ms": 1797126648993,
       "timezone": "Asia/Shanghai",
-      "content_text": "宇树科技宣布开源机器人技能框架Unitree RobotSkills，支持R1-A7-D等机器人在开放、复杂的现实环境中完全自主完成多种任务。",
-      "content_html": "宇树科技宣布开源机器人技能框架Unitree RobotSkills，支持R1-A7-D等机器人在开放、复杂的现实环境中完全自主完成多种任务。",
-      "raw_content": "宇树科技宣布开源机器人技能框架Unitree RobotSkills，支持R1-A7-D等机器人在开放、复杂的现实环境中完全自主完成多种任务。",
+      "content_text": "12月12日，在2026昇腾开源软件大会上，华为副总裁、计算产品线总裁张熙伟表示，昇腾将加速原生创新，提升软件生态易用性，支撑下一代10T级模型预训练。",
+      "content_html": "12月12日，在2026昇腾开源软件大会上，华为副总裁、计算产品线总裁张熙伟表示，昇腾将加速原生创新，提升软件生态易用性，支撑下一代10T级模型预训练。",
+      "raw_content": "12月12日，在2026昇腾开源软件大会上，华为副总裁、计算产品线总裁张熙伟表示，昇腾将加速原生创新，提升软件生态易用性，支撑下一代10T级模型预训练。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": "http://news.mysteel.com/a/26121309/568480DD0E8D9A90.html",
+      "in_article_url": "http://news.mysteel.com/a/26121309/568480DD0E8D9A90.html",
+      "out_article_url": null,
+      "in_article_title": "华为计算产品线总裁张熙伟：将加速原生创新，支撑下一代10T级模型预训练",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46669893,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5044691",
+      "published_at": "2026-12-13T01:48:51.736Z",
+      "published_at_ms": 1797126531736,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月12日，长三角（昆山）娄江供应链综合提升项目、苏州柏庐农产品城郊大仓项目及昆山高新区明星路新建工程同步开工。3个项目总投资超21亿元。",
+      "content_html": "12月12日，长三角（昆山）娄江供应链综合提升项目、苏州柏庐农产品城郊大仓项目及昆山高新区明星路新建工程同步开工。3个项目总投资超21亿元。",
+      "raw_content": "12月12日，长三角（昆山）娄江供应链综合提升项目、苏州柏庐农产品城郊大仓项目及昆山高新区明星路新建工程同步开工。3个项目总投资超21亿元。",
+      "category": {
+        "id": 13,
+        "name": "13"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": "http://news.mysteel.com/a/26121309/036D48A12D3D7EE3.html",
+      "in_article_url": "http://news.mysteel.com/a/26121309/036D48A12D3D7EE3.html",
+      "out_article_url": null,
+      "in_article_title": "总投资超21亿元！昆山三个项目同步开工",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46669892,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5044690",
+      "published_at": "2026-12-13T01:46:06.193Z",
+      "published_at_ms": 1797126366193,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达中央经济工作会议精神。会议强调，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。措施包括发行超长期特别国债支持“两重”、“两新”，安排地方政府专项债券用于项目建设及化债等。",
+      "content_html": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达中央经济工作会议精神。会议强调，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。措施包括发行超长期特别国债支持“两重”、“两新”，安排地方政府专项债券用于项目建设及化债等。",
+      "raw_content": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达中央经济工作会议精神。会议强调，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。措施包括发行超长期特别国债支持“两重”、“两新”，安排地方政府专项债券用于项目建设及化债等。",
+      "category": {
+        "id": 1,
+        "name": "1"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121309/68F5C7DBA8E17437.html",
+      "out_article_url": null,
+      "in_article_title": "财政部：明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46669889,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5044689",
+      "published_at": "2026-12-13T01:41:11.905Z",
+      "published_at_ms": 1797126071905,
+      "timezone": "Asia/Shanghai",
+      "content_text": "CES 2027将于明年1月在拉斯维加斯举办，展览面积增至26.7万平方米，核心主线转向物理AI与人形机器人落地。三星、LG将发布自研双足机器人，宇树科技、智元机器人等中国企业也将参展。",
+      "content_html": "CES 2027将于明年1月在拉斯维加斯举办，展览面积增至26.7万平方米，核心主线转向物理AI与人形机器人落地。三星、LG将发布自研双足机器人，宇树科技、智元机器人等中国企业也将参展。",
+      "raw_content": "CES 2027将于明年1月在拉斯维加斯举办，展览面积增至26.7万平方米，核心主线转向物理AI与人形机器人落地。三星、LG将发布自研双足机器人，宇树科技、智元机器人等中国企业也将参展。",
       "category": {
         "id": 18,
         "name": "18"
@@ -63,14 +164,14 @@
       "regions": [],
       "source_name": "财联社",
       "source_url": null,
-      "in_article_url": "//news.mysteel.com/a/26121220/FC5F837D5E477924.html",
+      "in_article_url": "//news.mysteel.com/a/26121309/34BBA31FD08D8A73.html",
       "out_article_url": null,
-      "in_article_title": "宇树开源机器人技能框架Unitree RobotSkills",
+      "in_article_title": "物理AI站上主舞台！CES 2027机器人展区扩容，三星、宇树等将亮相",
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 1,
       "publisher_id": 216274,
-      "relation_id": 46669826,
+      "relation_id": 46669859,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "unmapped",
@@ -79,396 +180,51 @@
       ]
     },
     {
-      "news_id": "5044675",
-      "published_at": "2026-12-12T12:17:48.529Z",
-      "published_at_ms": 1797077868529,
+      "news_id": "5044688",
+      "published_at": "2026-12-13T01:33:22.540Z",
+      "published_at_ms": 1797125602540,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月12日本钢2027年1月政策：镀锌价格持平、冷硬价格持平、酸洗价格持平、硅钢价格持平，不含税。",
-      "content_html": "12月12日本钢2027年1月政策：镀锌价格持平、冷硬价格持平、酸洗价格持平、硅钢价格持平，不含税。",
-      "raw_content": "12月12日本钢2027年1月政策：镀锌价格持平、冷硬价格持平、酸洗价格持平、硅钢价格持平，不含税。",
+      "content_text": "12月12日，2026年粤澳合作联席会议在横琴粤澳深度合作区召开。未来双方将锚定大湾区“一点两地”战略定位，推动高质量建设大湾区和横琴粤澳深度合作区，促进粤澳合作迈向更高水平、更深层次、更宽领域的新阶段。",
+      "content_html": "12月12日，2026年粤澳合作联席会议在横琴粤澳深度合作区召开。未来双方将锚定大湾区“一点两地”战略定位，推动高质量建设大湾区和横琴粤澳深度合作区，促进粤澳合作迈向更高水平、更深层次、更宽领域的新阶段。",
+      "raw_content": "12月12日，2026年粤澳合作联席会议在横琴粤澳深度合作区召开。未来双方将锚定大湾区“一点两地”战略定位，推动高质量建设大湾区和横琴粤澳深度合作区，促进粤澳合作迈向更高水平、更深层次、更宽领域的新阶段。",
       "category": {
-        "id": 2,
-        "name": "2"
+        "id": 1,
+        "name": "1"
       },
       "section": {
-        "id": 7,
-        "name": "7"
+        "id": 8,
+        "name": "8"
       },
-      "products": [
-        {
-          "id": "010105",
-          "name": "涂镀板卷",
-          "source": "relationBreed"
-        },
-        {
-          "id": "硅钢",
-          "name": "硅钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "冷轧硬卷",
-          "name": "冷轧硬卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "镀锌板卷",
-          "name": "镀锌板卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "热轧酸洗板卷",
-          "name": "热轧酸洗板卷",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010501",
-          "name": "辽宁"
-        }
-      ],
-      "source_name": null,
+      "products": [],
+      "regions": [],
+      "source_name": "新华财经",
       "source_url": null,
-      "in_article_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121309/1F94C3B0AF8FA2E4.html",
       "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 200428,
-      "relation_id": 7807329,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044674",
-      "published_at": "2026-12-12T12:17:31.123Z",
-      "published_at_ms": 1797077851123,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日本钢2027年1月热轧板卷：价格平，基价见价格表。",
-      "content_html": "12月12日本钢2027年1月热轧板卷：价格平，基价见价格表。",
-      "raw_content": "12月12日本钢2027年1月热轧板卷：价格平，基价见价格表。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010104",
-          "name": "冷轧",
-          "source": "relationBreed"
-        },
-        {
-          "id": "热轧板卷",
-          "name": "热轧板卷",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010501",
-          "name": "辽宁"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 200428,
-      "relation_id": 7807328,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044673",
-      "published_at": "2026-12-12T12:17:10.165Z",
-      "published_at_ms": 1797077830165,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日鞍钢2027年1月调价：镀锌价格持平，镀铝锌价格持平 ，酸洗价格持平 ，不含税。",
-      "content_html": "12月12日鞍钢2027年1月调价：镀锌价格持平，镀铝锌价格持平 ，酸洗价格持平 ，不含税。",
-      "raw_content": "12月12日鞍钢2027年1月调价：镀锌价格持平，镀铝锌价格持平 ，酸洗价格持平 ，不含税。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010105",
-          "name": "涂镀板卷",
-          "source": "relationBreed"
-        },
-        {
-          "id": "镀锌板卷",
-          "name": "镀锌板卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "镀铝锌板卷",
-          "name": "镀铝锌板卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "热轧酸洗板卷",
-          "name": "热轧酸洗板卷",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010501",
-          "name": "辽宁"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 200428,
-      "relation_id": 7807327,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044672",
-      "published_at": "2026-12-12T12:16:39.701Z",
-      "published_at_ms": 1797077799701,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日鞍钢2027年1月热轧价格平，冷轧价格持平，不含税。",
-      "content_html": "12月12日鞍钢2027年1月热轧价格平，冷轧价格持平，不含税。",
-      "raw_content": "12月12日鞍钢2027年1月热轧价格平，冷轧价格持平，不含税。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010104",
-          "name": "冷轧",
-          "source": "relationBreed"
-        },
-        {
-          "id": "热轧板卷",
-          "name": "热轧板卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "冷轧板卷",
-          "name": "冷轧板卷",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010501",
-          "name": "辽宁"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 200428,
-      "relation_id": 7807326,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044671",
-      "published_at": "2026-12-12T12:16:09.722Z",
-      "published_at_ms": 1797077769722,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日鞍钢中板2027年1月价格持平。",
-      "content_html": "12月12日鞍钢中板2027年1月价格持平。",
-      "raw_content": "12月12日鞍钢中板2027年1月价格持平。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010102",
-          "name": "中板",
-          "source": "relationBreed"
-        },
-        {
-          "id": "中厚板",
-          "name": "中厚板",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010501",
-          "name": "辽宁"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 200428,
-      "relation_id": 7807325,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044670",
-      "published_at": "2026-12-12T12:15:07.035Z",
-      "published_at_ms": 1797077707035,
-      "timezone": "Asia/Shanghai",
-      "content_text": "鞍钢、本钢、凌钢公布2027年1月价格政策。三家钢企热轧、冷轧、螺纹钢等主流品种均持稳，仅线材统一上调50元/吨。鞍钢高强线及本钢电镀锌、特钢等亦维持平盘，合金加价详见各自价格表。",
-      "content_html": "鞍钢、本钢、凌钢公布2027年1月价格政策。三家钢企热轧、冷轧、螺纹钢等主流品种均持稳，仅线材统一上调50元/吨。鞍钢高强线及本钢电镀锌、特钢等亦维持平盘，合金加价详见各自价格表。",
-      "raw_content": "鞍钢、本钢、凌钢公布2027年1月价格政策。三家钢企热轧、冷轧、螺纹钢等主流品种均持稳，仅线材统一上调50元/吨。鞍钢高强线及本钢电镀锌、特钢等亦维持平盘，合金加价详见各自价格表。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "01010101",
-          "name": "螺纹钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010102",
-          "name": "线材",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010204",
-          "name": "中厚板",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010304",
-          "name": "热轧酸洗卷",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010402",
-          "name": "冷轧硬卷",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010501",
-          "name": "镀锌板卷",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010504",
-          "name": "镀铝锌板卷",
-          "source": "relationBreed"
-        },
-        {
-          "id": "010106",
-          "name": "硅钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "热轧板卷",
-          "name": "热轧板卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "冷轧板卷",
-          "name": "冷轧板卷",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "0105",
-          "name": "东北"
-        },
-        {
-          "id": "010501",
-          "name": "辽宁"
-        }
-      ],
-      "source_name": "鞍钢股份",
-      "source_url": null,
-      "in_article_url": "//factory.mysteel.com/a/26121220/029A6E38707D3B88.html",
-      "out_article_url": null,
-      "in_article_title": "鞍钢、本钢、凌钢2027年1月份产品价格政策调整信息",
+      "in_article_title": "粤澳召开合作联席会议，共商“十五五”时期重点领域合作",
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 1,
-      "publisher_id": 200428,
-      "relation_id": 46669825,
+      "publisher_id": 216274,
+      "relation_id": 46669874,
       "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
       "quality_flags": [
         "source_link_missing"
       ]
     },
     {
-      "news_id": "5044669",
-      "published_at": "2026-12-12T12:06:46.100Z",
-      "published_at_ms": 1797077206100,
+      "news_id": "5044687",
+      "published_at": "2026-12-13T01:29:13.926Z",
+      "published_at_ms": 1797125353926,
       "timezone": "Asia/Shanghai",
-      "content_text": "第十六届珠海航展首设商业航天馆，商业航天企业走向台前。火箭企业主力展品多为可重复使用型号，箭元科技、深蓝航天、快舟航天及东方空间等多款新箭计划于2026年底至2027年首飞或实现商业化发射。太空交通管理和在轨保险成为新业务方向。",
-      "content_html": "第十六届珠海航展首设商业航天馆，商业航天企业走向台前。火箭企业主力展品多为可重复使用型号，箭元科技、深蓝航天、快舟航天及东方空间等多款新箭计划于2026年底至2027年首飞或实现商业化发射。太空交通管理和在轨保险成为新业务方向。",
-      "raw_content": "第十六届珠海航展首设商业航天馆，商业航天企业走向台前。火箭企业主力展品多为可重复使用型号，箭元科技、深蓝航天、快舟航天及东方空间等多款新箭计划于2026年底至2027年首飞或实现商业化发射。太空交通管理和在轨保险成为新业务方向。",
+      "content_text": "当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，为大部分联邦政府机构提供资金至2027年3月19日。",
+      "content_html": "当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，为大部分联邦政府机构提供资金至2027年3月19日。",
+      "raw_content": "当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，为大部分联邦政府机构提供资金至2027年3月19日。",
       "category": {
-        "id": 18,
-        "name": "18"
+        "id": 1,
+        "name": "1"
       },
       "section": {
         "id": 8,
@@ -478,14 +234,14 @@
       "regions": [],
       "source_name": "财联社",
       "source_url": null,
-      "in_article_url": "//news.mysteel.com/a/26121118/0403B4B56224375C.html",
+      "in_article_url": "//news.mysteel.com/a/26121309/3BDF04D9219A0DA6.html",
       "out_article_url": null,
-      "in_article_title": "珠海航展首设商业航天馆：可复用火箭集体押注2027，太空交通管理成了新生意",
+      "in_article_title": "特朗普签署短期拨款法案，避免美国政府停摆",
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 1,
       "publisher_id": 216274,
-      "relation_id": 46669495,
+      "relation_id": 46669869,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "unmapped",
@@ -494,247 +250,48 @@
       ]
     },
     {
-      "news_id": "5044668",
-      "published_at": "2026-12-12T09:31:46.578Z",
-      "published_at_ms": 1797067906578,
+      "news_id": "5044686",
+      "published_at": "2026-12-13T01:25:46.471Z",
+      "published_at_ms": 1797125146471,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月12日蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平，12月份均价82.0元/吨。杭吉-满都拉口岸短盘运费价格指数报70.0元/吨，较上一通关日持平，12月份均价70.0元/吨。",
-      "content_html": "12月12日蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平，12月份均价82.0元/吨。杭吉-满都拉口岸短盘运费价格指数报70.0元/吨，较上一通关日持平，12月份均价70.0元/吨。",
-      "raw_content": "12月12日蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平，12月份均价82.0元/吨。杭吉-满都拉口岸短盘运费价格指数报70.0元/吨，较上一通关日持平，12月份均价70.0元/吨。",
+      "content_text": "今年前11个月，西部陆海新通道沿线“13+2”省区市经通道进出口9675.3亿元，同比增长11.5%，创历史同期新高。大宗商品等成为带动我国西部地区外贸高质量发展的主要力量。",
+      "content_html": "今年前11个月，西部陆海新通道沿线“13+2”省区市经通道进出口9675.3亿元，同比增长11.5%，创历史同期新高。大宗商品等成为带动我国西部地区外贸高质量发展的主要力量。",
+      "raw_content": "今年前11个月，西部陆海新通道沿线“13+2”省区市经通道进出口9675.3亿元，同比增长11.5%，创历史同期新高。大宗商品等成为带动我国西部地区外贸高质量发展的主要力量。",
       "category": {
-        "id": 12,
-        "name": "12"
+        "id": 1,
+        "name": "1"
       },
       "section": {
-        "id": 6,
-        "name": "6"
+        "id": 8,
+        "name": "8"
       },
-      "products": [
-        {
-          "id": "0502",
-          "name": "煤炭",
-          "source": "relationBreed"
-        },
-        {
-          "id": "进口煤",
-          "name": "进口煤",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "02",
-          "name": "国外"
-        }
-      ],
-      "source_name": null,
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
       "source_url": null,
-      "in_article_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121309/74CA24B6F34077E5.html",
       "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 221633,
-      "relation_id": 7807324,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044667",
-      "published_at": "2026-12-12T09:12:26.480Z",
-      "published_at_ms": 1797066746480,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山迁安普方坯资源出厂含税稳，报2810。（元/吨）",
-      "content_html": "12月12日唐山迁安普方坯资源出厂含税稳，报2810。（元/吨）",
-      "raw_content": "12月12日唐山迁安普方坯资源出厂含税稳，报2810。（元/吨）",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "0307",
-          "name": "钢坯",
-          "source": "relationBreed"
-        },
-        {
-          "id": "方坯",
-          "name": "方坯",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010403",
-          "name": "河北"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807323,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044666",
-      "published_at": "2026-12-12T08:29:45.720Z",
-      "published_at_ms": 1797064185720,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日宏兴废钢执行价格：模具钢2250钢板料2200-2250优重一2210优重二2190重A2170重B2130重C2090马蹄铁2170-2210矽钢片-2160钢筋切粒2220-2250钢筋压块2190；大钢刨2070-2080小钢刨2010-2030普销一级1880-1940普销二级1700-1850不含税。",
-      "content_html": "12月12日宏兴废钢执行价格：模具钢2250钢板料2200-2250优重一2210优重二2190重A2170重B2130重C2090马蹄铁2170-2210矽钢片-2160钢筋切粒2220-2250钢筋压块2190；大钢刨2070-2080小钢刨2010-2030普销一级1880-1940普销二级1700-1850不含税。",
-      "raw_content": "12月12日宏兴废钢执行价格：模具钢2250钢板料2200-2250优重一2210优重二2190重A2170重B2130重C2090马蹄铁2170-2210矽钢片-2160钢筋切粒2220-2250钢筋压块2190；大钢刨2070-2080小钢刨2010-2030普销一级1880-1940普销二级1700-1850不含税。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 9,
-        "name": "9"
-      },
-      "products": [
-        {
-          "id": "0306",
-          "name": "废钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "模具钢",
-          "name": "模具钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢板料",
-          "name": "钢板料",
-          "source": "breedTag"
-        },
-        {
-          "id": "小废",
-          "name": "小废",
-          "source": "breedTag"
-        },
-        {
-          "id": "合金废钢",
-          "name": "合金废钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢筋压块",
-          "name": "钢筋压块",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢筋切粒",
-          "name": "钢筋切粒",
-          "source": "breedTag"
-        },
-        {
-          "id": "废钢刨花",
-          "name": "废钢刨花",
-          "source": "breedTag"
-        },
-        {
-          "id": "再生金属",
-          "name": "再生金属",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01040303",
-          "name": "秦皇岛"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 220615,
-      "relation_id": 7807322,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044665",
-      "published_at": "2026-12-12T07:57:42.694Z",
-      "published_at_ms": 1797062262694,
-      "timezone": "Asia/Shanghai",
-      "content_text": "2026年12月10日至12日，正大制管集团在云南丽江举办2026年会盛典。集团董事长兼总裁张洪顺发表致辞，强调以精“制”为核心竞争力，推进卓越绩效与精益管理。集团经营副总裁白章社作经营复盘及2027营销战略规划报告。中国钢结构协会冷弯型钢分会主任委员韩飞、上海钢联电子商务股份有限公司董事长朱军红等嘉宾出席。会议旨在总结过往，凝聚合作伙伴力量，共同迈向高质量发展新征程。",
-      "content_html": "2026年12月10日至12日，正大制管集团在云南丽江举办2026年会盛典。集团董事长兼总裁张洪顺发表致辞，强调以精“制”为核心竞争力，推进卓越绩效与精益管理。集团经营副总裁白章社作经营复盘及2027营销战略规划报告。中国钢结构协会冷弯型钢分会主任委员韩飞、上海钢联电子商务股份有限公司董事长朱军红等嘉宾出席。会议旨在总结过往，凝聚合作伙伴力量，共同迈向高质量发展新征程。",
-      "raw_content": "2026年12月10日至12日，正大制管集团在云南丽江举办2026年会盛典。集团董事长兼总裁张洪顺发表致辞，强调以精“制”为核心竞争力，推进卓越绩效与精益管理。集团经营副总裁白章社作经营复盘及2027营销战略规划报告。中国钢结构协会冷弯型钢分会主任委员韩飞、上海钢联电子商务股份有限公司董事长朱军红等嘉宾出席。会议旨在总结过往，凝聚合作伙伴力量，共同迈向高质量发展新征程。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 4,
-        "name": "4"
-      },
-      "products": [
-        {
-          "id": "010109",
-          "name": "钢管",
-          "source": "relationBreed"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01",
-          "name": "国内"
-        }
-      ],
-      "source_name": "我的钢铁网(Mysteel)",
-      "source_url": null,
-      "in_article_url": "//gg.mysteel.com/a/26121215/ADD18A42432B98B8.html",
-      "out_article_url": null,
-      "in_article_title": "驭变·决战新程｜正大制管2026年会盛典于云南丽江圆满落幕",
+      "in_article_title": "1-11月经西部陆海新通道进出口创历史新高，大宗商品等成主要力量",
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 1,
-      "publisher_id": 213726,
-      "relation_id": 46669814,
+      "publisher_id": 216274,
+      "relation_id": 46669863,
       "ai_flag": 0,
       "platform_product_line": null,
-      "mapping_status": "ambiguous",
+      "mapping_status": "unmapped",
       "quality_flags": [
         "source_link_missing"
       ]
     },
     {
-      "news_id": "5044664",
-      "published_at": "2026-12-12T07:30:22.052Z",
-      "published_at_ms": 1797060622052,
+      "news_id": "5044685",
+      "published_at": "2026-12-13T01:22:26.791Z",
+      "published_at_ms": 1797124946791,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山迁安松汀钢铁普方坯资源稳，执行2810含税出厂。（元/吨）",
-      "content_html": "12月12日唐山迁安松汀钢铁普方坯资源稳，执行2810含税出厂。（元/吨）",
-      "raw_content": "12月12日唐山迁安松汀钢铁普方坯资源稳，执行2810含税出厂。（元/吨）",
+      "content_text": "12月13日唐山槽钢主流市场价格持稳：5#3190，6.3#3160，8-20#3130-3180，22-30#3190-3240，32#3340。（元/吨)",
+      "content_html": "12月13日唐山槽钢主流市场价格持稳：5#3190，6.3#3160，8-20#3130-3180，22-30#3190-3240，32#3340。（元/吨)",
+      "raw_content": "12月13日唐山槽钢主流市场价格持稳：5#3190，6.3#3160，8-20#3130-3180，22-30#3190-3240，32#3340。（元/吨)",
       "category": {
         "id": 2,
         "name": "2"
@@ -745,13 +302,13 @@
       },
       "products": [
         {
-          "id": "0307",
-          "name": "钢坯",
+          "id": "010107",
+          "name": "型钢",
           "source": "relationBreed"
         },
         {
-          "id": "方坯",
-          "name": "方坯",
+          "id": "槽钢",
+          "name": "槽钢",
           "source": "breedTag"
         }
       ],
@@ -769,8 +326,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807321,
+      "publisher_id": 221317,
+      "relation_id": 7807336,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -779,13 +336,13 @@
       ]
     },
     {
-      "news_id": "5044663",
-      "published_at": "2026-12-12T04:06:46.382Z",
-      "published_at_ms": 1797048406382,
+      "news_id": "5044684",
+      "published_at": "2026-12-13T01:06:35.530Z",
+      "published_at_ms": 1797123995530,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月12日赤峰建支管业废钢采购价格12点部分下调20执行：机铁2450-2550，暖气片破碎料2430-2530，冲豆合格料2800-2830，剪切合格料2710-2800，废钢新板料2690，废钢旧板料2530-2650，边丝压块2630-2660吨，钢筋头2690-2750，含税。",
-      "content_html": "12月12日赤峰建支管业废钢采购价格12点部分下调20执行：机铁2450-2550，暖气片破碎料2430-2530，冲豆合格料2800-2830，剪切合格料2710-2800，废钢新板料2690，废钢旧板料2530-2650，边丝压块2630-2660吨，钢筋头2690-2750，含税。",
-      "raw_content": "12月12日赤峰建支管业废钢采购价格12点部分下调20执行：机铁2450-2550，暖气片破碎料2430-2530，冲豆合格料2800-2830，剪切合格料2710-2800，废钢新板料2690，废钢旧板料2530-2650，边丝压块2630-2660吨，钢筋头2690-2750，含税。",
+      "content_text": "磐金钢管将于2026年12月14日上午8:00起，热轧管上调30元/吨、冷拔管上调30元/吨、管线管上调30元/吨、大无缝上调30元/吨、高端专用管上调30元/吨。调整后：热轧管108*4.5mm报4180、管线管L245N/BN材质（钢级）加价110、37Mn5/J55 114.3*6.35报4290、冷拔管基价报4420。以上价格过磅含税。（元/吨）",
+      "content_html": "磐金钢管将于2026年12月14日上午8:00起，热轧管上调30元/吨、冷拔管上调30元/吨、管线管上调30元/吨、大无缝上调30元/吨、高端专用管上调30元/吨。调整后：热轧管108*4.5mm报4180、管线管L245N/BN材质（钢级）加价110、37Mn5/J55 114.3*6.35报4290、冷拔管基价报4420。以上价格过磅含税。（元/吨）",
+      "raw_content": "磐金钢管将于2026年12月14日上午8:00起，热轧管上调30元/吨、冷拔管上调30元/吨、管线管上调30元/吨、大无缝上调30元/吨、高端专用管上调30元/吨。调整后：热轧管108*4.5mm报4180、管线管L245N/BN材质（钢级）加价110、37Mn5/J55 114.3*6.35报4290、冷拔管基价报4420。以上价格过磅含税。（元/吨）",
       "category": {
         "id": 2,
         "name": "2"
@@ -796,55 +353,15 @@
       },
       "products": [
         {
-          "id": "0306",
-          "name": "废钢",
+          "id": "01010901",
+          "name": "无缝管",
           "source": "relationBreed"
-        },
-        {
-          "id": "钢板料",
-          "name": "钢板料",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢筋头",
-          "name": "钢筋头",
-          "source": "breedTag"
-        },
-        {
-          "id": "中废",
-          "name": "中废",
-          "source": "breedTag"
-        },
-        {
-          "id": "工业压块",
-          "name": "工业压块",
-          "source": "breedTag"
-        },
-        {
-          "id": "机械生铁",
-          "name": "机械生铁",
-          "source": "breedTag"
-        },
-        {
-          "id": "冲子",
-          "name": "冲子",
-          "source": "breedTag"
-        },
-        {
-          "id": "破碎料",
-          "name": "破碎料",
-          "source": "breedTag"
-        },
-        {
-          "id": "再生金属",
-          "name": "再生金属",
-          "source": "breedTag"
         }
       ],
       "regions": [
         {
-          "id": "01040505",
-          "name": "赤峰"
+          "id": "01010207",
+          "name": "潍坊"
         }
       ],
       "source_name": null,
@@ -855,8 +372,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 219136,
-      "relation_id": 7807320,
+      "publisher_id": 208812,
+      "relation_id": 7807335,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -865,194 +382,16 @@
       ]
     },
     {
-      "news_id": "5044662",
-      "published_at": "2026-12-12T03:25:16.685Z",
-      "published_at_ms": 1797045916685,
+      "news_id": "5044683",
+      "published_at": "2026-12-13T01:00:00.000Z",
+      "published_at_ms": 1797123600000,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月12日 唐山瑞丰带钢报价：485-645报2995稳，685-885报3005降10，1000-1230报3045稳，含税出厂。（元/吨）",
-      "content_html": "12月12日 唐山瑞丰带钢报价：485-645报2995稳，685-885报3005降10，1000-1230报3045稳，含税出厂。（元/吨）",
-      "raw_content": "12月12日 唐山瑞丰带钢报价：485-645报2995稳，685-885报3005降10，1000-1230报3045稳，含税出厂。（元/吨）",
+      "content_text": "本周螺纹钢均价3241元/吨，环比跌1.01%。供需双降，产量创四年新低，需求受降温加速下滑，厂库转增。宏观政策真空，原料偏稳但缺乏驱动。预计下周供增需降，库存拐点临近，钢价震荡偏弱运行。",
+      "content_html": "本周螺纹钢均价3241元/吨，环比跌1.01%。供需双降，产量创四年新低，需求受降温加速下滑，厂库转增。宏观政策真空，原料偏稳但缺乏驱动。预计下周供增需降，库存拐点临近，钢价震荡偏弱运行。",
+      "raw_content": "本周螺纹钢均价3241元/吨，环比跌1.01%。供需双降，产量创四年新低，需求受降温加速下滑，厂库转增。宏观政策真空，原料偏稳但缺乏驱动。预计下周供增需降，库存拐点临近，钢价震荡偏弱运行。",
       "category": {
         "id": 2,
         "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010108",
-          "name": "带钢",
-          "source": "relationBreed"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010403",
-          "name": "河北"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807317,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044661",
-      "published_at": "2026-12-12T03:21:56.956Z",
-      "published_at_ms": 1797045716956,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日石家庄敬业毛料废钢价格：二级剪切料2019，二级剪切料优2089，二级剪切料压块1955，三级剪切料1918，三级剪切料优1939，中型1类A:2173，中型2类A:2163，重型3类A:2189，不含税。",
-      "content_html": "12月12日石家庄敬业毛料废钢价格：二级剪切料2019，二级剪切料优2089，二级剪切料压块1955，三级剪切料1918，三级剪切料优1939，中型1类A:2173，中型2类A:2163，重型3类A:2189，不含税。",
-      "raw_content": "12月12日石家庄敬业毛料废钢价格：二级剪切料2019，二级剪切料优2089，二级剪切料压块1955，三级剪切料1918，三级剪切料优1939，中型1类A:2173，中型2类A:2163，重型3类A:2189，不含税。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 9,
-        "name": "9"
-      },
-      "products": [
-        {
-          "id": "0306",
-          "name": "废钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "二级破碎料",
-          "name": "二级破碎料",
-          "source": "breedTag"
-        },
-        {
-          "id": "三级破碎料",
-          "name": "三级破碎料",
-          "source": "breedTag"
-        },
-        {
-          "id": "废钢压块",
-          "name": "废钢压块",
-          "source": "breedTag"
-        },
-        {
-          "id": "中废",
-          "name": "中废",
-          "source": "breedTag"
-        },
-        {
-          "id": "重废",
-          "name": "重废",
-          "source": "breedTag"
-        },
-        {
-          "id": "再生金属",
-          "name": "再生金属",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01040301",
-          "name": "石家庄"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 220615,
-      "relation_id": 7807316,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044660",
-      "published_at": "2026-12-12T03:12:31.318Z",
-      "published_at_ms": 1797045151318,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日中新钢铁集团含税出厂价（第一次报价） 20#热轧管坯〔Φ50～120〕：3160元/吨。 45#碳结钢〔Φ20～120〕：3200元/吨。 40Cr合结钢〔Φ20～110〕：3370元/吨。 A105碳结钢〔Φ20～110〕：3240元/吨。 Q355B合结钢〔Φ20～110〕：3280元/吨。",
-      "content_html": "12月12日中新钢铁集团含税出厂价（第一次报价）\r\n20#热轧管坯〔Φ50～120〕：3160元/吨。\r\n45#碳结钢〔Φ20～120〕：3200元/吨。\r\n40Cr合结钢〔Φ20～110〕：3370元/吨。\r\nA105碳结钢〔Φ20～110〕：3240元/吨。\r\nQ355B合结钢〔Φ20～110〕：3280元/吨。",
-      "raw_content": "12月12日中新钢铁集团含税出厂价（第一次报价）\r\n20#热轧管坯〔Φ50～120〕：3160元/吨。\r\n45#碳结钢〔Φ20～120〕：3200元/吨。\r\n40Cr合结钢〔Φ20～110〕：3370元/吨。\r\nA105碳结钢〔Φ20～110〕：3240元/吨。\r\nQ355B合结钢〔Φ20～110〕：3280元/吨。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010201",
-          "name": "结构钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "碳素结构钢",
-          "name": "碳素结构钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "合金结构钢",
-          "name": "合金结构钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "热轧管坯",
-          "name": "热轧管坯",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 223727,
-      "relation_id": 7807315,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044659",
-      "published_at": "2026-12-12T03:05:00.000Z",
-      "published_at_ms": 1797044700000,
-      "timezone": "Asia/Shanghai",
-      "content_text": "西南钢价弱势震荡，西渝高铁川渝段隧道全通。重庆推6800亿民企项目，四川34亿冷链园、贵州42亿景区特许、云南8.2亿基建及教育项目相继中标。区域重点工程加速推进，但钢材需求回落，库存分化，市场交投整体偏弱。",
-      "content_html": "西南钢价弱势震荡，西渝高铁川渝段隧道全通。重庆推6800亿民企项目，四川34亿冷链园、贵州42亿景区特许、云南8.2亿基建及教育项目相继中标。区域重点工程加速推进，但钢材需求回落，库存分化，市场交投整体偏弱。",
-      "raw_content": "西南钢价弱势震荡，西渝高铁川渝段隧道全通。重庆推6800亿民企项目，四川34亿冷链园、贵州42亿景区特许、云南8.2亿基建及教育项目相继中标。区域重点工程加速推进，但钢材需求回落，库存分化，市场交投整体偏弱。",
-      "category": {
-        "id": 16,
-        "name": "16"
       },
       "section": {
         "id": 6,
@@ -1073,11 +412,6 @@
           "id": "01010103",
           "name": "盘螺",
           "source": "relationBreed"
-        },
-        {
-          "id": "钢材",
-          "name": "钢材",
-          "source": "breedTag"
         }
       ],
       "regions": [
@@ -1115,873 +449,28 @@
         }
       ],
       "source_name": "我的钢铁网(Mysteel)",
-      "source_url": "http://gc.mysteel.com/a/26121114/456E24964D72CBF0.html",
-      "in_article_url": "http://gc.mysteel.com/a/26121114/456E24964D72CBF0.html",
+      "source_url": "http://gc.mysteel.com/a/26121214/A990B7F0B547757F.html",
+      "in_article_url": "http://gc.mysteel.com/a/26121214/A990B7F0B547757F.html",
       "out_article_url": null,
-      "in_article_title": "Mysteel周报：西南一周产经——西南建筑钢材价格弱势震荡 交投疲软",
+      "in_article_title": "Mysteel全国钢市周度洞察：供需双降 缓慢去库 市场积极性收缩 预计下周价格或震荡偏弱运行（12.7-12.11）",
       "out_article_title": null,
       "source_link_status": "article_link",
       "data_source": 1,
-      "publisher_id": 219019,
-      "relation_id": 46667078,
+      "publisher_id": 227419,
+      "relation_id": 46669809,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
       "quality_flags": []
     },
     {
-      "news_id": "5044658",
-      "published_at": "2026-12-12T02:55:09.425Z",
-      "published_at_ms": 1797044109425,
+      "news_id": "5044682",
+      "published_at": "2026-12-13T00:59:31.492Z",
+      "published_at_ms": 1797123571492,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月12日遵义福鑫特殊钢装备制造有限公司：（贵阳大区、重庆区域）废钢采购价下调10元/吨。具体以厂家价格表为准。",
-      "content_html": "12月12日遵义福鑫特殊钢装备制造有限公司：（贵阳大区、重庆区域）废钢采购价下调10元/吨。具体以厂家价格表为准。",
-      "raw_content": "12月12日遵义福鑫特殊钢装备制造有限公司：（贵阳大区、重庆区域）废钢采购价下调10元/吨。具体以厂家价格表为准。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 9,
-        "name": "9"
-      },
-      "products": [
-        {
-          "id": "0306",
-          "name": "废钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "再生金属",
-          "name": "再生金属",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01060306",
-          "name": "遵义"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 220107,
-      "relation_id": 7807313,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044656",
-      "published_at": "2026-12-12T02:53:21.973Z",
-      "published_at_ms": 1797044001973,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日晨间蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平。杭吉-满都拉口岸短盘运费价格指数报70.0元/吨，较上一通关日持平。",
-      "content_html": "12月12日晨间蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平。杭吉-满都拉口岸短盘运费价格指数报70.0元/吨，较上一通关日持平。",
-      "raw_content": "12月12日晨间蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平。杭吉-满都拉口岸短盘运费价格指数报70.0元/吨，较上一通关日持平。",
-      "category": {
-        "id": 12,
-        "name": "12"
-      },
-      "section": {
-        "id": 6,
-        "name": "6"
-      },
-      "products": [
-        {
-          "id": "0502",
-          "name": "煤炭",
-          "source": "relationBreed"
-        },
-        {
-          "id": "进口煤",
-          "name": "进口煤",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "02",
-          "name": "国外"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 221633,
-      "relation_id": 7807312,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044655",
-      "published_at": "2026-12-12T02:30:00.000Z",
-      "published_at_ms": 1797042600000,
-      "timezone": "Asia/Shanghai",
-      "content_text": "海湾钢厂持稳螺纹钢挂牌价，实际成交有折扣。杰贝阿里热轧卷板成交价588美元/吨。阿联酋EMSTEEL螺纹钢报价2921迪拉姆。中国钢材出口报价小幅下调，库存降至1292万吨。土耳其Kardemir获阿尔及利亚铁路订单。阿曼Duqm拟建250万吨DRI/HBI项目。",
-      "content_html": "海湾钢厂持稳螺纹钢挂牌价，实际成交有折扣。杰贝阿里热轧卷板成交价588美元/吨。阿联酋EMSTEEL螺纹钢报价2921迪拉姆。中国钢材出口报价小幅下调，库存降至1292万吨。土耳其Kardemir获阿尔及利亚铁路订单。阿曼Duqm拟建250万吨DRI/HBI项目。",
-      "raw_content": "海湾钢厂持稳螺纹钢挂牌价，实际成交有折扣。杰贝阿里热轧卷板成交价588美元/吨。阿联酋EMSTEEL螺纹钢报价2921迪拉姆。中国钢材出口报价小幅下调，库存降至1292万吨。土耳其Kardemir获阿尔及利亚铁路订单。阿曼Duqm拟建250万吨DRI/HBI项目。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [
-        {
-          "id": "010101",
-          "name": "建筑钢材",
-          "source": "relationBreed"
-        },
-        {
-          "id": "螺纹钢",
-          "name": "螺纹钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "热轧板卷",
-          "name": "热轧板卷",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "02",
-          "name": "国外"
-        },
-        {
-          "id": "0218",
-          "name": "亚洲"
-        },
-        {
-          "id": "0219",
-          "name": "欧洲"
-        }
-      ],
-      "source_name": "我的钢铁网(Mysteel)",
-      "source_url": "http://export.mysteel.com/a/26121120/0F73D82130AE0836.html",
-      "in_article_url": "http://export.mysteel.com/a/26121120/0F73D82130AE0836.html",
-      "out_article_url": null,
-      "in_article_title": "Mysteel Middle East Steel Weekly: Gulf Rebar Lists Hold as Coil Trades at Jebel Ali",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 228015,
-      "relation_id": 46669601,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5044654",
-      "published_at": "2026-12-12T02:28:02.227Z",
-      "published_at_ms": 1797042482227,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日敬业毛料12日10点起，孟耳庄基地毛料废钢优质钢销/大刨花下调，具体详见价格表。",
-      "content_html": "12月12日敬业毛料12日10点起，孟耳庄基地毛料废钢优质钢销/大刨花下调，具体详见价格表。",
-      "raw_content": "12月12日敬业毛料12日10点起，孟耳庄基地毛料废钢优质钢销/大刨花下调，具体详见价格表。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 9,
-        "name": "9"
-      },
-      "products": [
-        {
-          "id": "0306",
-          "name": "废钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "合金废钢",
-          "name": "合金废钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "废钢刨花",
-          "name": "废钢刨花",
-          "source": "breedTag"
-        },
-        {
-          "id": "再生金属",
-          "name": "再生金属",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01040301",
-          "name": "石家庄"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 220615,
-      "relation_id": 7807311,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044653",
-      "published_at": "2026-12-12T02:27:44.691Z",
-      "published_at_ms": 1797042464691,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日九江卷板最新执行价：特级破碎料2230，特一级破碎料2210，一级-破碎料2190；一级电炉料2300，二级电炉料2270，三级电炉料2230，旧镀锌压块、纯龙骨压块1950，新08铝压块、冷板压块2100，钢筋小压块2220，生铁2170，生铁暖气片2170，钢筋头2260，架子管2170，冲料2080；破碎原A2145，破碎原料B2125，破碎原料C2065，破碎原料D1955，不含税。",
-      "content_html": "12月12日九江卷板最新执行价：特级破碎料2230，特一级破碎料2210，一级-破碎料2190；一级电炉料2300，二级电炉料2270，三级电炉料2230，旧镀锌压块、纯龙骨压块1950，新08铝压块、冷板压块2100，钢筋小压块2220，生铁2170，生铁暖气片2170，钢筋头2260，架子管2170，冲料2080；破碎原A2145，破碎原料B2125，破碎原料C2065，破碎原料D1955，不含税。",
-      "raw_content": "12月12日九江卷板最新执行价：特级破碎料2230，特一级破碎料2210，一级-破碎料2190；一级电炉料2300，二级电炉料2270，三级电炉料2230，旧镀锌压块、纯龙骨压块1950，新08铝压块、冷板压块2100，钢筋小压块2220，生铁2170，生铁暖气片2170，钢筋头2260，架子管2170，冲料2080；破碎原A2145，破碎原料B2125，破碎原料C2065，破碎原料D1955，不含税。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 9,
-        "name": "9"
-      },
-      "products": [
-        {
-          "id": "030604",
-          "name": "普碳废钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "二级破碎料",
-          "name": "二级破碎料",
-          "source": "breedTag"
-        },
-        {
-          "id": "三级破碎料",
-          "name": "三级破碎料",
-          "source": "breedTag"
-        },
-        {
-          "id": "特级破碎料",
-          "name": "特级破碎料",
-          "source": "breedTag"
-        },
-        {
-          "id": "生铁",
-          "name": "生铁",
-          "source": "breedTag"
-        },
-        {
-          "id": "一级破碎料",
-          "name": "一级破碎料",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢筋头",
-          "name": "钢筋头",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢筋压块",
-          "name": "钢筋压块",
-          "source": "breedTag"
-        },
-        {
-          "id": "08铝压块",
-          "name": "08铝压块",
-          "source": "breedTag"
-        },
-        {
-          "id": "镀锌压块",
-          "name": "镀锌压块",
-          "source": "breedTag"
-        },
-        {
-          "id": "冷板压块",
-          "name": "冷板压块",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01040302",
-          "name": "唐山"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 220615,
-      "relation_id": 7807310,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044652",
-      "published_at": "2026-12-12T02:23:10.560Z",
-      "published_at_ms": 1797042190560,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3080含税出厂。（元/吨）",
-      "content_html": "12月12日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3080含税出厂。（元/吨）",
-      "raw_content": "12月12日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3080含税出厂。（元/吨）",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010108",
-          "name": "带钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "热轧带钢",
-          "name": "热轧带钢",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010403",
-          "name": "河北"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807309,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044651",
-      "published_at": "2026-12-12T02:09:18.750Z",
-      "published_at_ms": 1797041358750,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山热轧带钢价格稳，现2.5*355主流宏兴2970元/吨，鑫达2960元/吨；3.0*685佰工3020元/吨，天柱3010元/吨。",
-      "content_html": "12月12日唐山热轧带钢价格稳，现2.5*355主流宏兴2970元/吨，鑫达2960元/吨；3.0*685佰工3020元/吨，天柱3010元/吨。",
-      "raw_content": "12月12日唐山热轧带钢价格稳，现2.5*355主流宏兴2970元/吨，鑫达2960元/吨；3.0*685佰工3020元/吨，天柱3010元/吨。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "01010801",
-          "name": "热轧带钢",
-          "source": "relationBreed"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01040302",
-          "name": "唐山"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807308,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044650",
-      "published_at": "2026-12-12T02:00:47.442Z",
-      "published_at_ms": 1797040847442,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山建筑钢材市场价格早盘稳，现三级大螺纹2970，三级小螺纹3000，盘螺3290。（元/吨）",
-      "content_html": "12月12日唐山建筑钢材市场价格早盘稳，现三级大螺纹2970，三级小螺纹3000，盘螺3290。（元/吨）",
-      "raw_content": "12月12日唐山建筑钢材市场价格早盘稳，现三级大螺纹2970，三级小螺纹3000，盘螺3290。（元/吨）",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010101",
-          "name": "建筑钢材",
-          "source": "relationBreed"
-        },
-        {
-          "id": "螺纹钢",
-          "name": "螺纹钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "盘螺",
-          "name": "盘螺",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010403",
-          "name": "河北"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807307,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044649",
-      "published_at": "2026-12-12T02:00:00.000Z",
-      "published_at_ms": 1797040800000,
-      "timezone": "Asia/Shanghai",
-      "content_text": "年末焊管需求下滑叠加成本下移，价格重心继续下探。12月10日均价跌至3446元/吨年内低位，虽利润被动修复，但产量逆势回升，冬储意愿低迷，“北材南下”加剧南方竞争，出口支撑减弱。预计短期焊管价格仍呈弱势震荡，有进一步下探空间。",
-      "content_html": "年末焊管需求下滑叠加成本下移，价格重心继续下探。12月10日均价跌至3446元/吨年内低位，虽利润被动修复，但产量逆势回升，冬储意愿低迷，“北材南下”加剧南方竞争，出口支撑减弱。预计短期焊管价格仍呈弱势震荡，有进一步下探空间。",
-      "raw_content": "年末焊管需求下滑叠加成本下移，价格重心继续下探。12月10日均价跌至3446元/吨年内低位，虽利润被动修复，但产量逆势回升，冬储意愿低迷，“北材南下”加剧南方竞争，出口支撑减弱。预计短期焊管价格仍呈弱势震荡，有进一步下探空间。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 6,
-        "name": "6"
-      },
-      "products": [
-        {
-          "id": "010108",
-          "name": "带钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010903",
-          "name": "焊管",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010905",
-          "name": "镀锌管",
-          "source": "relationBreed"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01",
-          "name": "国内"
-        }
-      ],
-      "source_name": "我的钢铁网(Mysteel)",
-      "source_url": "http://gc.mysteel.com/a/26121117/218D9AAC5535848A.html",
-      "in_article_url": "http://gc.mysteel.com/a/26121117/218D9AAC5535848A.html",
-      "out_article_url": null,
-      "in_article_title": "Mysteel：需求下滑叠加成本下移 年末焊管价格重心继续下探",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216051,
-      "relation_id": 46669415,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5044648",
-      "published_at": "2026-12-12T01:59:14.433Z",
-      "published_at_ms": 1797040754433,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山中厚板市场价格稳，14-20普板河钢中厚板3170元/吨，低合金报3320元/吨。",
-      "content_html": "12月12日唐山中厚板市场价格稳，14-20普板河钢中厚板3170元/吨，低合金报3320元/吨。",
-      "raw_content": "12月12日唐山中厚板市场价格稳，14-20普板河钢中厚板3170元/吨，低合金报3320元/吨。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010102",
-          "name": "中板",
-          "source": "relationBreed"
-        },
-        {
-          "id": "低合金钢",
-          "name": "低合金钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "中厚板",
-          "name": "中厚板",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010403",
-          "name": "河北"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807305,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044647",
-      "published_at": "2026-12-12T01:42:35.715Z",
-      "published_at_ms": 1797039755715,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山角钢主流市场价格持稳，5#3140-3180，6.3-10#3180，11-12.5#3220，14-20#3220。（元/吨）",
-      "content_html": "12月12日唐山角钢主流市场价格持稳，5#3140-3180，6.3-10#3180，11-12.5#3220，14-20#3220。（元/吨）",
-      "raw_content": "12月12日唐山角钢主流市场价格持稳，5#3140-3180，6.3-10#3180，11-12.5#3220，14-20#3220。（元/吨）",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010107",
-          "name": "型钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "角钢",
-          "name": "角钢",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010403",
-          "name": "河北"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807304,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044646",
-      "published_at": "2026-12-12T01:20:16.630Z",
-      "published_at_ms": 1797038416630,
-      "timezone": "Asia/Shanghai",
-      "content_text": "宏观面中央经济工作会议释放积极信号，但美联储加息施压。产业面淡季深化，五大材表观消费环比降2.1%，建材降7.9%。热卷、带综合多空交织，预计短期钢价延续震荡偏弱运行。钢价格跌破年内低点，中厚板均价3308元/吨。铁矿港口库存增加，焦炭库存低位。钢厂盈利率低，减产预期升温。",
-      "content_html": "宏观面中央经济工作会议释放积极信号，但美联储加息施压。产业面淡季深化，五大材表观消费环比降2.1%，建材降7.9%。热卷、带综合多空交织，预计短期钢价延续震荡偏弱运行。钢价格跌破年内低点，中厚板均价3308元/吨。铁矿港口库存增加，焦炭库存低位。钢厂盈利率低，减产预期升温。",
-      "raw_content": "宏观面中央经济工作会议释放积极信号，但美联储加息施压。产业面淡季深化，五大材表观消费环比降2.1%，建材降7.9%。热卷、带综合多空交织，预计短期钢价延续震荡偏弱运行。钢价格跌破年内低点，中厚板均价3308元/吨。铁矿港口库存增加，焦炭库存低位。钢厂盈利率低，减产预期升温。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 6,
-        "name": "6"
-      },
-      "products": [
-        {
-          "id": "010109",
-          "name": "钢管",
-          "source": "relationBreed"
-        },
-        {
-          "id": "焦炭",
-          "name": "焦炭",
-          "source": "breedTag"
-        },
-        {
-          "id": "中厚板",
-          "name": "中厚板",
-          "source": "breedTag"
-        },
-        {
-          "id": "热轧板卷",
-          "name": "热轧板卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "铁矿石",
-          "name": "铁矿石",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01",
-          "name": "国内"
-        }
-      ],
-      "source_name": "我的钢铁网(Mysteel)",
-      "source_url": "http://gc.mysteel.com/a/26121209/40E7F28868A7FF1D.html",
-      "in_article_url": "http://gc.mysteel.com/a/26121209/40E7F28868A7FF1D.html",
-      "out_article_url": null,
-      "in_article_title": "【聚焦周末】多空交织 短期钢价或延续震荡偏弱",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 225535,
-      "relation_id": 46669693,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5044645",
-      "published_at": "2026-12-12T01:17:08.137Z",
-      "published_at_ms": 1797038228137,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月11日，河南省许昌长葛市场30斤筐装褐壳大码蛋到户价3.65元/斤，走货一般，货源稳定，短线观望。",
-      "content_html": "12月11日，河南省许昌长葛市场30斤筐装褐壳大码蛋到户价3.65元/斤，走货一般，货源稳定，短线观望。",
-      "raw_content": "12月11日，河南省许昌长葛市场30斤筐装褐壳大码蛋到户价3.65元/斤，走货一般，货源稳定，短线观望。",
-      "category": {
-        "id": 5,
-        "name": "5"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "鸡蛋",
-          "name": "鸡蛋",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://ncp.mysteel.com/a/26121209/E912010197556163.html",
-      "in_article_url": "https://ncp.mysteel.com/a/26121209/E912010197556163.html",
-      "out_article_url": null,
-      "in_article_title": "Mysteel：河南许昌长葛鸡蛋价格稳",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 219159,
-      "relation_id": 46669689,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5044644",
-      "published_at": "2026-12-12T01:08:21.079Z",
-      "published_at_ms": 1797037701079,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山槽钢主流市场价格部分下跌10：5#3190，6.3#3160，8-20#3130-3180，22-30#3190-3240，32#3340。（元/吨)",
-      "content_html": "12月12日唐山槽钢主流市场价格部分下跌10：5#3190，6.3#3160，8-20#3130-3180，22-30#3190-3240，32#3340。（元/吨)",
-      "raw_content": "12月12日唐山槽钢主流市场价格部分下跌10：5#3190，6.3#3160，8-20#3130-3180，22-30#3190-3240，32#3340。（元/吨)",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010107",
-          "name": "型钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "槽钢",
-          "name": "槽钢",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010403",
-          "name": "河北"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807302,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044643",
-      "published_at": "2026-12-12T01:00:32.378Z",
-      "published_at_ms": 1797037232378,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日永钢优钢线材12-2期调价：冷镦钢系列价格下调50元/吨，其余钢种价格不动。现35k 3760、22A 3790、10B21 3860、45# 3680。（单位：元/吨）",
-      "content_html": "12月12日永钢优钢线材12-2期调价：冷镦钢系列价格下调50元/吨，其余钢种价格不动。现35k 3760、22A 3790、10B21 3860、45# 3680。（单位：元/吨）",
-      "raw_content": "12月12日永钢优钢线材12-2期调价：冷镦钢系列价格下调50元/吨，其余钢种价格不动。现35k 3760、22A 3790、10B21 3860、45# 3680。（单位：元/吨）",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010212",
-          "name": "优焊线",
-          "source": "relationBreed"
-        },
-        {
-          "id": "优特钢",
-          "name": "优特钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "冷镦钢",
-          "name": "冷镦钢",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010103",
-          "name": "江苏"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 227963,
-      "relation_id": 7807301,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5044642",
-      "published_at": "2026-12-12T00:44:00.477Z",
-      "published_at_ms": 1797036240477,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月12日唐山工字钢主流市场价格下跌10， 10-12#3190,14-22#3170,25#3200。(元/吨)",
-      "content_html": "12月12日唐山工字钢主流市场价格下跌10，\r\n10-12#3190,14-22#3170,25#3200。(元/吨)",
-      "raw_content": "12月12日唐山工字钢主流市场价格下跌10，\r\n10-12#3190,14-22#3170,25#3200。(元/吨)",
+      "content_text": "12月13日唐山工字钢主流市场价格持稳， 10-12#3190,14-22#3170,25#3200。(元/吨)",
+      "content_html": "12月13日唐山工字钢主流市场价格持稳，\r\n10-12#3190,14-22#3170,25#3200。(元/吨)",
+      "raw_content": "12月13日唐山工字钢主流市场价格持稳，\r\n10-12#3190,14-22#3170,25#3200。(元/吨)",
       "category": {
         "id": 2,
         "name": "2"
@@ -2016,8 +505,74 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 224914,
-      "relation_id": 7807300,
+      "publisher_id": 221317,
+      "relation_id": 7807334,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5044681",
+      "published_at": "2026-12-13T00:40:29.966Z",
+      "published_at_ms": 1797122429966,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月13日吉林鑫达最新价格，下调10：优质2190，重A2090，重B2150，重废4～6厚2120（不单独收，降型打比例用），生熟混合料2120，破碎料一级2150，破碎料二级2050，钢筋切头2360，剪切料一级2060，剪切料二级2030，剪切料三级1730，不含税。",
+      "content_html": "12月13日吉林鑫达最新价格，下调10：优质2190，重A2090，重B2150，重废4～6厚2120（不单独收，降型打比例用），生熟混合料2120，破碎料一级2150，破碎料二级2050，钢筋切头2360，剪切料一级2060，剪切料二级2030，剪切料三级1730，不含税。",
+      "raw_content": "12月13日吉林鑫达最新价格，下调10：优质2190，重A2090，重B2150，重废4～6厚2120（不单独收，降型打比例用），生熟混合料2120，破碎料一级2150，破碎料二级2050，钢筋切头2360，剪切料一级2060，剪切料二级2030，剪切料三级1730，不含税。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "二级破碎料",
+          "name": "二级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "一级破碎料",
+          "name": "一级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋头",
+          "name": "钢筋头",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01050208",
+          "name": "辽源"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 223887,
+      "relation_id": 7807333,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -2028,12 +583,12 @@
   ],
   "quality": {
     "raw_count": 100,
-    "accepted_count": 34,
-    "rejected_count": 66,
+    "accepted_count": 12,
+    "rejected_count": 88,
     "deduped_count": 0,
-    "missing_source_link_count": 29,
-    "missing_product_count": 2,
-    "malformed_content_count": 66,
+    "missing_source_link_count": 9,
+    "missing_product_count": 7,
+    "malformed_content_count": 88,
     "duplicate_group_count": 0,
     "warnings": [
       "API 报告总量超过本次分页采集量；快照仅覆盖目标日期窗口，需按分类/地区拆分请求补全。"
