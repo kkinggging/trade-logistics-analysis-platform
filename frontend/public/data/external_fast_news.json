@@ -6,10 +6,10 @@
     "dashboard_url": "https://www.mysteel.com/fastcomment/#/",
     "api_url": "https://openapi.mysteel.com/without_sign/newsflash/flashnews/query_by_tags.htm",
     "taxonomy_url": "https://a.mysteelcdn.com/common/publish/newsflash/newsflash_column.json",
-    "captured_at": "2026-12-18T05:07:58.772Z",
+    "captured_at": "2026-12-18T06:27:00.114Z",
     "coverage_start": "2026-12-18",
     "coverage_end": "2026-12-18",
-    "latest_published_at": "2026-12-18T04:53:27.604Z",
+    "latest_published_at": "2026-12-18T06:25:32.357Z",
     "timezone": "Asia/Shanghai",
     "fetch_mode": "api",
     "request_params": {
@@ -23,42 +23,42 @@
         ]
       ]
     },
-    "raw_sha256": "bd29097001394a74f0d1b232660f14c1e84734a816de7782f5b620da4fcdb852",
+    "raw_sha256": "8cfdd5242f9c62e77b75d379029f286108d2c3ca017da364fe781cfdc4e54715",
     "taxonomy_sha256": "c98f5bfdacde3401c98ea8f43bac3ca63d35b569f6aad3e1fff2f39b58a0dbf3",
     "response_sha256": [
-      "d0bde32e1e6f046327f3e2376c9405976a998352325efee30477fe42d494c893",
-      "1b40ef561e4bff9b0e316ad47f7f2889ae20da9c2e705da2a277ad2f36697c7b",
-      "a23b581fd0b10bc531fb243d7ac05fcb8695f005badf445383ea6b40db5ae174",
-      "c0d9b3ef2482ab266c9cb86ef3fbe7c891f56bddb7f89082c3682e65c2992ebe",
-      "d0c781c1b1b5a39c9457ee15e76655e57ae0f60a50bcc4f49a0d41d8ab847703",
-      "ee907cd6f224d9f541e6f16a28c12cac8fcfa8ecb29444191d654024753e3cbc",
-      "e23e06b8f642c0b89a17e3ce907e8729a09275ec8b1ee13700909986c8f06204",
-      "d2ec29d53356dd010eb2f4428b0530d344bb9f2f6c66294d2651dce2e52013ce",
-      "ba1356c00c4aa7386e7da26b59189699514fe1e8ef8e3e8398fe04be6c037ae6",
-      "0aabf6cf1cc77017567c9562c51f8e8e112c59d417fa639b8d33e6c1fec18064",
-      "b43735683abbdee89d34bb87c679800f8479ba98864aef8435e865d8e6dd3f0f",
-      "6f4f72ccba4cde5f03feacc88d4b6f85f1bb7cf99d0a5ee5cdc2289f31cfb3cd",
-      "75b81edfb86eec8027e86802622489b97c850499663bbaa8d5e30239d681854d",
-      "3415fa1153944888bd186bac49dd5db571ee0e81a1e24ca4687036590d3642e4",
-      "06385d3a17e74a17931c39796dc97694a45bffa4e80f7cdb5ac33d6fc2028a7d",
-      "ac4fb5e8e0a530e70c85c32d771372cc0624162bad43fd21d2f336708625e6a8",
-      "6eee054191055958d485356ffd1e0ad3d32922b8190e71fb226d5773469fde4b",
-      "c3192fb11af8058f44ac6b0b741097944998263e6b3412bce9fda778220bd488",
-      "7c9bf6278ff0b4fbca9b150cb97e8f800bf93785fe54763fa7ddaebbe500400f",
-      "71baaba187358d427c0e4c0404d55d96cc8d311236e32d8b6d93c29341c6d46a",
-      "d49790023272d8fea41f1bdd1fd71fa099d83ce55b58be7ae68cdf29623fe9af",
-      "8e2d5ac8ed8152b56cd016c908a53e2d4aa597078d18d56ccde70cf7709968a9",
-      "22ce863cb8888e7ac187407720ac62d11890c11805f7f487e10fa6cef64ee989",
-      "8603b2034d27a21f096ab10a25f3a55aec280985df1cb7b4bc917aba910c80c1",
-      "edf2267d1bd5ff9eabb9ce964ef3a1e2f5e8611a645c0382b95d80abad89bfd2",
-      "9e3ee384150922315330cf486379887c116459d73fb497b69f0ba1111a037255"
+      "0f4a0f8e40ce7d48b32f2d252062e22bfbde1e2a6db858a9afa1227b99e5f33c",
+      "5fadec01a582dafc06bf0b5bd72616732643a23e790508a195dc67d64d500ea2",
+      "089ad7445625f24ecff3756aed608fa1dcccd551441bd894b963918c6b2bd475",
+      "864d77e9c2088abbfbc5f1e449b6e2bea7c811826cb620c804cc680b22403bde",
+      "1dc17c55bbe40561389dfdf24e5bbb832517311bc278977ee708c3b395699833",
+      "0ce241634306e62f518b755cbe946451d1a593f6f3e44baf6d73ac7416a6fa50",
+      "45de44ade6e37b205d83029019285130d3ea488d04738b46ba46669e7fba964f",
+      "57a7eebfc88fdafa3f411bda4e82c97d1ce269e6ff315067e95bd492d2f7260e",
+      "08d14c405967c5c521068fc8a8ca704fe80ba1a03ebdef48f609f8e28507ecc0",
+      "8439d62ded02730eca7c4d974c4fdb4094b47f9eaa64480b2a8b6216a03df46c",
+      "924b820acf7d930fb14d31df9f2971df068a18c98a3416926659808eae036360",
+      "b2ce314494f586d0eb19145dc226e028c8cea33de615c5672291e6a0a3857215",
+      "1ca723cbacba9f6366095bbc91ee8c8a132b9833ad8fe73255f16ceb688847d8",
+      "f4a3469435dfc961da797725829be5c47370a7bf6286a43cb0df7348b41203b2",
+      "5e5963224440d02aafc9d458cf12d63d4f68c289f9f66f348ac7f4f08d8685ad",
+      "205828a4e85b117bcb86b4957d18511e1225fae94029d18b1cbde8aa2bc574e9",
+      "a72a86192b60b589417d38169226e9d14ade1f79d165dc9dd09065358c077547",
+      "b4dd7ee4c35c499cb0dd3d9cb67ee8e0cb78e456acd88e9e72124c746d7cb8ed",
+      "c31ffbc2c82e9ec926fcef9bde74f9dc1fb2a2b9dc855c82093bd66c14376739",
+      "6533b4ba6f670b291c84e0caa070cc2c6a1bb7b9f4b671c25ddd19e845c3c932",
+      "3c00c428b608483004507ed7d22f460b4df2935f21da551fb956dfa694e96ba9",
+      "2deba33107d6879a8a3827b944eb806fa746ec4dbcbc104fd575c91279f731bf",
+      "982d8c6015e4dfa4ae735ce3694fe396ad9faaed5218a036e5cf7b681a5307b7",
+      "624b1453338798da45b1eff4f347ce09f4eeb65f39a63015fa2fa24c1be8c8c8",
+      "207ad9c41017383127c039e45240fdc9486611fae6095f3aa676a6c77e249f5f",
+      "08e10df9fd5285eb3446a002c42e47aebec47ce88fd2f6f16806f8e8bb3d3183"
     ],
     "page_count": 26,
     "reported_total": 10000,
     "truncation_detected": true,
     "watermark": {
-      "publisher_time_ms": 1797569607604,
-      "id": "5059022"
+      "publisher_time_ms": 1797575132357,
+      "id": "5059087"
     },
     "retry": {
       "attempts": 3,
@@ -68,6 +68,3113 @@
     }
   },
   "items": [
+    {
+      "news_id": "5059087",
+      "published_at": "2026-12-18T06:25:32.357Z",
+      "published_at_ms": 1797575132357,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，福建漳州港口玉米价格涨10元/吨，二等散粮新季主流现货自提价格参考2340元/吨，水分15%以内，容重685g/L以上，不保毒素。",
+      "content_html": "12月18日，福建漳州港口玉米价格涨10元/吨，二等散粮新季主流现货自提价格参考2340元/吨，水分15%以内，容重685g/L以上，不保毒素。",
+      "raw_content": "12月18日，福建漳州港口玉米价格涨10元/吨，二等散粮新季主流现货自提价格参考2340元/吨，水分15%以内，容重685g/L以上，不保毒素。",
+      "category": {
+        "id": 5,
+        "name": "5"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "070401",
+          "name": "玉米",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010105",
+          "name": "福建"
+        },
+        {
+          "id": "01010506",
+          "name": "漳州"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//ncp.mysteel.com/a/26121814/FC113A42AB435CC8.html",
+      "out_article_url": null,
+      "in_article_title": "Mysteel：12月18日福建漳州港玉米市场价格",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 219289,
+      "relation_id": 46720287,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059086",
+      "published_at": "2026-12-18T06:25:03.478Z",
+      "published_at_ms": 1797575103478,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，福建马尾港玉米价格涨10元/吨，东北二等新季散粮自提价格参考2330元/吨，容重690g/L，水分15%以内，不保毒素，实单商谈。",
+      "content_html": "12月18日，福建马尾港玉米价格涨10元/吨，东北二等新季散粮自提价格参考2330元/吨，容重690g/L，水分15%以内，不保毒素，实单商谈。",
+      "raw_content": "12月18日，福建马尾港玉米价格涨10元/吨，东北二等新季散粮自提价格参考2330元/吨，容重690g/L，水分15%以内，不保毒素，实单商谈。",
+      "category": {
+        "id": 5,
+        "name": "5"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "070401",
+          "name": "玉米",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010105",
+          "name": "福建"
+        },
+        {
+          "id": "01010502",
+          "name": "福州"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//ncp.mysteel.com/a/26121814/220EE5E63BBF341C.html",
+      "out_article_url": null,
+      "in_article_title": "Mysteel：12月18日福建马尾港玉米市场价格",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 219289,
+      "relation_id": 46720279,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059085",
+      "published_at": "2026-12-18T06:24:27.778Z",
+      "published_at_ms": 1797575067778,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，广东蛇口港报价涨10元/吨，东北二等玉米新季散粮主流自提价参考2320元/吨，水分15%，容重690g/L，霉变2%，不保毒素。",
+      "content_html": "12月18日，广东蛇口港报价涨10元/吨，东北二等玉米新季散粮主流自提价参考2320元/吨，水分15%，容重690g/L，霉变2%，不保毒素。",
+      "raw_content": "12月18日，广东蛇口港报价涨10元/吨，东北二等玉米新季散粮主流自提价参考2320元/吨，水分15%，容重690g/L，霉变2%，不保毒素。",
+      "category": {
+        "id": 5,
+        "name": "5"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "070401",
+          "name": "玉米",
+          "source": "relationBreed"
+        },
+        {
+          "id": "饲用玉米",
+          "name": "饲用玉米",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010201",
+          "name": "广东"
+        },
+        {
+          "id": "01020102",
+          "name": "深圳"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//ncp.mysteel.com/a/26121814/966437576DF06C96.html",
+      "out_article_url": null,
+      "in_article_title": "Mysteel：12月18日广东蛇口港玉米价格",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 219289,
+      "relation_id": 46720271,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059084",
+      "published_at": "2026-12-18T06:23:54.576Z",
+      "published_at_ms": 1797575034576,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，广西钦州港二等玉米报价涨10元/吨，港口二等新季散粮主流价格参考2340元/吨，水分15%以内，容重685g/L以上，不保毒素。",
+      "content_html": "12月18日，广西钦州港二等玉米报价涨10元/吨，港口二等新季散粮主流价格参考2340元/吨，水分15%以内，容重685g/L以上，不保毒素。",
+      "raw_content": "12月18日，广西钦州港二等玉米报价涨10元/吨，港口二等新季散粮主流价格参考2340元/吨，水分15%以内，容重685g/L以上，不保毒素。",
+      "category": {
+        "id": 5,
+        "name": "5"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "070401",
+          "name": "玉米",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010202",
+          "name": "广西"
+        },
+        {
+          "id": "01020206",
+          "name": "钦州"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//ncp.mysteel.com/a/26121814/93A7434496D42632.html",
+      "out_article_url": null,
+      "in_article_title": "Mysteel：12月18日广西钦州港玉米市场价格",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 219289,
+      "relation_id": 46720263,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059083",
+      "published_at": "2026-12-18T06:19:01.853Z",
+      "published_at_ms": 1797574741853,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，六安市场散装P.O42.5水泥价格报370-390元/吨，平。",
+      "content_html": "<p>12月18日，六安市场散装P.O42.5水泥价格报370-390元/吨，平。</p>",
+      "raw_content": "<p>12月18日，六安市场散装P.O42.5水泥价格报370-390元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 223924,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059082",
+      "published_at": "2026-12-18T06:18:52.928Z",
+      "published_at_ms": 1797574732928,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，宣城市场散装P.O42.5水泥价格报320-340元/吨，平。",
+      "content_html": "<p>12月18日，宣城市场散装P.O42.5水泥价格报320-340元/吨，平。</p>",
+      "raw_content": "<p>12月18日，宣城市场散装P.O42.5水泥价格报320-340元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 223924,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059081",
+      "published_at": "2026-12-18T06:18:43.851Z",
+      "published_at_ms": 1797574723851,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，阜阳主流品牌S95矿渣粉报230-240元/吨，平。",
+      "content_html": "<p>12月18日，阜阳主流品牌S95矿渣粉报230-240元/吨，平。</p>",
+      "raw_content": "<p>12月18日，阜阳主流品牌S95矿渣粉报230-240元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1009",
+          "name": "矿渣粉",
+          "source": "relationBreed"
+        },
+        {
+          "id": "S95矿渣粉",
+          "name": "S95矿渣粉",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 223924,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059080",
+      "published_at": "2026-12-18T06:18:33.511Z",
+      "published_at_ms": 1797574713511,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，合肥主流品牌S95矿渣粉报210-220元/吨，平。",
+      "content_html": "<p>12月18日，合肥主流品牌S95矿渣粉报210-220元/吨，平。</p>",
+      "raw_content": "<p>12月18日，合肥主流品牌S95矿渣粉报210-220元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1009",
+          "name": "矿渣粉",
+          "source": "relationBreed"
+        },
+        {
+          "id": "S95矿渣粉",
+          "name": "S95矿渣粉",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 223924,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059079",
+      "published_at": "2026-12-18T06:17:21.837Z",
+      "published_at_ms": 1797574641837,
+      "timezone": "Asia/Shanghai",
+      "content_text": "据本周Mysteel调研数据显示，全国镀锌板卷生产企业中，整体开工率为86.73%，较上周下降0.97%；产能利用率为61.2%，较上周下降0.92%；周产量为108.1万吨，较上周减少1.62万吨；钢厂库存量为66.34万吨，较上周减少1.43万吨。",
+      "content_html": "据本周Mysteel调研数据显示，全国镀锌板卷生产企业中，整体开工率为86.73%，较上周下降0.97%；产能利用率为61.2%，较上周下降0.92%；周产量为108.1万吨，较上周减少1.62万吨；钢厂库存量为66.34万吨，较上周减少1.43万吨。",
+      "raw_content": "据本周Mysteel调研数据显示，全国镀锌板卷生产企业中，整体开工率为86.73%，较上周下降0.97%；产能利用率为61.2%，较上周下降0.92%；周产量为108.1万吨，较上周减少1.62万吨；钢厂库存量为66.34万吨，较上周减少1.43万吨。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 4,
+        "name": "4"
+      },
+      "products": [
+        {
+          "id": "01010501",
+          "name": "镀锌板卷",
+          "source": "relationBreed"
+        },
+        {
+          "id": "热镀锌板卷",
+          "name": "热镀锌板卷",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01",
+          "name": "国内"
+        },
+        {
+          "id": "01020101",
+          "name": "广州"
+        },
+        {
+          "id": "0102010803",
+          "name": "乐从"
+        },
+        {
+          "id": "0103",
+          "name": "华中"
+        },
+        {
+          "id": "01030101",
+          "name": "郑州"
+        },
+        {
+          "id": "01030204",
+          "name": "武汉"
+        },
+        {
+          "id": "01030301",
+          "name": "长沙"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//factory.mysteel.com/a/26121814/3ABFE57CF26802A4.html",
+      "out_article_url": null,
+      "in_article_title": "Mysteel数据：全国镀锌板卷钢厂周生产情况调查统计（12.11-12.18）",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 218978,
+      "relation_id": 46720199,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059078",
+      "published_at": "2026-12-18T06:17:20.083Z",
+      "published_at_ms": 1797574640083,
+      "timezone": "Asia/Shanghai",
+      "content_text": "据本周Mysteel调研数据显示，全国镀锌板卷生产企业中，整体开工率为86.73%，较上周下降0.97%；产能利用率为61.2%，较上周下降0.92%；周产量为108.1万吨，较上周减少1.62万吨；钢厂库存量为66.34万吨，较上周减少1.43万吨。",
+      "content_html": "据本周Mysteel调研数据显示，全国镀锌板卷生产企业中，整体开工率为86.73%，较上周下降0.97%；产能利用率为61.2%，较上周下降0.92%；周产量为108.1万吨，较上周减少1.62万吨；钢厂库存量为66.34万吨，较上周减少1.43万吨。",
+      "raw_content": "据本周Mysteel调研数据显示，全国镀锌板卷生产企业中，整体开工率为86.73%，较上周下降0.97%；产能利用率为61.2%，较上周下降0.92%；周产量为108.1万吨，较上周减少1.62万吨；钢厂库存量为66.34万吨，较上周减少1.43万吨。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 4,
+        "name": "4"
+      },
+      "products": [
+        {
+          "id": "01010501",
+          "name": "镀锌板卷",
+          "source": "relationBreed"
+        },
+        {
+          "id": "热镀锌板卷",
+          "name": "热镀锌板卷",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01",
+          "name": "国内"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 218978,
+      "relation_id": 7822944,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059077",
+      "published_at": "2026-12-18T06:16:27.306Z",
+      "published_at_ms": 1797574587306,
+      "timezone": "Asia/Shanghai",
+      "content_text": "西藏发改委发布通知进一步优化完善电价机制，自2027年1月1日起全面取消工商业目录销售电价，具备条件的工商业用户进入电力市场直接交易，暂不具备条件的由电网企业代理购电。居民及农牧业用电价格保持不变。同时健全峰谷分时电价机制，明确丰枯水期时段划分及浮动比例。低价电源优先保障居民和农牧业用电，其余电量原则上全部入市。跨省跨区购电价差纳入系统运行费分摊或分享。",
+      "content_html": "西藏发改委发布通知进一步优化完善电价机制，自2027年1月1日起全面取消工商业目录销售电价，具备条件的工商业用户进入电力市场直接交易，暂不具备条件的由电网企业代理购电。居民及农牧业用电价格保持不变。同时健全峰谷分时电价机制，明确丰枯水期时段划分及浮动比例。低价电源优先保障居民和农牧业用电，其余电量原则上全部入市。跨省跨区购电价差纳入系统运行费分摊或分享。",
+      "raw_content": "西藏发改委发布通知进一步优化完善电价机制，自2027年1月1日起全面取消工商业目录销售电价，具备条件的工商业用户进入电力市场直接交易，暂不具备条件的由电网企业代理购电。居民及农牧业用电价格保持不变。同时健全峰谷分时电价机制，明确丰枯水期时段划分及浮动比例。低价电源优先保障居民和农牧业用电，其余电量原则上全部入市。跨省跨区购电价差纳入系统运行费分摊或分享。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "西藏发改委",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121814/7DF14341B0401E39.html",
+      "out_article_url": null,
+      "in_article_title": "西藏发改委发文优化完善电价机制：2027年取消工商业目录销售电价",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46720180,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059076",
+      "published_at": "2026-12-18T06:15:56.039Z",
+      "published_at_ms": 1797574556039,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，芜湖主流品牌S95矿渣粉报200-210元/吨，平。",
+      "content_html": "<p>12月18日，芜湖主流品牌S95矿渣粉报200-210元/吨，平。</p>",
+      "raw_content": "<p>12月18日，芜湖主流品牌S95矿渣粉报200-210元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1009",
+          "name": "矿渣粉",
+          "source": "relationBreed"
+        },
+        {
+          "id": "S95矿渣粉",
+          "name": "S95矿渣粉",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 223924,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059075",
+      "published_at": "2026-12-18T06:13:16.967Z",
+      "published_at_ms": 1797574396967,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日盘中北京建筑钢材市场价格平稳，螺纹钢Ф12mm3020-3060、Ф18mm2920-2940，HRB400E盘螺Ф10mm3160-3170，中建利源商品钢筋基价3259。",
+      "content_html": "12月18日盘中北京建筑钢材市场价格平稳，螺纹钢Ф12mm3020-3060、Ф18mm2920-2940，HRB400E盘螺Ф10mm3160-3170，中建利源商品钢筋基价3259。",
+      "raw_content": "12月18日盘中北京建筑钢材市场价格平稳，螺纹钢Ф12mm3020-3060、Ф18mm2920-2940，HRB400E盘螺Ф10mm3160-3170，中建利源商品钢筋基价3259。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010101",
+          "name": "建筑钢材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "螺纹钢",
+          "name": "螺纹钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "盘螺",
+          "name": "盘螺",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010401",
+          "name": "北京"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 225447,
+      "relation_id": 7822943,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059074",
+      "published_at": "2026-12-18T06:06:50.145Z",
+      "published_at_ms": 1797574010145,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日衡水建筑钢材价格稳，抗震三大3040，φ12三级3160，抗震盘3360左右。（元/吨）",
+      "content_html": "12月18日衡水建筑钢材价格稳，抗震三大3040，φ12三级3160，抗震盘3360左右。（元/吨）",
+      "raw_content": "12月18日衡水建筑钢材价格稳，抗震三大3040，φ12三级3160，抗震盘3360左右。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010101",
+          "name": "建筑钢材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "盘螺",
+          "name": "盘螺",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040311",
+          "name": "衡水"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 225457,
+      "relation_id": 7822941,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059073",
+      "published_at": "2026-12-18T06:06:19.439Z",
+      "published_at_ms": 1797573979439,
+      "timezone": "Asia/Shanghai",
+      "content_text": "市场监管总局发布《重点用能单位能源计量审查规范》，推动对年综合能耗万吨标准煤以上用能单位的监管从“计量器具配备合规”转向“计量数据质量赋能”。新规将能源利用效率纳入审查，引入能力分级机制，以数据的可获取性、及时性、准确性和应用性为评判依据，助力建立可追溯的能源计量体系，提升碳核查数据质量。",
+      "content_html": "市场监管总局发布《重点用能单位能源计量审查规范》，推动对年综合能耗万吨标准煤以上用能单位的监管从“计量器具配备合规”转向“计量数据质量赋能”。新规将能源利用效率纳入审查，引入能力分级机制，以数据的可获取性、及时性、准确性和应用性为评判依据，助力建立可追溯的能源计量体系，提升碳核查数据质量。",
+      "raw_content": "市场监管总局发布《重点用能单位能源计量审查规范》，推动对年综合能耗万吨标准煤以上用能单位的监管从“计量器具配备合规”转向“计量数据质量赋能”。新规将能源利用效率纳入审查，引入能力分级机制，以数据的可获取性、及时性、准确性和应用性为评判依据，助力建立可追溯的能源计量体系，提升碳核查数据质量。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121814/DF72F2F2CFAFBFF9.html",
+      "out_article_url": null,
+      "in_article_title": "事关能源计量审查，市场监管总局发布新规",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 207700,
+      "relation_id": 46720066,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059072",
+      "published_at": "2026-12-18T06:05:34.778Z",
+      "published_at_ms": 1797573934778,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日石家庄建筑钢材价格稳，现抗震三大2990，φ12三级3110，三级抗震盘3320左右。",
+      "content_html": "12月18日石家庄建筑钢材价格稳，现抗震三大2990，φ12三级3110，三级抗震盘3320左右。",
+      "raw_content": "12月18日石家庄建筑钢材价格稳，现抗震三大2990，φ12三级3110，三级抗震盘3320左右。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010101",
+          "name": "建筑钢材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "盘螺",
+          "name": "盘螺",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010403",
+          "name": "河北"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 225457,
+      "relation_id": 7822940,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059071",
+      "published_at": "2026-12-18T06:00:35.977Z",
+      "published_at_ms": 1797573635977,
+      "timezone": "Asia/Shanghai",
+      "content_text": "美国住房金融机构房地美数据显示，美国30年期固定抵押贷款平均利率降至7.15%，为近5周最低，该利率受美联储联邦基金利率和10年期国债收益率影响。",
+      "content_html": "美国住房金融机构房地美数据显示，美国30年期固定抵押贷款平均利率降至7.15%，为近5周最低，该利率受美联储联邦基金利率和10年期国债收益率影响。",
+      "raw_content": "美国住房金融机构房地美数据显示，美国30年期固定抵押贷款平均利率降至7.15%，为近5周最低，该利率受美联储联邦基金利率和10年期国债收益率影响。",
+      "category": {
+        "id": 13,
+        "name": "13"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "中国新闻网",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121814/DEC6B151A8DC101C.html",
+      "out_article_url": null,
+      "in_article_title": "美国30年期贷款利率降至7.15%，为5周来最低值",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 221060,
+      "relation_id": 46720014,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059070",
+      "published_at": "2026-12-18T06:00:23.123Z",
+      "published_at_ms": 1797573623123,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，安庆主流品牌C30混凝土报330-420元/方，平。",
+      "content_html": "<p>12月18日，安庆主流品牌C30混凝土报330-420元/方，平。</p>",
+      "raw_content": "<p>12月18日，安庆主流品牌C30混凝土报330-420元/方，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1002",
+          "name": "混凝土",
+          "source": "relationBreed"
+        },
+        {
+          "id": "C30混凝土",
+          "name": "C30混凝土",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 223924,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059069",
+      "published_at": "2026-12-18T06:00:10.831Z",
+      "published_at_ms": 1797573610831,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，六安主流品牌C30混凝土报320-350元/方，平。",
+      "content_html": "<p>12月18日，六安主流品牌C30混凝土报320-350元/方，平。</p>",
+      "raw_content": "<p>12月18日，六安主流品牌C30混凝土报320-350元/方，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1002",
+          "name": "混凝土",
+          "source": "relationBreed"
+        },
+        {
+          "id": "C30混凝土",
+          "name": "C30混凝土",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 223924,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059068",
+      "published_at": "2026-12-18T06:00:00.604Z",
+      "published_at_ms": 1797573600604,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日午后沈阳市场镀锌管价格稳，4寸*3.75mm唐山正元报3870，吉林华岐报3820，迁安正大报3870,过磅含税。（元/吨）",
+      "content_html": "12月18日午后沈阳市场镀锌管价格稳，4寸*3.75mm唐山正元报3870，吉林华岐报3820，迁安正大报3870,过磅含税。（元/吨）",
+      "raw_content": "12月18日午后沈阳市场镀锌管价格稳，4寸*3.75mm唐山正元报3870，吉林华岐报3820，迁安正大报3870,过磅含税。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "01010905",
+          "name": "镀锌管",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01050101",
+          "name": "沈阳"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 225338,
+      "relation_id": 7822939,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059067",
+      "published_at": "2026-12-18T05:59:06.886Z",
+      "published_at_ms": 1797573546886,
+      "timezone": "Asia/Shanghai",
+      "content_text": "18日乐山缘聚蜀场地： 四川，重庆， 回收铁厂场地渣，龙门剪渣，扫地垃圾 破碎尾料 加工厂一手收货 没有中间商赚差价 有货老板麻烦13882227158王 价钱你说了算",
+      "content_html": "18日乐山缘聚蜀场地： 四川，重庆，\r\n回收铁厂场地渣，龙门剪渣，扫地垃圾 破碎尾料\r\n加工厂一手收货 没有中间商赚差价\r\n有货老板麻烦13882227158王\r\n价钱你说了算",
+      "raw_content": "18日乐山缘聚蜀场地： 四川，重庆，\r\n回收铁厂场地渣，龙门剪渣，扫地垃圾 破碎尾料\r\n加工厂一手收货 没有中间商赚差价\r\n有货老板麻烦13882227158王\r\n价钱你说了算",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "03061402",
+          "name": "其它废料",
+          "source": "relationBreed"
+        },
+        {
+          "id": "废钢",
+          "name": "废钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "0106",
+          "name": "西南"
+        },
+        {
+          "id": "010601",
+          "name": "重庆"
+        },
+        {
+          "id": "010602",
+          "name": "四川"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//feigang.mysteel.com/a/26121813/FA88ADDFBEA8C94D.html",
+      "out_article_url": null,
+      "in_article_title": "18日乐山缘聚蜀场地废钢采购价格调整信息",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 219066,
+      "relation_id": 46719994,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059066",
+      "published_at": "2026-12-18T05:57:07.690Z",
+      "published_at_ms": 1797573427690,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月17日，相城经开区智能制造产业园开园，总投资8亿元。其中，中铁建工业级电池PACK生产线项目投产，其多元复合锂电池包智能产线为江苏首条。该产线长150米，由54台工业机器人完成全流程作业，满产后年产规模达百万千瓦时工业级电池包。",
+      "content_html": "12月17日，相城经开区智能制造产业园开园，总投资8亿元。其中，中铁建工业级电池PACK生产线项目投产，其多元复合锂电池包智能产线为江苏首条。该产线长150米，由54台工业机器人完成全流程作业，满产后年产规模达百万千瓦时工业级电池包。",
+      "raw_content": "12月17日，相城经开区智能制造产业园开园，总投资8亿元。其中，中铁建工业级电池PACK生产线项目投产，其多元复合锂电池包智能产线为江苏首条。该产线长150米，由54台工业机器人完成全流程作业，满产后年产规模达百万千瓦时工业级电池包。",
+      "category": {
+        "id": 14,
+        "name": "14"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [
+        {
+          "id": "1102",
+          "name": "锂",
+          "source": "relationBreed"
+        },
+        {
+          "id": "锂电池",
+          "name": "锂电池",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": "苏州市人民政府网",
+      "source_url": null,
+      "in_article_url": "//xny.mysteel.com/a/26121813/168C862CFBB91EFF.html",
+      "out_article_url": null,
+      "in_article_title": "多元复合锂智能产线相城投用，江苏首条",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 221060,
+      "relation_id": 46719973,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059065",
+      "published_at": "2026-12-18T05:56:45.325Z",
+      "published_at_ms": 1797573405325,
+      "timezone": "Asia/Shanghai",
+      "content_text": "国家统计局数据显示，2026年11月中国家用冷柜（家用冷冻箱）产量273.3万台，同比增长8.8%；1-11月累计产量2792.0万台，同比增长16.3%。",
+      "content_html": "国家统计局数据显示，2026年11月中国家用冷柜（家用冷冻箱）产量273.3万台，同比增长8.8%；1-11月累计产量2792.0万台，同比增长16.3%。",
+      "raw_content": "国家统计局数据显示，2026年11月中国家用冷柜（家用冷冻箱）产量273.3万台，同比增长8.8%；1-11月累计产量2792.0万台，同比增长16.3%。",
+      "category": {
+        "id": 13,
+        "name": "13"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/BEFDA4E9F410F5D0.html",
+      "out_article_url": null,
+      "in_article_title": "国家统计局：1-11月中国家用冷柜产量2792万台，同比增16.3%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46719964,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059064",
+      "published_at": "2026-12-18T05:55:28.238Z",
+      "published_at_ms": 1797573328238,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日九江品种线三次招标价格持下调5，累计下调10：35#-55#3270，60#-75#3320，30MnSi 3320，ML08AL 3350，SWRH82B-JX 3295。（单位：元/吨）",
+      "content_html": "12月18日九江品种线三次招标价格持下调5，累计下调10：35#-55#3270，60#-75#3320，30MnSi 3320，ML08AL 3350，SWRH82B-JX 3295。（单位：元/吨）",
+      "raw_content": "12月18日九江品种线三次招标价格持下调5，累计下调10：35#-55#3270，60#-75#3320，30MnSi 3320，ML08AL 3350，SWRH82B-JX 3295。（单位：元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010212",
+          "name": "优焊线",
+          "source": "relationBreed"
+        },
+        {
+          "id": "30MnSi",
+          "name": "30MnSi",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010106",
+          "name": "江西"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 228026,
+      "relation_id": 7822938,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059063",
+      "published_at": "2026-12-18T05:53:51.770Z",
+      "published_at_ms": 1797573231770,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日九江拉丝材三次出厂价格持下调5，累计下调10：含税出厂价格报3170。（单位：元/吨）",
+      "content_html": "12月18日九江拉丝材三次出厂价格持下调5，累计下调10：含税出厂价格报3170。（单位：元/吨）",
+      "raw_content": "12月18日九江拉丝材三次出厂价格持下调5，累计下调10：含税出厂价格报3170。（单位：元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010212",
+          "name": "优焊线",
+          "source": "relationBreed"
+        },
+        {
+          "id": "拉丝材",
+          "name": "拉丝材",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010106",
+          "name": "江西"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 228026,
+      "relation_id": 7822937,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059062",
+      "published_at": "2026-12-18T05:52:56.796Z",
+      "published_at_ms": 1797573176796,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日唐山建筑钢材市场价格盘中稳，现三级大螺纹2950，三级小螺纹2980，盘螺3260。（元/吨）",
+      "content_html": "12月18日唐山建筑钢材市场价格盘中稳，现三级大螺纹2950，三级小螺纹2980，盘螺3260。（元/吨）",
+      "raw_content": "12月18日唐山建筑钢材市场价格盘中稳，现三级大螺纹2950，三级小螺纹2980，盘螺3260。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010101",
+          "name": "建筑钢材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "螺纹钢",
+          "name": "螺纹钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "盘螺",
+          "name": "盘螺",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010403",
+          "name": "河北"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 210008,
+      "relation_id": 7822936,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059061",
+      "published_at": "2026-12-18T05:52:47.266Z",
+      "published_at_ms": 1797573167266,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日中午南京建筑钢材平稳，南永3280-3290，宝武长江螺纹抗震3220，江苏鸿泰抗震3170，永南马长江抗震盘螺3480-3540。",
+      "content_html": "12月18日中午南京建筑钢材平稳，南永3280-3290，宝武长江螺纹抗震3220，江苏鸿泰抗震3170，永南马长江抗震盘螺3480-3540。",
+      "raw_content": "12月18日中午南京建筑钢材平稳，南永3280-3290，宝武长江螺纹抗震3220，江苏鸿泰抗震3170，永南马长江抗震盘螺3480-3540。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010101",
+          "name": "建筑钢材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "螺纹钢",
+          "name": "螺纹钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "盘螺",
+          "name": "盘螺",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010103",
+          "name": "江苏"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 226948,
+      "relation_id": 7822935,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059060",
+      "published_at": "2026-12-18T05:52:40.599Z",
+      "published_at_ms": 1797573160599,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日秦皇岛建筑钢材价格盘中稳，抗震三大3050，φ12三级3080，抗震盘3360左右。（元/吨）",
+      "content_html": "12月18日秦皇岛建筑钢材价格盘中稳，抗震三大3050，φ12三级3080，抗震盘3360左右。（元/吨）",
+      "raw_content": "12月18日秦皇岛建筑钢材价格盘中稳，抗震三大3050，φ12三级3080，抗震盘3360左右。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010101",
+          "name": "建筑钢材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "盘螺",
+          "name": "盘螺",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040303",
+          "name": "秦皇岛"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 210008,
+      "relation_id": 7822934,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059059",
+      "published_at": "2026-12-18T05:52:17.753Z",
+      "published_at_ms": 1797573137753,
+      "timezone": "Asia/Shanghai",
+      "content_text": "Mysteel：12月18日东北铁水产量环比降1.37万吨，螺纹产量微降，线盘略增。受深冬施工停滞影响，需求走弱，螺纹及线盘社库双双累加，总库存由降转增。预计市场供需双减，价格震荡运行，下跌空间有限。",
+      "content_html": "Mysteel：12月18日东北铁水产量环比降1.37万吨，螺纹产量微降，线盘略增。受深冬施工停滞影响，需求走弱，螺纹及线盘社库双双累加，总库存由降转增。预计市场供需双减，价格震荡运行，下跌空间有限。",
+      "raw_content": "Mysteel：12月18日东北铁水产量环比降1.37万吨，螺纹产量微降，线盘略增。受深冬施工停滞影响，需求走弱，螺纹及线盘社库双双累加，总库存由降转增。预计市场供需双减，价格震荡运行，下跌空间有限。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 6,
+        "name": "6"
+      },
+      "products": [
+        {
+          "id": "01010101",
+          "name": "螺纹钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "01010102",
+          "name": "线材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "01010103",
+          "name": "盘螺",
+          "source": "relationBreed"
+        },
+        {
+          "id": "铁水",
+          "name": "铁水",
+          "source": "breedTag"
+        },
+        {
+          "id": "盘条",
+          "name": "盘条",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010501",
+          "name": "辽宁"
+        },
+        {
+          "id": "01050101",
+          "name": "沈阳"
+        },
+        {
+          "id": "01050103",
+          "name": "大连"
+        },
+        {
+          "id": "010502",
+          "name": "吉林"
+        },
+        {
+          "id": "01050201",
+          "name": "长春"
+        },
+        {
+          "id": "01050210",
+          "name": "吉林市"
+        },
+        {
+          "id": "010503",
+          "name": "黑龙江"
+        },
+        {
+          "id": "01050301",
+          "name": "哈尔滨"
+        },
+        {
+          "id": "01050308",
+          "name": "牡丹江"
+        },
+        {
+          "id": "01050310",
+          "name": "佳木斯"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//gc.mysteel.com/a/26121813/05D7895F99698011.html",
+      "out_article_url": null,
+      "in_article_title": "Mysteel数据：铁水产量回落 东北建材库存转增",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 225888,
+      "relation_id": 46719917,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059058",
+      "published_at": "2026-12-18T05:51:18.789Z",
+      "published_at_ms": 1797573078789,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【不锈钢-钢厂盘价】12月18日东方特钢无锡区域不锈钢盘价，热轧卷(4-16mm)304价格13500，涨100；316L价格27950，涨100。其他区域不锈钢盘价，热轧卷(4-16mm)304价格13550，涨100；316L价格28000，涨100。（单位：元/吨）",
+      "content_html": "【不锈钢-钢厂盘价】12月18日东方特钢无锡区域不锈钢盘价，热轧卷(4-16mm)304价格13500，涨100；316L价格27950，涨100。其他区域不锈钢盘价，热轧卷(4-16mm)304价格13550，涨100；316L价格28000，涨100。（单位：元/吨）",
+      "raw_content": "【不锈钢-钢厂盘价】12月18日东方特钢无锡区域不锈钢盘价，热轧卷(4-16mm)304价格13500，涨100；316L价格27950，涨100。其他区域不锈钢盘价，热轧卷(4-16mm)304价格13550，涨100；316L价格28000，涨100。（单位：元/吨）",
+      "category": {
+        "id": 11,
+        "name": "11"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "01021601",
+          "name": "不锈卷板",
+          "source": "relationBreed"
+        },
+        {
+          "id": "热轧宽幅板卷",
+          "name": "热轧宽幅板卷",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01010301",
+          "name": "无锡"
+        },
+        {
+          "id": "01020108",
+          "name": "佛山"
+        },
+        {
+          "id": "01",
+          "name": "国内"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//bxg.mysteel.com/a/26121813/984F881E2B95EAFF.html",
+      "out_article_url": null,
+      "in_article_title": "东方特钢全国每日盘价（2026.12.18）",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 227195,
+      "relation_id": 46719899,
+      "ai_flag": 0,
+      "platform_product_line": "hot-rolled",
+      "mapping_status": "mapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059057",
+      "published_at": "2026-12-18T05:50:03.217Z",
+      "published_at_ms": 1797573003217,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日九江品种线二次招标价格持下调5，累计下调5：35#-55#3275，60#-75#3325，30MnSi 3325，ML08AL 3355，SWRH82B-JX 3300。（单位：元/吨）",
+      "content_html": "12月18日九江品种线二次招标价格持下调5，累计下调5：35#-55#3275，60#-75#3325，30MnSi 3325，ML08AL 3355，SWRH82B-JX 3300。（单位：元/吨）",
+      "raw_content": "12月18日九江品种线二次招标价格持下调5，累计下调5：35#-55#3275，60#-75#3325，30MnSi 3325，ML08AL 3355，SWRH82B-JX 3300。（单位：元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010212",
+          "name": "优焊线",
+          "source": "relationBreed"
+        },
+        {
+          "id": "硬线",
+          "name": "硬线",
+          "source": "breedTag"
+        },
+        {
+          "id": "焊线",
+          "name": "焊线",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010106",
+          "name": "江西"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 228026,
+      "relation_id": 7822933,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059056",
+      "published_at": "2026-12-18T05:49:47.866Z",
+      "published_at_ms": 1797572987866,
+      "timezone": "Asia/Shanghai",
+      "content_text": "火山引擎升级AITrust安全体系，发布“红黄绿”分级治理框架。新能力包括AICC机密计算发布混淆推理能力、AgentSentry数据流转追踪及安全运营Agent新增代码开发安全和互联网风险治理能力。",
+      "content_html": "火山引擎升级AITrust安全体系，发布“红黄绿”分级治理框架。新能力包括AICC机密计算发布混淆推理能力、AgentSentry数据流转追踪及安全运营Agent新增代码开发安全和互联网风险治理能力。",
+      "raw_content": "火山引擎升级AITrust安全体系，发布“红黄绿”分级治理框架。新能力包括AICC机密计算发布混淆推理能力、AgentSentry数据流转追踪及安全运营Agent新增代码开发安全和互联网风险治理能力。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/8CBBF8246D6C6217.html",
+      "out_article_url": null,
+      "in_article_title": "火山引擎AI Trust安全体系升级，发布“红黄绿”分级治理框架",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46719879,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059055",
+      "published_at": "2026-12-18T05:48:46.229Z",
+      "published_at_ms": 1797572926229,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日九江拉丝材二次出厂价格持下调5，累计下调5：含税出厂价格报3175。（单位：元/吨）",
+      "content_html": "12月18日九江拉丝材二次出厂价格持下调5，累计下调5：含税出厂价格报3175。（单位：元/吨）",
+      "raw_content": "12月18日九江拉丝材二次出厂价格持下调5，累计下调5：含税出厂价格报3175。（单位：元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010212",
+          "name": "优焊线",
+          "source": "relationBreed"
+        },
+        {
+          "id": "拉丝材",
+          "name": "拉丝材",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010106",
+          "name": "江西"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 228026,
+      "relation_id": 7822932,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059054",
+      "published_at": "2026-12-18T05:48:35.404Z",
+      "published_at_ms": 1797572915404,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日湘钢12月份第三轮调价通知：各等级料型价格降20元/吨。（不含散料废钢）",
+      "content_html": "12月18日湘钢12月份第三轮调价通知：各等级料型价格降20元/吨。（不含散料废钢）",
+      "raw_content": "12月18日湘钢12月份第三轮调价通知：各等级料型价格降20元/吨。（不含散料废钢）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01030308",
+          "name": "湘潭"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 216819,
+      "relation_id": 7822931,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059053",
+      "published_at": "2026-12-18T05:48:26.919Z",
+      "published_at_ms": 1797572906919,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，淮南市场水泥主流品牌散装P.O42.5报270-280元/吨，平。",
+      "content_html": "<p>12月18日，淮南市场水泥主流品牌散装P.O42.5报270-280元/吨，平。</p>",
+      "raw_content": "<p>12月18日，淮南市场水泥主流品牌散装P.O42.5报270-280元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059052",
+      "published_at": "2026-12-18T05:48:15.929Z",
+      "published_at_ms": 1797572895929,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，亳州市场水泥主流品牌散装P.O42.5报260-270元/吨，平。",
+      "content_html": "<p>12月18日，亳州市场水泥主流品牌散装P.O42.5报260-270元/吨，平。</p>",
+      "raw_content": "<p>12月18日，亳州市场水泥主流品牌散装P.O42.5报260-270元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059051",
+      "published_at": "2026-12-18T05:48:05.121Z",
+      "published_at_ms": 1797572885121,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，淮北市场水泥主流品牌散装P.O42.5报290-325元/吨，平。",
+      "content_html": "<p>12月18日，淮北市场水泥主流品牌散装P.O42.5报290-325元/吨，平。</p>",
+      "raw_content": "<p>12月18日，淮北市场水泥主流品牌散装P.O42.5报290-325元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059050",
+      "published_at": "2026-12-18T05:47:54.011Z",
+      "published_at_ms": 1797572874011,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，马鞍山市场水泥主流品牌散装P.O42.5报290-340元/吨，平。",
+      "content_html": "<p>12月18日，马鞍山市场水泥主流品牌散装P.O42.5报290-340元/吨，平。</p>",
+      "raw_content": "<p>12月18日，马鞍山市场水泥主流品牌散装P.O42.5报290-340元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059049",
+      "published_at": "2026-12-18T05:47:21.214Z",
+      "published_at_ms": 1797572841214,
+      "timezone": "Asia/Shanghai",
+      "content_text": "马斯克在X上表示，Grok 1.7T正进行强化学习，将于下周以“Grok 4.8”名义发布，相比Grok 4.7有大幅提升，但非领先模型。此外，采用循环架构且数据质量提升的Grok 1.8T将于下周完成训练并进入强化学习阶段，预计3到4周后以“Grok 4.9”名义发布。",
+      "content_html": "马斯克在X上表示，Grok 1.7T正进行强化学习，将于下周以“Grok 4.8”名义发布，相比Grok 4.7有大幅提升，但非领先模型。此外，采用循环架构且数据质量提升的Grok 1.8T将于下周完成训练并进入强化学习阶段，预计3到4周后以“Grok 4.9”名义发布。",
+      "raw_content": "马斯克在X上表示，Grok 1.7T正进行强化学习，将于下周以“Grok 4.8”名义发布，相比Grok 4.7有大幅提升，但非领先模型。此外，采用循环架构且数据质量提升的Grok 1.8T将于下周完成训练并进入强化学习阶段，预计3到4周后以“Grok 4.9”名义发布。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/B8D450E304DF145C.html",
+      "out_article_url": null,
+      "in_article_title": "马斯克：Grok 1.7T 正进行强化学习，将于下周以 Grok 4.8的名义发布",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46719841,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059048",
+      "published_at": "2026-12-18T05:46:42.591Z",
+      "published_at_ms": 1797572802591,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，滁州市场水泥主流品牌散装P.O42.5报280-295元/吨，平。",
+      "content_html": "<p>12月18日，滁州市场水泥主流品牌散装P.O42.5报280-295元/吨，平。</p>",
+      "raw_content": "<p>12月18日，滁州市场水泥主流品牌散装P.O42.5报280-295元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059047",
+      "published_at": "2026-12-18T05:46:29.788Z",
+      "published_at_ms": 1797572789788,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，阜阳市场水泥主流品牌散装P.O42.5报290-300元/吨，平。",
+      "content_html": "<p>12月18日，阜阳市场水泥主流品牌散装P.O42.5报290-300元/吨，平。</p>",
+      "raw_content": "<p>12月18日，阜阳市场水泥主流品牌散装P.O42.5报290-300元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059046",
+      "published_at": "2026-12-18T05:46:06.556Z",
+      "published_at_ms": 1797572766556,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，蚌埠市场水泥主流品牌散装P.O42.5报295-315元/吨，平。",
+      "content_html": "<p>12月18日，蚌埠市场水泥主流品牌散装P.O42.5报295-315元/吨，平。</p>",
+      "raw_content": "<p>12月18日，蚌埠市场水泥主流品牌散装P.O42.5报295-315元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059045",
+      "published_at": "2026-12-18T05:45:57.093Z",
+      "published_at_ms": 1797572757093,
+      "timezone": "Asia/Shanghai",
+      "content_text": "青海首个绿色Token工厂建成投用，已形成2122P算力。该项目租用中国移动高原大数据中心机房，部署3个机房、152个机柜，安装H100服务器117台、4090服务器50台，消纳绿电近100万度。",
+      "content_html": "青海首个绿色Token工厂建成投用，已形成2122P算力。该项目租用中国移动高原大数据中心机房，部署3个机房、152个机柜，安装H100服务器117台、4090服务器50台，消纳绿电近100万度。",
+      "raw_content": "青海首个绿色Token工厂建成投用，已形成2122P算力。该项目租用中国移动高原大数据中心机房，部署3个机房、152个机柜，安装H100服务器117台、4090服务器50台，消纳绿电近100万度。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/831836423C0777B0.html",
+      "out_article_url": null,
+      "in_article_title": "青海首个绿色Token工厂建成投用，已形成2122P算力",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46719812,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059044",
+      "published_at": "2026-12-18T05:45:55.579Z",
+      "published_at_ms": 1797572755579,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，宿州市场水泥主流品牌散装P.O42.5报265-275元/吨，平。",
+      "content_html": "<p>12月18日，宿州市场水泥主流品牌散装P.O42.5报265-275元/吨，平。</p>",
+      "raw_content": "<p>12月18日，宿州市场水泥主流品牌散装P.O42.5报265-275元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059043",
+      "published_at": "2026-12-18T05:45:44.192Z",
+      "published_at_ms": 1797572744192,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，济宁市场水泥主流品牌散装P.O42.5报260-280元/吨，平。",
+      "content_html": "<p>12月18日，济宁市场水泥主流品牌散装P.O42.5报260-280元/吨，平。</p>",
+      "raw_content": "<p>12月18日，济宁市场水泥主流品牌散装P.O42.5报260-280元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059042",
+      "published_at": "2026-12-18T05:45:32.002Z",
+      "published_at_ms": 1797572732002,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，泰安市场水泥主流品牌散装P.O42.5报280-285元/吨，平。",
+      "content_html": "<p>12月18日，泰安市场水泥主流品牌散装P.O42.5报280-285元/吨，平。</p>",
+      "raw_content": "<p>12月18日，泰安市场水泥主流品牌散装P.O42.5报280-285元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059041",
+      "published_at": "2026-12-18T05:45:21.688Z",
+      "published_at_ms": 1797572721688,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，菏泽市场水泥主流品牌散装P.O42.5报285-325元/吨，平。",
+      "content_html": "<p>12月18日，菏泽市场水泥主流品牌散装P.O42.5报285-325元/吨，平。</p>",
+      "raw_content": "<p>12月18日，菏泽市场水泥主流品牌散装P.O42.5报285-325元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059040",
+      "published_at": "2026-12-18T05:44:43.144Z",
+      "published_at_ms": 1797572683144,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日邯郸建筑钢材价格盘中稳，φ18三级2990，φ12三级3090，抗震盘3190。（元/吨）",
+      "content_html": "12月18日邯郸建筑钢材价格盘中稳，φ18三级2990，φ12三级3090，抗震盘3190。（元/吨）",
+      "raw_content": "12月18日邯郸建筑钢材价格盘中稳，φ18三级2990，φ12三级3090，抗震盘3190。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "010101",
+          "name": "建筑钢材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "盘螺",
+          "name": "盘螺",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010403",
+          "name": "河北"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 220278,
+      "relation_id": 7822929,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059039",
+      "published_at": "2026-12-18T05:44:30.102Z",
+      "published_at_ms": 1797572670102,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日午后太原市场镀锌管价格稳，4寸*3.75mm山西正大报3950，邯郸友发报3990，唐山华岐报3900，过磅含税。（元/吨）",
+      "content_html": "12月18日午后太原市场镀锌管价格稳，4寸*3.75mm山西正大报3950，邯郸友发报3990，唐山华岐报3900，过磅含税。（元/吨）",
+      "raw_content": "12月18日午后太原市场镀锌管价格稳，4寸*3.75mm山西正大报3950，邯郸友发报3990，唐山华岐报3900，过磅含税。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "01010905",
+          "name": "镀锌管",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040401",
+          "name": "太原"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 220575,
+      "relation_id": 7822928,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059038",
+      "published_at": "2026-12-18T05:44:09.781Z",
+      "published_at_ms": 1797572649781,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日午后唐山市场热镀锌管价格稳，4寸*3.75mm唐山正元报3810，唐山华岐报3800，迁安正大报3810，唐山源泰德润3760，过磅含税。（元/吨）",
+      "content_html": "12月18日午后唐山市场热镀锌管价格稳，4寸*3.75mm唐山正元报3810，唐山华岐报3800，迁安正大报3810，唐山源泰德润3760，过磅含税。（元/吨）",
+      "raw_content": "12月18日午后唐山市场热镀锌管价格稳，4寸*3.75mm唐山正元报3810，唐山华岐报3800，迁安正大报3810，唐山源泰德润3760，过磅含税。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "01010905",
+          "name": "镀锌管",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040302",
+          "name": "唐山"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 220575,
+      "relation_id": 7822927,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059037",
+      "published_at": "2026-12-18T05:43:51.753Z",
+      "published_at_ms": 1797572631753,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日午后唐山市场焊管价格稳，4寸*3.75mm唐山华岐报3190，迁安正大报3190，唐山源泰德润报3190，过磅含税。（元/吨）",
+      "content_html": "12月18日午后唐山市场焊管价格稳，4寸*3.75mm唐山华岐报3190，迁安正大报3190，唐山源泰德润报3190，过磅含税。（元/吨）",
+      "raw_content": "12月18日午后唐山市场焊管价格稳，4寸*3.75mm唐山华岐报3190，迁安正大报3190，唐山源泰德润报3190，过磅含税。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "01010903",
+          "name": "焊管",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040302",
+          "name": "唐山"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 220575,
+      "relation_id": 7822926,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059036",
+      "published_at": "2026-12-18T05:43:34.647Z",
+      "published_at_ms": 1797572614647,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月17日，青岛5宗涉宅用地全部成交，总收金21.59亿元。地块总出让面积113420平方米，总规划建筑面积221169.92平方米。其中仅崂山区LS0603052地块产生溢价，其余4宗均以起始价成交。该崂山地块由济南海博置业有限公司、青岛青铁智能科技有限公司竞得，成交总价13.19亿元，成交楼面价19533元/平方米，溢价率28.57%。",
+      "content_html": "12月17日，青岛5宗涉宅用地全部成交，总收金21.59亿元。地块总出让面积113420平方米，总规划建筑面积221169.92平方米。其中仅崂山区LS0603052地块产生溢价，其余4宗均以起始价成交。该崂山地块由济南海博置业有限公司、青岛青铁智能科技有限公司竞得，成交总价13.19亿元，成交楼面价19533元/平方米，溢价率28.57%。",
+      "raw_content": "12月17日，青岛5宗涉宅用地全部成交，总收金21.59亿元。地块总出让面积113420平方米，总规划建筑面积221169.92平方米。其中仅崂山区LS0603052地块产生溢价，其余4宗均以起始价成交。该崂山地块由济南海博置业有限公司、青岛青铁智能科技有限公司竞得，成交总价13.19亿元，成交楼面价19533元/平方米，溢价率28.57%。",
+      "category": {
+        "id": 13,
+        "name": "13"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/D3166969B7419B31.html",
+      "out_article_url": null,
+      "in_article_title": "青岛5宗宅地收金21.59亿元",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 221060,
+      "relation_id": 46719762,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059035",
+      "published_at": "2026-12-18T05:43:15.618Z",
+      "published_at_ms": 1797572595618,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日东北地区20家样本钢厂废钢到货1.03万吨，较上一工作日无变化。",
+      "content_html": "12月18日东北地区20家样本钢厂废钢到货1.03万吨，较上一工作日无变化。",
+      "raw_content": "12月18日东北地区20家样本钢厂废钢到货1.03万吨，较上一工作日无变化。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 4,
+        "name": "4"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "0105",
+          "name": "东北"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 223887,
+      "relation_id": 7822925,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059034",
+      "published_at": "2026-12-18T05:41:40.276Z",
+      "published_at_ms": 1797572500276,
+      "timezone": "Asia/Shanghai",
+      "content_text": "新易盛表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。",
+      "content_html": "新易盛表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。",
+      "raw_content": "新易盛表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/9451504EDD2CC4A6.html",
+      "out_article_url": null,
+      "in_article_title": "新易盛：1.6T光模块已进入大规模放量阶段",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46719739,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059033",
+      "published_at": "2026-12-18T05:41:29.044Z",
+      "published_at_ms": 1797572489044,
+      "timezone": "Asia/Shanghai",
+      "content_text": "中天常州发布12月18日硅铁招标公告，采购品种为硅铁，规格型号为FeSi75-B，采购数量为800吨，开标时间为12月21日11:00。",
+      "content_html": "中天常州发布12月18日硅铁招标公告，采购品种为硅铁，规格型号为FeSi75-B，采购数量为800吨，开标时间为12月21日11:00。",
+      "raw_content": "中天常州发布12月18日硅铁招标公告，采购品种为硅铁，规格型号为FeSi75-B，采购数量为800吨，开标时间为12月21日11:00。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [
+        {
+          "id": "03030101",
+          "name": "硅铁",
+          "source": "relationBreed"
+        },
+        {
+          "id": "硅铁75",
+          "name": "硅铁75",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": "中天钢铁集团",
+      "source_url": null,
+      "in_article_url": "//thj.mysteel.com/a/26121813/DE37FB7C40C457B9.html",
+      "out_article_url": null,
+      "in_article_title": "中天常州12月18日硅铁招标公告",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 221608,
+      "relation_id": 46719735,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059032",
+      "published_at": "2026-12-18T05:41:28.294Z",
+      "published_at_ms": 1797572488294,
+      "timezone": "Asia/Shanghai",
+      "content_text": "海关总署数据显示，11月中国出口微波炉609万台，同比增长6.1%；1-11月累计出口6505万台，同比增长2.5%。",
+      "content_html": "海关总署数据显示，11月中国出口微波炉609万台，同比增长6.1%；1-11月累计出口6505万台，同比增长2.5%。",
+      "raw_content": "海关总署数据显示，11月中国出口微波炉609万台，同比增长6.1%；1-11月累计出口6505万台，同比增长2.5%。",
+      "category": {
+        "id": 13,
+        "name": "13"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/84878089AA302E2C.html",
+      "out_article_url": null,
+      "in_article_title": "海关总署：11月中国出口微波炉609万台，同比增6.1%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46719733,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059031",
+      "published_at": "2026-12-18T05:40:36.457Z",
+      "published_at_ms": 1797572436457,
+      "timezone": "Asia/Shanghai",
+      "content_text": "Mysteel煤焦：12月18日内蒙古市场某部分主流电石企业兰炭采购价格上调，中料上调70元/吨执行990元/吨，小料上调70元/吨执行980元/吨的，均出厂价承兑含税，自12月19日到厂执行。",
+      "content_html": "Mysteel煤焦：12月18日内蒙古市场某部分主流电石企业兰炭采购价格上调，中料上调70元/吨执行990元/吨，小料上调70元/吨执行980元/吨的，均出厂价承兑含税，自12月19日到厂执行。",
+      "raw_content": "Mysteel煤焦：12月18日内蒙古市场某部分主流电石企业兰炭采购价格上调，中料上调70元/吨执行990元/吨，小料上调70元/吨执行980元/吨的，均出厂价承兑含税，自12月19日到厂执行。",
+      "category": {
+        "id": 12,
+        "name": "12"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "0505",
+          "name": "兰炭",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01",
+          "name": "国内"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 222332,
+      "relation_id": 7822924,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059030",
+      "published_at": "2026-12-18T05:40:01.962Z",
+      "published_at_ms": 1797572401962,
+      "timezone": "Asia/Shanghai",
+      "content_text": "TrendForce集邦咨询数据显示，2026年第三季度全球前十大无晶圆厂IC设计厂商营收同比增长81%，达1685.7亿美元。",
+      "content_html": "TrendForce集邦咨询数据显示，2026年第三季度全球前十大无晶圆厂IC设计厂商营收同比增长81%，达1685.7亿美元。",
+      "raw_content": "TrendForce集邦咨询数据显示，2026年第三季度全球前十大无晶圆厂IC设计厂商营收同比增长81%，达1685.7亿美元。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/5719F2DD6B269E5F.html",
+      "out_article_url": null,
+      "in_article_title": "机构：三季度全球前十大IC设计厂商营收同比增长81%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46719714,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059029",
+      "published_at": "2026-12-18T05:39:12.431Z",
+      "published_at_ms": 1797572352431,
+      "timezone": "Asia/Shanghai",
+      "content_text": "海关总署数据显示，11月中国出口吸尘器1545万台，同比增长9.4%；1-11月累计出口16640万台，同比增长9.0%。",
+      "content_html": "海关总署数据显示，11月中国出口吸尘器1545万台，同比增长9.4%；1-11月累计出口16640万台，同比增长9.0%。",
+      "raw_content": "海关总署数据显示，11月中国出口吸尘器1545万台，同比增长9.4%；1-11月累计出口16640万台，同比增长9.0%。",
+      "category": {
+        "id": 13,
+        "name": "13"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/1436EDBF83CAC145.html",
+      "out_article_url": null,
+      "in_article_title": "海关总署：11月中国出口吸尘器1545万台，同比增9.4%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46719703,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059028",
+      "published_at": "2026-12-18T05:38:00.620Z",
+      "published_at_ms": 1797572280620,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，河北市场99.7%氧化锌价格22405元/吨，99%氧化锌价格19700元/吨；江苏市场99.7%氧化锌价格22560元/吨；山东市场99.7%氧化锌价格22280元/吨。",
+      "content_html": "12月18日，河北市场99.7%氧化锌价格22405元/吨，99%氧化锌价格19700元/吨；江苏市场99.7%氧化锌价格22560元/吨；山东市场99.7%氧化锌价格22280元/吨。",
+      "raw_content": "12月18日，河北市场99.7%氧化锌价格22405元/吨，99%氧化锌价格19700元/吨；江苏市场99.7%氧化锌价格22560元/吨；山东市场99.7%氧化锌价格22280元/吨。",
+      "category": {
+        "id": 4,
+        "name": "4"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "020404",
+          "name": "氧化锌",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01",
+          "name": "国内"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 228153,
+      "relation_id": 7822922,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059027",
+      "published_at": "2026-12-18T05:37:58.270Z",
+      "published_at_ms": 1797572278270,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，合肥市场水泥主流品牌散装P.O42.5报310-330元/吨，平。",
+      "content_html": "<p>12月18日，合肥市场水泥主流品牌散装P.O42.5报310-330元/吨，平。</p>",
+      "raw_content": "<p>12月18日，合肥市场水泥主流品牌散装P.O42.5报310-330元/吨，平。</p>",
+      "category": {
+        "id": 6,
+        "name": "6"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "1001",
+          "name": "水泥",
+          "source": "relationBreed"
+        },
+        {
+          "id": "P.O42.5水泥",
+          "name": "P.O42.5水泥",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 226578,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059026",
+      "published_at": "2026-12-18T05:37:37.822Z",
+      "published_at_ms": 1797572257822,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日韶关粤韶废钢到厂价，执行价跌10：优重2060，钢筋压2060，重废2040，分割1980-2010，厚剪-料1950，剪料1790-1910，油桶盖1840，纯镀锌压1840，，纯角铁水管压1840，马口铁1810-1880，工业碎料1940-2010，刨丝停收，不含税。",
+      "content_html": "12月18日韶关粤韶废钢到厂价，执行价跌10：优重2060，钢筋压2060，重废2040，分割1980-2010，厚剪-料1950，剪料1790-1910，油桶盖1840，纯镀锌压1840，，纯角铁水管压1840，马口铁1810-1880，工业碎料1940-2010，刨丝停收，不含税。",
+      "raw_content": "12月18日韶关粤韶废钢到厂价，执行价跌10：优重2060，钢筋压2060，重废2040，分割1980-2010，厚剪-料1950，剪料1790-1910，油桶盖1840，纯镀锌压1840，，纯角铁水管压1840，马口铁1810-1880，工业碎料1940-2010，刨丝停收，不含税。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "镀锌压块",
+          "name": "镀锌压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "重废Ⅱ类",
+          "name": "重废Ⅱ类",
+          "source": "breedTag"
+        },
+        {
+          "id": "破碎料",
+          "name": "破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01020107",
+          "name": "韶关"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 209768,
+      "relation_id": 7822919,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059025",
+      "published_at": "2026-12-18T05:32:10.600Z",
+      "published_at_ms": 1797571930600,
+      "timezone": "Asia/Shanghai",
+      "content_text": "海关总署数据显示，11月中国出口家用电器40880万台，同比增长10.1%；1-11月累计出口441767万台，同比增长8.2%。",
+      "content_html": "海关总署数据显示，11月中国出口家用电器40880万台，同比增长10.1%；1-11月累计出口441767万台，同比增长8.2%。",
+      "raw_content": "海关总署数据显示，11月中国出口家用电器40880万台，同比增长10.1%；1-11月累计出口441767万台，同比增长8.2%。",
+      "category": {
+        "id": 13,
+        "name": "13"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121813/D6EAA9DFA95E42EA.html",
+      "out_article_url": null,
+      "in_article_title": "海关总署：11月中国出口家用电器40880万台，同比增10.1%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46719598,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059024",
+      "published_at": "2026-12-18T05:30:00.000Z",
+      "published_at_ms": 1797571800000,
+      "timezone": "Asia/Shanghai",
+      "content_text": "截至12月18日12：00，江苏地区钢厂铁水与废钢价差相比，铁水与废钢价格相比高152元/吨。（注：已考虑到废钢入炉造成的损耗等问题，此数据仅为当天即时成本理论值，且不含到厂物流成本）。",
+      "content_html": "截至12月18日12：00，江苏地区钢厂铁水与废钢价差相比，铁水与废钢价格相比高152元/吨。（注：已考虑到废钢入炉造成的损耗等问题，此数据仅为当天即时成本理论值，且不含到厂物流成本）。",
+      "raw_content": "截至12月18日12：00，江苏地区钢厂铁水与废钢价差相比，铁水与废钢价格相比高152元/吨。（注：已考虑到废钢入炉造成的损耗等问题，此数据仅为当天即时成本理论值，且不含到厂物流成本）。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [
+        {
+          "id": "030604",
+          "name": "普碳废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "铁水",
+          "name": "铁水",
+          "source": "breedTag"
+        },
+        {
+          "id": "废钢",
+          "name": "废钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "0101",
+          "name": "华东"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": "http://feigang.mysteel.com/a/26121809/6BB32CFE53EFE901.html",
+      "in_article_url": "http://feigang.mysteel.com/a/26121809/6BB32CFE53EFE901.html",
+      "out_article_url": null,
+      "in_article_title": "Mysteel数据：江苏废钢与铁水成本即时价差监测（20261218）",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 220087,
+      "relation_id": 46713905,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059023",
+      "published_at": "2026-12-18T05:15:50.271Z",
+      "published_at_ms": 1797570950271,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月17日，山西省能源局发布关于2026年第四批拟废止风电光伏发电项目规模清单的公示，拟对娄烦县中环100MW集中式光伏发电等33个项目、规模240.25万千瓦进行废止。",
+      "content_html": "12月17日，山西省能源局发布关于2026年第四批拟废止风电光伏发电项目规模清单的公示，拟对娄烦县中环100MW集中式光伏发电等33个项目、规模240.25万千瓦进行废止。",
+      "raw_content": "12月17日，山西省能源局发布关于2026年第四批拟废止风电光伏发电项目规模清单的公示，拟对娄烦县中环100MW集中式光伏发电等33个项目、规模240.25万千瓦进行废止。",
+      "category": {
+        "id": 14,
+        "name": "14"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [
+        {
+          "id": "1112",
+          "name": "光伏材料",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [],
+      "source_name": "山西省能源局",
+      "source_url": null,
+      "in_article_url": "//xny.mysteel.com/a/26121813/4E946C4F2B13B0BE.html",
+      "out_article_url": null,
+      "in_article_title": "2.4GW！山西2026年第四批拟废止风光项目清单公示",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46719552,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
     {
       "news_id": "5059022",
       "published_at": "2026-12-18T04:53:27.604Z",
@@ -15720,16 +18827,16 @@
           "name": "济宁"
         },
         {
+          "id": "01010211",
+          "name": "日照"
+        },
+        {
           "id": "01010212",
           "name": "临沂"
         },
         {
           "id": "01010216",
           "name": "东营"
-        },
-        {
-          "id": "01010211",
-          "name": "日照"
         }
       ],
       "source_name": "我的钢铁网(Mysteel)",
@@ -56456,12 +59563,12 @@
           "name": "乐山"
         },
         {
-          "id": "01060207",
-          "name": "凉山"
-        },
-        {
           "id": "01060219",
           "name": "雅安"
+        },
+        {
+          "id": "01060207",
+          "name": "凉山"
         }
       ],
       "source_name": "百年建筑网",
@@ -131359,12 +134466,12 @@
   ],
   "quality": {
     "raw_count": 2600,
-    "accepted_count": 2489,
-    "rejected_count": 111,
+    "accepted_count": 2554,
+    "rejected_count": 46,
     "deduped_count": 0,
-    "missing_source_link_count": 2194,
-    "missing_product_count": 49,
-    "malformed_content_count": 111,
+    "missing_source_link_count": 2258,
+    "missing_product_count": 62,
+    "malformed_content_count": 46,
     "duplicate_group_count": 0,
     "warnings": [
       "API 报告总量超过本次分页采集量；快照仅覆盖目标日期窗口，需按分类/地区拆分请求补全。"
