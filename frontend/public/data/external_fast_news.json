@@ -6,10 +6,10 @@
     "dashboard_url": "https://www.mysteel.com/fastcomment/#/",
     "api_url": "https://openapi.mysteel.com/without_sign/newsflash/flashnews/query_by_tags.htm",
     "taxonomy_url": "https://a.mysteelcdn.com/common/publish/newsflash/newsflash_column.json",
-    "captured_at": "2026-12-19T06:03:49.839Z",
+    "captured_at": "2026-12-19T15:25:06.876Z",
     "coverage_start": "2026-12-19",
     "coverage_end": "2026-12-19",
-    "latest_published_at": "2026-12-19T05:41:44.842Z",
+    "latest_published_at": "2026-12-19T12:26:58.448Z",
     "timezone": "Asia/Shanghai",
     "fetch_mode": "api",
     "request_params": {
@@ -23,17 +23,18 @@
         ]
       ]
     },
-    "raw_sha256": "cbf95e334f6116aee0e9a339547e26aaef6aadb40126cc35bff2f5f31994b34b",
+    "raw_sha256": "82eb13693aff32531e26b8ee43b19d66073afdc9e876894fafbd23a288443e86",
     "taxonomy_sha256": "c98f5bfdacde3401c98ea8f43bac3ca63d35b569f6aad3e1fff2f39b58a0dbf3",
     "response_sha256": [
-      "21d37a684dca25e55efeb0833f79c8c7fff7f081cfdf5829e5f53b91ffd76eba"
+      "ca681b182b7c431ab27ed989cb9529019974d7a8c685a1225e6d3af0b3065087",
+      "270312e6a36022e6bdc3f2ca67c85acaca5ec7bf1c065ebf9c1516a1e00cebb1"
     ],
-    "page_count": 1,
+    "page_count": 2,
     "reported_total": 10000,
     "truncation_detected": true,
     "watermark": {
-      "publisher_time_ms": 1797658904842,
-      "id": "5059561"
+      "publisher_time_ms": 1797683218448,
+      "id": "5059608"
     },
     "retry": {
       "attempts": 3,
@@ -43,6 +44,1929 @@
     }
   },
   "items": [
+    {
+      "news_id": "5059608",
+      "published_at": "2026-12-19T12:26:58.448Z",
+      "published_at_ms": 1797683218448,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月19日九江卷板厂生铁暖气片价格不变，其余料型价格下调10元/吨，最新执行价：特级破碎料2190，特一级破碎料2170，一级-破碎料2150；一级电炉料2270，二级电炉料2240，三级电炉料2200，旧镀锌压块、纯龙骨压块1920，新08铝压块、冷板压块2070，钢筋小压块2190，生铁2140，生铁暖气片2150，钢筋头2230，架子管2140，冲料2050",
+      "content_html": "12月19日九江卷板厂生铁暖气片价格不变，其余料型价格下调10元/吨，最新执行价：特级破碎料2190，特一级破碎料2170，一级-破碎料2150；一级电炉料2270，二级电炉料2240，三级电炉料2200，旧镀锌压块、纯龙骨压块1920，新08铝压块、冷板压块2070，钢筋小压块2190，生铁2140，生铁暖气片2150，钢筋头2230，架子管2140，冲料2050",
+      "raw_content": "12月19日九江卷板厂生铁暖气片价格不变，其余料型价格下调10元/吨，最新执行价：特级破碎料2190，特一级破碎料2170，一级-破碎料2150；一级电炉料2270，二级电炉料2240，三级电炉料2200，旧镀锌压块、纯龙骨压块1920，新08铝压块、冷板压块2070，钢筋小压块2190，生铁2140，生铁暖气片2150，钢筋头2230，架子管2140，冲料2050",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "030604",
+          "name": "普碳废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "二级破碎料",
+          "name": "二级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "三级破碎料",
+          "name": "三级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "特级破碎料",
+          "name": "特级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "生铁",
+          "name": "生铁",
+          "source": "breedTag"
+        },
+        {
+          "id": "一级破碎料",
+          "name": "一级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋头",
+          "name": "钢筋头",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "08铝压块",
+          "name": "08铝压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "冷板压块",
+          "name": "冷板压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "脚手架管",
+          "name": "脚手架管",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040302",
+          "name": "唐山"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 215826,
+      "relation_id": 7823336,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059607",
+      "published_at": "2026-12-19T12:26:18.404Z",
+      "published_at_ms": 1797683178404,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月19日唐山燕钢废钢最新价：重型一2250，优质2230，重型二2230，重A2210，重B2110，中A2170，中B2070，优质铸铁2090，普通铸铁1890，大件剪切2180；炉料一2120，炉料二2070，镀锌压块2000，散片2090；一级剪切料2020，二级剪切料2000，彩钢散片1830，北京码边料1750，不含税。",
+      "content_html": "12月19日唐山燕钢废钢最新价：重型一2250，优质2230，重型二2230，重A2210，重B2110，中A2170，中B2070，优质铸铁2090，普通铸铁1890，大件剪切2180；炉料一2120，炉料二2070，镀锌压块2000，散片2090；一级剪切料2020，二级剪切料2000，彩钢散片1830，北京码边料1750，不含税。",
+      "raw_content": "12月19日唐山燕钢废钢最新价：重型一2250，优质2230，重型二2230，重A2210，重B2110，中A2170，中B2070，优质铸铁2090，普通铸铁1890，大件剪切2180；炉料一2120，炉料二2070，镀锌压块2000，散片2090；一级剪切料2020，二级剪切料2000，彩钢散片1830，北京码边料1750，不含税。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "镀锌压块",
+          "name": "镀锌压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "彩钢瓦",
+          "name": "彩钢瓦",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040302",
+          "name": "唐山"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 215826,
+      "relation_id": 7823335,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059606",
+      "published_at": "2026-12-19T12:25:39.980Z",
+      "published_at_ms": 1797683139980,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月20日老东海废钢参考价,优质A≥15mm2270,优质B≥12mm2250,优质C≥10mm2220,重A≥8mm2190,重B≥6mm2150,重C≥4mm2110,重D≥3mm2050,矽钢片瓜子料2150,矽钢片三角片2150,冷热轧小料2-4厚2190,冷热轧小料1-2厚2150,08铝小料2110,无缝管头2190,模具钢2270,钢筋头2270,火车轮2270,道轨钢2270",
+      "content_html": "12月20日老东海废钢参考价,优质A≥15mm2270,优质B≥12mm2250,优质C≥10mm2220,重A≥8mm2190,重B≥6mm2150,重C≥4mm2110,重D≥3mm2050,矽钢片瓜子料2150,矽钢片三角片2150,冷热轧小料2-4厚2190,冷热轧小料1-2厚2150,08铝小料2110,无缝管头2190,模具钢2270,钢筋头2270,火车轮2270,道轨钢2270",
+      "raw_content": "12月20日老东海废钢参考价,优质A≥15mm2270,优质B≥12mm2250,优质C≥10mm2220,重A≥8mm2190,重B≥6mm2150,重C≥4mm2110,重D≥3mm2050,矽钢片瓜子料2150,矽钢片三角片2150,冷热轧小料2-4厚2190,冷热轧小料1-2厚2150,08铝小料2110,无缝管头2190,模具钢2270,钢筋头2270,火车轮2270,道轨钢2270",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "合金废钢",
+          "name": "合金废钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040302",
+          "name": "唐山"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 215826,
+      "relation_id": 7823334,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059605",
+      "published_at": "2026-12-19T12:24:13.154Z",
+      "published_at_ms": 1797683053154,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月19日邢台德龙废钢价格调整，具体以价格表为准。",
+      "content_html": "12月19日邢台德龙废钢价格调整，具体以价格表为准。",
+      "raw_content": "12月19日邢台德龙废钢价格调整，具体以价格表为准。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040305",
+          "name": "邢台"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 215826,
+      "relation_id": 7823333,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059604",
+      "published_at": "2026-12-19T11:37:45.059Z",
+      "published_at_ms": 1797680265059,
+      "timezone": "Asia/Shanghai",
+      "content_text": "Anthropic宣布扩大Claude安全限制，禁止用户利用其模型开展大模型预训练研究，触发限制将切换至旧版模型。公司调整训练方式以减缓能力提升，防止模型能力大幅超越Opus 5.5。联合创始人兼负责任扩展官Sam McCandlish称此举旨在防范算力放大器被滥用导致风险扩散。Anthropic自身研究不受限，但将推迟预训练并引入外部评估。",
+      "content_html": "Anthropic宣布扩大Claude安全限制，禁止用户利用其模型开展大模型预训练研究，触发限制将切换至旧版模型。公司调整训练方式以减缓能力提升，防止模型能力大幅超越Opus 5.5。联合创始人兼负责任扩展官Sam McCandlish称此举旨在防范算力放大器被滥用导致风险扩散。Anthropic自身研究不受限，但将推迟预训练并引入外部评估。",
+      "raw_content": "Anthropic宣布扩大Claude安全限制，禁止用户利用其模型开展大模型预训练研究，触发限制将切换至旧版模型。公司调整训练方式以减缓能力提升，防止模型能力大幅超越Opus 5.5。联合创始人兼负责任扩展官Sam McCandlish称此举旨在防范算力放大器被滥用导致风险扩散。Anthropic自身研究不受限，但将推迟预训练并引入外部评估。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网",
+      "source_url": "https://news.mysteel.com/a/26121919/C87933842983FDC5.html",
+      "in_article_url": "https://news.mysteel.com/a/26121919/C87933842983FDC5.html",
+      "out_article_url": null,
+      "in_article_title": "Anthropic，将全面拦截用户大模型预训练研究",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46723160,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059603",
+      "published_at": "2026-12-19T11:33:41.775Z",
+      "published_at_ms": 1797680021775,
+      "timezone": "Asia/Shanghai",
+      "content_text": "甲骨文为OpenAI在新墨西哥州建设大型数据中心的配套天然气管道项目再度推迟三个月。管道开发商Energy Transfer LP提交文件显示，绿辣椒管道计划投运日期调整为5月17日，此前目标为2月1日，这是继原定2026年8月15日后的第二次延期。Energy Transfer与甲骨文已敦促联邦监管机构加快审批，警示延期可能拖累“木星计划”数据中心投产。",
+      "content_html": "甲骨文为OpenAI在新墨西哥州建设大型数据中心的配套天然气管道项目再度推迟三个月。管道开发商Energy Transfer LP提交文件显示，绿辣椒管道计划投运日期调整为5月17日，此前目标为2月1日，这是继原定2026年8月15日后的第二次延期。Energy Transfer与甲骨文已敦促联邦监管机构加快审批，警示延期可能拖累“木星计划”数据中心投产。",
+      "raw_content": "甲骨文为OpenAI在新墨西哥州建设大型数据中心的配套天然气管道项目再度推迟三个月。管道开发商Energy Transfer LP提交文件显示，绿辣椒管道计划投运日期调整为5月17日，此前目标为2月1日，这是继原定2026年8月15日后的第二次延期。Energy Transfer与甲骨文已敦促联邦监管机构加快审批，警示延期可能拖累“木星计划”数据中心投产。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网",
+      "source_url": "https://news.mysteel.com/a/26121919/AC9EBFD25FEF1054.html",
+      "in_article_url": "https://news.mysteel.com/a/26121919/AC9EBFD25FEF1054.html",
+      "out_article_url": null,
+      "in_article_title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46723158,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059602",
+      "published_at": "2026-12-19T11:24:17.753Z",
+      "published_at_ms": 1797679457753,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月19日，截至发稿，3家钢厂发布废钢调价。1家钢厂上涨，涨幅在15-20元/吨。",
+      "content_html": "12月19日，截至发稿，3家钢厂发布废钢调价。1家钢厂上涨，涨幅在15-20元/吨。",
+      "raw_content": "12月19日，截至发稿，3家钢厂发布废钢调价。1家钢厂上涨，涨幅在15-20元/吨。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [
+        {
+          "id": "废钢",
+          "name": "废钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26121919/BB220B2B34C222AD.html",
+      "out_article_url": null,
+      "in_article_title": "1涨2跌丨12月19日废钢调价汇总",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 207700,
+      "relation_id": 46723157,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059601",
+      "published_at": "2026-12-19T11:21:14.508Z",
+      "published_at_ms": 1797679274508,
+      "timezone": "Asia/Shanghai",
+      "content_text": "芯天下通过港交所主板上市聆讯。公司2026年上半年营收5.29亿元，净利润1.98亿元。主力产品SLC NAND闪存销量下跌49.4%，平均售价上涨443.9%至20.34元，为公司第一大收入来源。",
+      "content_html": "芯天下通过港交所主板上市聆讯。公司2026年上半年营收5.29亿元，净利润1.98亿元。主力产品SLC NAND闪存销量下跌49.4%，平均售价上涨443.9%至20.34元，为公司第一大收入来源。",
+      "raw_content": "芯天下通过港交所主板上市聆讯。公司2026年上半年营收5.29亿元，净利润1.98亿元。主力产品SLC NAND闪存销量下跌49.4%，平均售价上涨443.9%至20.34元，为公司第一大收入来源。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网",
+      "source_url": "https://news.mysteel.com/a/26121919/41B400AF5F7FAB91.html",
+      "in_article_url": "https://news.mysteel.com/a/26121919/41B400AF5F7FAB91.html",
+      "out_article_url": null,
+      "in_article_title": "存储芯片“小巨人”芯天下通过IPO聆讯，主力产品量跌价扬",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46723156,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059600",
+      "published_at": "2026-12-19T11:14:37.150Z",
+      "published_at_ms": 1797678877150,
+      "timezone": "Asia/Shanghai",
+      "content_text": "联讯仪器公告称，公司“存储测试设备研发及产业化建设项目”实施主体之一武汉联讯拟增资扩股引入投资人长鑫芯越。长鑫芯越以5000万元认缴新增注册资本400万元，取得增资后16.67%股权。此举旨在增强武汉联讯在存储测试设备领域的竞争力。同时，联讯仪器公告，调整募投项目实施主体，形成苏州、武汉、合肥三地共同实施格局。",
+      "content_html": "联讯仪器公告称，公司“存储测试设备研发及产业化建设项目”实施主体之一武汉联讯拟增资扩股引入投资人长鑫芯越。长鑫芯越以5000万元认缴新增注册资本400万元，取得增资后16.67%股权。此举旨在增强武汉联讯在存储测试设备领域的竞争力。同时，联讯仪器公告，调整募投项目实施主体，形成苏州、武汉、合肥三地共同实施格局。",
+      "raw_content": "联讯仪器公告称，公司“存储测试设备研发及产业化建设项目”实施主体之一武汉联讯拟增资扩股引入投资人长鑫芯越。长鑫芯越以5000万元认缴新增注册资本400万元，取得增资后16.67%股权。此举旨在增强武汉联讯在存储测试设备领域的竞争力。同时，联讯仪器公告，调整募投项目实施主体，形成苏州、武汉、合肥三地共同实施格局。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网",
+      "source_url": "https://news.mysteel.com/a/26121919/4719EB563615F55E.html",
+      "in_article_url": "https://news.mysteel.com/a/26121919/4719EB563615F55E.html",
+      "out_article_url": null,
+      "in_article_title": "长鑫产业布局再落一子！旗下直投平台拟5000万元投资存储测试设备",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46723155,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059599",
+      "published_at": "2026-12-19T11:07:20.367Z",
+      "published_at_ms": 1797678440367,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月18日，OpenAI发布GPT-Live-1.2语音模型，支持全双工视频，能同时听、说、看并实时调整回答。该模型新增15种语音含中文普通话，在多项基准测试中领先。API向开发者开放，纯语音模式每分钟0.05美元，视频模式每分钟0.07美元。",
+      "content_html": "12月18日，OpenAI发布GPT-Live-1.2语音模型，支持全双工视频，能同时听、说、看并实时调整回答。该模型新增15种语音含中文普通话，在多项基准测试中领先。API向开发者开放，纯语音模式每分钟0.05美元，视频模式每分钟0.07美元。",
+      "raw_content": "12月18日，OpenAI发布GPT-Live-1.2语音模型，支持全双工视频，能同时听、说、看并实时调整回答。该模型新增15种语音含中文普通话，在多项基准测试中领先。API向开发者开放，纯语音模式每分钟0.05美元，视频模式每分钟0.07美元。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网",
+      "source_url": "https://news.mysteel.com/a/26121919/EE8A05F5647FEE74.html",
+      "in_article_url": "https://news.mysteel.com/a/26121919/EE8A05F5647FEE74.html",
+      "out_article_url": null,
+      "in_article_title": "OpenAI升级语音模型，ChatGPT向真人交流体验再进一步",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46723154,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059598",
+      "published_at": "2026-12-19T11:04:11.708Z",
+      "published_at_ms": 1797678251708,
+      "timezone": "Asia/Shanghai",
+      "content_text": "国家能源局数据显示，11月全社会用电量8720亿千瓦时，同比增长4.3%，为下半年来最高增速。其中第三产业用电量同比增长11.7%，充换电服务业、互联网数据服务用电量增速分别达67.2%、36.3%。1—11月累计用电量98162亿千瓦时，同比增长3.7%。其中高技术及装备制造业用电量同比增长8.4%，充换电服务业、互联网数据服务用电量增速分别为57.1%、40.3%。",
+      "content_html": "国家能源局数据显示，11月全社会用电量8720亿千瓦时，同比增长4.3%，为下半年来最高增速。其中第三产业用电量同比增长11.7%，充换电服务业、互联网数据服务用电量增速分别达67.2%、36.3%。1—11月累计用电量98162亿千瓦时，同比增长3.7%。其中高技术及装备制造业用电量同比增长8.4%，充换电服务业、互联网数据服务用电量增速分别为57.1%、40.3%。",
+      "raw_content": "国家能源局数据显示，11月全社会用电量8720亿千瓦时，同比增长4.3%，为下半年来最高增速。其中第三产业用电量同比增长11.7%，充换电服务业、互联网数据服务用电量增速分别达67.2%、36.3%。1—11月累计用电量98162亿千瓦时，同比增长3.7%。其中高技术及装备制造业用电量同比增长8.4%，充换电服务业、互联网数据服务用电量增速分别为57.1%、40.3%。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网",
+      "source_url": "https://news.mysteel.com/a/26121919/18F090E9C70BEB63.html",
+      "in_article_url": "https://news.mysteel.com/a/26121919/18F090E9C70BEB63.html",
+      "out_article_url": null,
+      "in_article_title": "国家能源局：11月互联网数据服务用电量增速达36.3%",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 216059,
+      "relation_id": 46723153,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059597",
+      "published_at": "2026-12-19T10:43:19.054Z",
+      "published_at_ms": 1797676999054,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】大会主持人任竹倩宣布，12月19日的会议议程结束！行业大咖的深度分享、前沿观点的精彩碰撞，让这场思想盛宴干货满满。明天上午，更多重磅议题、独家洞察与实战研判即将登场，敬请锁定直播，不见不散！",
+      "content_html": "【我的钢铁年会】大会主持人任竹倩宣布，12月19日的会议议程结束！行业大咖的深度分享、前沿观点的精彩碰撞，让这场思想盛宴干货满满。明天上午，更多重磅议题、独家洞察与实战研判即将登场，敬请锁定直播，不见不散！",
+      "raw_content": "【我的钢铁年会】大会主持人任竹倩宣布，12月19日的会议议程结束！行业大咖的深度分享、前沿观点的精彩碰撞，让这场思想盛宴干货满满。明天上午，更多重磅议题、独家洞察与实战研判即将登场，敬请锁定直播，不见不散！",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 220399,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059596",
+      "published_at": "2026-12-19T10:33:31.581Z",
+      "published_at_ms": 1797676411581,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】镔钢集团能源副总工程师兼双碳管理办公室主任宋志浩：镔鑫钢铁根据低碳要求，形成了钢园联产、钢城联产、钢农联产及钢化联产四大低碳战略转型的思维，使能源实现二次利用。",
+      "content_html": "<p>【我的钢铁年会】镔钢集团能源副总工程师兼双碳管理办公室主任宋志浩：镔鑫钢铁根据低碳要求，形成了钢园联产、钢城联产、钢农联产及钢化联产四大低碳战略转型的思维，使能源实现二次利用。</p>",
+      "raw_content": "<p>【我的钢铁年会】镔钢集团能源副总工程师兼双碳管理办公室主任宋志浩：镔鑫钢铁根据低碳要求，形成了钢园联产、钢城联产、钢农联产及钢化联产四大低碳战略转型的思维，使能源实现二次利用。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059595",
+      "published_at": "2026-12-19T10:33:30.725Z",
+      "published_at_ms": 1797676410725,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】永锋集团董事长特别助理李元鹏：精益筑牢生产稳定根基，数智化放大管理成效，基础不扎实，智能化投入很难兑现效益。行业竞争本质是人才竞争，低碳指标或将成为企业优劣的分水岭；国内人均储钢量尚存增长空间，企业要持续培育人才，依托岗位创新、人员培训夯实精益底座，把握长期发展机会。",
+      "content_html": "【我的钢铁年会】永锋集团董事长特别助理李元鹏：精益筑牢生产稳定根基，数智化放大管理成效，基础不扎实，智能化投入很难兑现效益。行业竞争本质是人才竞争，低碳指标或将成为企业优劣的分水岭；国内人均储钢量尚存增长空间，企业要持续培育人才，依托岗位创新、人员培训夯实精益底座，把握长期发展机会。",
+      "raw_content": "【我的钢铁年会】永锋集团董事长特别助理李元鹏：精益筑牢生产稳定根基，数智化放大管理成效，基础不扎实，智能化投入很难兑现效益。行业竞争本质是人才竞争，低碳指标或将成为企业优劣的分水岭；国内人均储钢量尚存增长空间，企业要持续培育人才，依托岗位创新、人员培训夯实精益底座，把握长期发展机会。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [
+        {
+          "id": "钢材",
+          "name": "钢材",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 220399,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059593",
+      "published_at": "2026-12-19T10:17:14.709Z",
+      "published_at_ms": 1797675434709,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】生态环境部环境发展中心、中环联合认证中心副总经理崔晓冬：国际气候变化形势与国内碳治理体系的日趋完善，倒逼钢铁行业将碳纳入精细化管理，数智化工具在这个进程中起到了关键作用。",
+      "content_html": "<p>【我的钢铁年会】生态环境部环境发展中心、中环联合认证中心副总经理崔晓冬：国际气候变化形势与国内碳治理体系的日趋完善，倒逼钢铁行业将碳纳入精细化管理，数智化工具在这个进程中起到了关键作用。</p>",
+      "raw_content": "<p>【我的钢铁年会】生态环境部环境发展中心、中环联合认证中心副总经理崔晓冬：国际气候变化形势与国内碳治理体系的日趋完善，倒逼钢铁行业将碳纳入精细化管理，数智化工具在这个进程中起到了关键作用。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059592",
+      "published_at": "2026-12-19T10:13:09.419Z",
+      "published_at_ms": 1797675189419,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】天下无霾（BME）低碳科技董事长徐潜：AI不能试图用一个大模型打通钢铁全流程，而应拆解到每个最小操作单元。降碳同样拆解到最小单元来看如何用碳，降碳其实就是减污，减污降碳本身也是高质量发展，也是我们迈向未来新型的钢铁技术、钢铁行业一个最重要的台阶。",
+      "content_html": "<p>【我的钢铁年会】天下无霾（BME）低碳科技董事长徐潜：AI不能试图用一个大模型打通钢铁全流程，而应拆解到每个最小操作单元。降碳同样拆解到最小单元来看如何用碳，降碳其实就是减污，减污降碳本身也是高质量发展，也是我们迈向未来新型的钢铁技术、钢铁行业一个最重要的台阶。</p>",
+      "raw_content": "<p>【我的钢铁年会】天下无霾（BME）低碳科技董事长徐潜：AI不能试图用一个大模型打通钢铁全流程，而应拆解到每个最小操作单元。降碳同样拆解到最小单元来看如何用碳，降碳其实就是减污，减污降碳本身也是高质量发展，也是我们迈向未来新型的钢铁技术、钢铁行业一个最重要的台阶。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 220399,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059591",
+      "published_at": "2026-12-19T10:12:36.581Z",
+      "published_at_ms": 1797675156581,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月20日山西新泰钢厂废钢采购价格下调10：重A2090，重B2050，重C2020，钢筋头A2110，钢筋头B2010，道轨2090，钢板边角料2080，拆车优质废钢2100，优质重废2120，干洗机生铁2070，钢筋压块B2020，冲豆钢筋颗粒2200，不含税。",
+      "content_html": "12月20日山西新泰钢厂废钢采购价格下调10：重A2090，重B2050，重C2020，钢筋头A2110，钢筋头B2010，道轨2090，钢板边角料2080，拆车优质废钢2100，优质重废2120，干洗机生铁2070，钢筋压块B2020，冲豆钢筋颗粒2200，不含税。",
+      "raw_content": "12月20日山西新泰钢厂废钢采购价格下调10：重A2090，重B2050，重C2020，钢筋头A2110，钢筋头B2010，道轨2090，钢板边角料2080，拆车优质废钢2100，优质重废2120，干洗机生铁2070，钢筋压块B2020，冲豆钢筋颗粒2200，不含税。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "车架子",
+          "name": "车架子",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋头",
+          "name": "钢筋头",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "轨道钢",
+          "name": "轨道钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "机械生铁",
+          "name": "机械生铁",
+          "source": "breedTag"
+        },
+        {
+          "id": "边角料",
+          "name": "边角料",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋切粒",
+          "name": "钢筋切粒",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040410",
+          "name": "晋中"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 224407,
+      "relation_id": 7823332,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059590",
+      "published_at": "2026-12-19T10:11:58.693Z",
+      "published_at_ms": 1797675118693,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】南京钢铁 CIO、总裁助理孙茂杰：数智化投入短期看效益，拿来即用的直接采用；长期看战略，立足长远发展要看得更远，必须啃创新难题、做时间积累的事，企业才能真正形成壁垒和护城河。",
+      "content_html": "<p>【我的钢铁年会】南京钢铁 CIO、总裁助理孙茂杰：数智化投入短期看效益，拿来即用的直接采用；长期看战略，立足长远发展要看得更远，必须啃创新难题、做时间积累的事，企业才能真正形成壁垒和护城河。</p>",
+      "raw_content": "<p>【我的钢铁年会】南京钢铁 CIO、总裁助理孙茂杰：数智化投入短期看效益，拿来即用的直接采用；长期看战略，立足长远发展要看得更远，必须啃创新难题、做时间积累的事，企业才能真正形成壁垒和护城河。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059589",
+      "published_at": "2026-12-19T10:10:32.365Z",
+      "published_at_ms": 1797675032365,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】中钢协副秘书长冯超：呼吁共建碳因子数据库，依托企业能耗、碳管理平台形成行业数据底座，应对 CBAM 等出口压力；提质能效工程已收官，下一步将推进能碳提效、数智化转型相关工程，攻克降碳未必降本、数智与智能融合等难点。",
+      "content_html": "<p>【我的钢铁年会】中钢协副秘书长冯超：呼吁共建碳因子数据库，依托企业能耗、碳管理平台形成行业数据底座，应对 CBAM 等出口压力；提质能效工程已收官，下一步将推进能碳提效、数智化转型相关工程，攻克降碳未必降本、数智与智能融合等难点。</p>",
+      "raw_content": "<p>【我的钢铁年会】中钢协副秘书长冯超：呼吁共建碳因子数据库，依托企业能耗、碳管理平台形成行业数据底座，应对 CBAM 等出口压力；提质能效工程已收官，下一步将推进能碳提效、数智化转型相关工程，攻克降碳未必降本、数智与智能融合等难点。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059588",
+      "published_at": "2026-12-19T10:02:59.981Z",
+      "published_at_ms": 1797674579981,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月19日山西晋钢废钢下调10，执行价：重废二2418，中废一2362，中废二2283，4-6厚轻废1978，2-4厚轻废1887，清一色10-16厚特级2486，清一色6-10厚特级2441，清一色模板2339，钢筋颗粒2486，撕碎钢筋2430，6-8厚钢筋压块2294，8-10厚钢筋压块2350，钢板压块2384，模板压块2215，含税。",
+      "content_html": "12月19日山西晋钢废钢下调10，执行价：重废二2418，中废一2362，中废二2283，4-6厚轻废1978，2-4厚轻废1887，清一色10-16厚特级2486，清一色6-10厚特级2441，清一色模板2339，钢筋颗粒2486，撕碎钢筋2430，6-8厚钢筋压块2294，8-10厚钢筋压块2350，钢板压块2384，模板压块2215，含税。",
+      "raw_content": "12月19日山西晋钢废钢下调10，执行价：重废二2418，中废一2362，中废二2283，4-6厚轻废1978，2-4厚轻废1887，清一色10-16厚特级2486，清一色6-10厚特级2441，清一色模板2339，钢筋颗粒2486，撕碎钢筋2430，6-8厚钢筋压块2294，8-10厚钢筋压块2350，钢板压块2384，模板压块2215，含税。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "轻废",
+          "name": "轻废",
+          "source": "breedTag"
+        },
+        {
+          "id": "中废",
+          "name": "中废",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋切粒",
+          "name": "钢筋切粒",
+          "source": "breedTag"
+        },
+        {
+          "id": "重废Ⅱ类",
+          "name": "重废Ⅱ类",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040403",
+          "name": "晋城"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 224407,
+      "relation_id": 7823331,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059587",
+      "published_at": "2026-12-19T09:45:46.562Z",
+      "published_at_ms": 1797673546562,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】在“钢铁生产企业绿色低碳发展及价值重构”圆桌对话上，中国钢铁工业协会副秘书长冯超，南京钢铁 CIO（首席信息官）、总裁助理孙茂杰，天下无霾（BME）低碳科技董事长徐潜，生态环境部环境发展中心、中环联合认证中心副总经理崔晓冬，永锋集团董事长特别助理李元鹏，江苏省镔鑫钢铁集团有限公司能源副总工程师兼双碳管理办公室主任宋志浩六位嘉宾齐聚一堂，围绕精益管理在成本与利润压力下的深化路径、低碳转型与数智化的投入产出评估等核心议题深入交流。",
+      "content_html": "<p>【我的钢铁年会】在“钢铁生产企业绿色低碳发展及价值重构”圆桌对话上，中国钢铁工业协会副秘书长冯超，南京钢铁 CIO（首席信息官）、总裁助理孙茂杰，天下无霾（BME）低碳科技董事长徐潜，生态环境部环境发展中心、中环联合认证中心副总经理崔晓冬，永锋集团董事长特别助理李元鹏，江苏省镔鑫钢铁集团有限公司能源副总工程师兼双碳管理办公室主任宋志浩六位嘉宾齐聚一堂，围绕精益管理在成本与利润压力下的深化路径、低碳转型与数智化的投入产出评估等核心议题深入交流。</p>",
+      "raw_content": "<p>【我的钢铁年会】在“钢铁生产企业绿色低碳发展及价值重构”圆桌对话上，中国钢铁工业协会副秘书长冯超，南京钢铁 CIO（首席信息官）、总裁助理孙茂杰，天下无霾（BME）低碳科技董事长徐潜，生态环境部环境发展中心、中环联合认证中心副总经理崔晓冬，永锋集团董事长特别助理李元鹏，江苏省镔鑫钢铁集团有限公司能源副总工程师兼双碳管理办公室主任宋志浩六位嘉宾齐聚一堂，围绕精益管理在成本与利润压力下的深化路径、低碳转型与数智化的投入产出评估等核心议题深入交流。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059586",
+      "published_at": "2026-12-19T09:37:49.315Z",
+      "published_at_ms": 1797673069315,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月19日蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平，12月份均价82.0元/吨。杭吉-满都拉口岸短盘运费价格指数报75.0元/吨，较上一通关日持平，12月份均价71.2元/吨。",
+      "content_html": "12月19日蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平，12月份均价82.0元/吨。杭吉-满都拉口岸短盘运费价格指数报75.0元/吨，较上一通关日持平，12月份均价71.2元/吨。",
+      "raw_content": "12月19日蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平，12月份均价82.0元/吨。杭吉-满都拉口岸短盘运费价格指数报75.0元/吨，较上一通关日持平，12月份均价71.2元/吨。",
+      "category": {
+        "id": 12,
+        "name": "12"
+      },
+      "section": {
+        "id": 6,
+        "name": "6"
+      },
+      "products": [
+        {
+          "id": "0502",
+          "name": "煤炭",
+          "source": "relationBreed"
+        },
+        {
+          "id": "进口煤",
+          "name": "进口煤",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "02",
+          "name": "国外"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221633,
+      "relation_id": 7823330,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059585",
+      "published_at": "2026-12-19T09:36:14.099Z",
+      "published_at_ms": 1797672974099,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】孙茂杰：南钢数智转型坚持客户、价值、问题、场景四大导向，已落地JIT+C2M、智慧球团、全链路智慧物流等项目；后续将持续探索AI驱动组织变革，以数智化助力钢铁行业高质量发展。",
+      "content_html": "【我的钢铁年会】孙茂杰：南钢数智转型坚持客户、价值、问题、场景四大导向，已落地JIT+C2M、智慧球团、全链路智慧物流等项目；后续将持续探索AI驱动组织变革，以数智化助力钢铁行业高质量发展。",
+      "raw_content": "【我的钢铁年会】孙茂杰：南钢数智转型坚持客户、价值、问题、场景四大导向，已落地JIT+C2M、智慧球团、全链路智慧物流等项目；后续将持续探索AI驱动组织变革，以数智化助力钢铁行业高质量发展。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": "http://www.mysteel.com/a/26121917/7E898E57B69090C9.html",
+      "in_article_url": "http://www.mysteel.com/a/26121917/7E898E57B69090C9.html",
+      "out_article_url": null,
+      "in_article_title": "孙茂杰：协同闭环，持续把智能能力转化为业务价值",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 46723142,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059584",
+      "published_at": "2026-12-19T09:33:34.484Z",
+      "published_at_ms": 1797672814484,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】孙茂杰：数据治理是AI应用的基础，南钢2021年提出“311工程”，计划用三年时间、投资1亿元培育1000名数据管家，推动数据质量提升；三年后升级为2.0，从数据分析延伸到特征提取和智能应用，持续开展数据治理，提升人工智能能力上限。",
+      "content_html": "【我的钢铁年会】孙茂杰：数据治理是AI应用的基础，南钢2021年提出“311工程”，计划用三年时间、投资1亿元培育1000名数据管家，推动数据质量提升；三年后升级为2.0，从数据分析延伸到特征提取和智能应用，持续开展数据治理，提升人工智能能力上限。",
+      "raw_content": "【我的钢铁年会】孙茂杰：数据治理是AI应用的基础，南钢2021年提出“311工程”，计划用三年时间、投资1亿元培育1000名数据管家，推动数据质量提升；三年后升级为2.0，从数据分析延伸到特征提取和智能应用，持续开展数据治理，提升人工智能能力上限。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059583",
+      "published_at": "2026-12-19T09:30:05.940Z",
+      "published_at_ms": 1797672605940,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月19日唐山迁安普方坯资源出厂含税稳，报2790。（元/吨）",
+      "content_html": "12月19日唐山迁安普方坯资源出厂含税稳，报2790。（元/吨）",
+      "raw_content": "12月19日唐山迁安普方坯资源出厂含税稳，报2790。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "0307",
+          "name": "钢坯",
+          "source": "relationBreed"
+        },
+        {
+          "id": "方坯",
+          "name": "方坯",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010403",
+          "name": "河北"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221387,
+      "relation_id": 7823329,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059582",
+      "published_at": "2026-12-19T09:29:53.251Z",
+      "published_at_ms": 1797672593251,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】孙茂杰：在当前钢铁行业效益普遍艰难的情况下，南钢今年利润大数在30亿元，非钢产业占比约三分之一，提升了企业发展韧性。南钢规模不大，竞争力在于坚持高端化、聚焦高精尖特，不断解决国家“卡脖子”问题。",
+      "content_html": "【我的钢铁年会】孙茂杰：在当前钢铁行业效益普遍艰难的情况下，南钢今年利润大数在30亿元，非钢产业占比约三分之一，提升了企业发展韧性。南钢规模不大，竞争力在于坚持高端化、聚焦高精尖特，不断解决国家“卡脖子”问题。",
+      "raw_content": "【我的钢铁年会】孙茂杰：在当前钢铁行业效益普遍艰难的情况下，南钢今年利润大数在30亿元，非钢产业占比约三分之一，提升了企业发展韧性。南钢规模不大，竞争力在于坚持高端化、聚焦高精尖特，不断解决国家“卡脖子”问题。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059581",
+      "published_at": "2026-12-19T09:25:44.449Z",
+      "published_at_ms": 1797672344449,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】南京钢铁股份有限公司CIO（首席信息官）、总裁助理孙茂杰发表《数智化转型助力钢铁行业高质量发展》主题演讲。",
+      "content_html": "<p>【我的钢铁年会】南京钢铁股份有限公司CIO（首席信息官）、总裁助理孙茂杰发表《数智化转型助力钢铁行业高质量发展》主题演讲。</p>",
+      "raw_content": "<p>【我的钢铁年会】南京钢铁股份有限公司CIO（首席信息官）、总裁助理孙茂杰发表《数智化转型助力钢铁行业高质量发展》主题演讲。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059580",
+      "published_at": "2026-12-19T08:59:19.153Z",
+      "published_at_ms": 1797670759153,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】张长海：传统数据流通存在确权难、互信难、监管难三大痛点，国家数据基础设施采用“国家全域节点、区域/行业功能节点、业务节点”三级架构破解难题。",
+      "content_html": "<p>【我的钢铁年会】张长海：传统数据流通存在确权难、互信难、监管难三大痛点，国家数据基础设施采用“国家全域节点、区域/行业功能节点、业务节点”三级架构破解难题。</p>",
+      "raw_content": "<p>【我的钢铁年会】张长海：传统数据流通存在确权难、互信难、监管难三大痛点，国家数据基础设施采用“国家全域节点、区域/行业功能节点、业务节点”三级架构破解难题。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": "http://www.mysteel.com/a/26121917/021D5247B8E81490.html",
+      "in_article_url": "http://www.mysteel.com/a/26121917/021D5247B8E81490.html",
+      "out_article_url": null,
+      "in_article_title": "张长海：建设电力数据基础设施，打造行业数据平台",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 0,
+      "publisher_id": 220399,
+      "relation_id": 46723141,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059579",
+      "published_at": "2026-12-19T08:54:39.043Z",
+      "published_at_ms": 1797670479043,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】张长海：电力数据是宏观经济运行的&quot;晴雨表&quot;，具备极强跨行业溢出效应。电力领域数据基础设施能够联动电力燃料价格、高耗能产业用能成本，推动与钢铁、煤炭等大宗商品市场供需联动、价格互验。",
+      "content_html": "<p>【我的钢铁年会】张长海：电力数据是宏观经济运行的&quot;晴雨表&quot;，具备极强跨行业溢出效应。电力领域数据基础设施能够联动电力燃料价格、高耗能产业用能成本，推动与钢铁、煤炭等大宗商品市场供需联动、价格互验。</p>",
+      "raw_content": "<p>【我的钢铁年会】张长海：电力数据是宏观经济运行的&quot;晴雨表&quot;，具备极强跨行业溢出效应。电力领域数据基础设施能够联动电力燃料价格、高耗能产业用能成本，推动与钢铁、煤炭等大宗商品市场供需联动、价格互验。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [
+        {
+          "id": "煤炭",
+          "name": "煤炭",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 220399,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059578",
+      "published_at": "2026-12-19T08:50:34.986Z",
+      "published_at_ms": 1797670234986,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】张长海：82%受访电力企业已开展AI试点，48%形成清晰发展路线图。主要电力企业均已布局行业专用大模型，应用覆盖电网调度、装备运维、安全应急、市场经营等多个领域。",
+      "content_html": "<p>【我的钢铁年会】张长海：82%受访电力企业已开展AI试点，48%形成清晰发展路线图。主要电力企业均已布局行业专用大模型，应用覆盖电网调度、装备运维、安全应急、市场经营等多个领域。</p>",
+      "raw_content": "<p>【我的钢铁年会】张长海：82%受访电力企业已开展AI试点，48%形成清晰发展路线图。主要电力企业均已布局行业专用大模型，应用覆盖电网调度、装备运维、安全应急、市场经营等多个领域。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 220399,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059577",
+      "published_at": "2026-12-19T08:47:59.964Z",
+      "published_at_ms": 1797670079964,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】中电联（北京）数智科技有限公司董事、党支部书记张长海发表《电力领域数据基础设施建设运营的路径与展望》主题演讲。",
+      "content_html": "【我的钢铁年会】中电联（北京）数智科技有限公司董事、党支部书记张长海发表《电力领域数据基础设施建设运营的路径与展望》主题演讲。",
+      "raw_content": "【我的钢铁年会】中电联（北京）数智科技有限公司董事、党支部书记张长海发表《电力领域数据基础设施建设运营的路径与展望》主题演讲。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 220399,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059576",
+      "published_at": "2026-12-19T08:32:25.126Z",
+      "published_at_ms": 1797669145126,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】张湘：关注项目运维周期内的业务机会，围绕修缮、加固等实际需求拓展建材供给，延长产业链合作周期，持续挖掘海外市场增量空间。以项目实践为基础，打造“中国建材+中国基建”品牌，带动上下游配套主体共同出海，构建协同共进的产业生态。",
+      "content_html": "<p>【我的钢铁年会】张湘：关注项目运维周期内的业务机会，围绕修缮、加固等实际需求拓展建材供给，延长产业链合作周期，持续挖掘海外市场增量空间。以项目实践为基础，打造“中国建材+中国基建”品牌，带动上下游配套主体共同出海，构建协同共进的产业生态。</p>",
+      "raw_content": "<p>【我的钢铁年会】张湘：关注项目运维周期内的业务机会，围绕修缮、加固等实际需求拓展建材供给，延长产业链合作周期，持续挖掘海外市场增量空间。以项目实践为基础，打造“中国建材+中国基建”品牌，带动上下游配套主体共同出海，构建协同共进的产业生态。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [
+        {
+          "id": "建筑材料",
+          "name": "建筑材料",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": "http://www.mysteel.com/a/26121917/6216905B2A3E3A9F.html",
+      "in_article_url": "http://www.mysteel.com/a/26121917/6216905B2A3E3A9F.html",
+      "out_article_url": null,
+      "in_article_title": "张湘：东盟国家数据、算力中心等项目建设持续升温",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 46723137,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059575",
+      "published_at": "2026-12-19T08:30:09.526Z",
+      "published_at_ms": 1797669009526,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】张湘：面对机遇和风险共存的海外环境，对外承包工程企业统筹规模和效益、发展与安全，积极探索海外业务高质量发展路径，总结起来有五个方向，第一，优化全球市场布局；第二，创新业务发展模式；第三，加强产业协同与合作；第四，把握绿色数智转型机遇；第五，强化安全合规风险防控。",
+      "content_html": "<p>【我的钢铁年会】张湘：面对机遇和风险共存的海外环境，对外承包工程企业统筹规模和效益、发展与安全，积极探索海外业务高质量发展路径，总结起来有五个方向，第一，优化全球市场布局；第二，创新业务发展模式；第三，加强产业协同与合作；第四，把握绿色数智转型机遇；第五，强化安全合规风险防控。</p>",
+      "raw_content": "<p>【我的钢铁年会】张湘：面对机遇和风险共存的海外环境，对外承包工程企业统筹规模和效益、发展与安全，积极探索海外业务高质量发展路径，总结起来有五个方向，第一，优化全球市场布局；第二，创新业务发展模式；第三，加强产业协同与合作；第四，把握绿色数智转型机遇；第五，强化安全合规风险防控。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059574",
+      "published_at": "2026-12-19T08:28:43.998Z",
+      "published_at_ms": 1797668923998,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】张湘：整体来看，对外承包工程行业长期向好的局面没有改变，工程行业的发展空间依然非常广阔。综合测算，2040年前全球基建投资规模预计将达到106万亿美元，亚洲、非洲市场需求集中释放，为工程企业出海筑牢市场基本盘。",
+      "content_html": "<p>【我的钢铁年会】张湘：整体来看，对外承包工程行业长期向好的局面没有改变，工程行业的发展空间依然非常广阔。综合测算，2040年前全球基建投资规模预计将达到106万亿美元，亚洲、非洲市场需求集中释放，为工程企业出海筑牢市场基本盘。</p>",
+      "raw_content": "<p>【我的钢铁年会】张湘：整体来看，对外承包工程行业长期向好的局面没有改变，工程行业的发展空间依然非常广阔。综合测算，2040年前全球基建投资规模预计将达到106万亿美元，亚洲、非洲市场需求集中释放，为工程企业出海筑牢市场基本盘。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059573",
+      "published_at": "2026-12-19T08:25:41.106Z",
+      "published_at_ms": 1797668741106,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】张湘：房建、电力、交通等三大业务领域的优势依然在保持，新签业务正在持续发力；数据中心、算力中心、“内资外投”产业类项目在印尼、马来西亚、泰国等东盟国家升温明显，成为对外承包工程行业发展的新赛道。",
+      "content_html": "<p>【我的钢铁年会】张湘：房建、电力、交通等三大业务领域的优势依然在保持，新签业务正在持续发力；数据中心、算力中心、“内资外投”产业类项目在印尼、马来西亚、泰国等东盟国家升温明显，成为对外承包工程行业发展的新赛道。</p>",
+      "raw_content": "<p>【我的钢铁年会】张湘：房建、电力、交通等三大业务领域的优势依然在保持，新签业务正在持续发力；数据中心、算力中心、“内资外投”产业类项目在印尼、马来西亚、泰国等东盟国家升温明显，成为对外承包工程行业发展的新赛道。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059572",
+      "published_at": "2026-12-19T08:20:22.380Z",
+      "published_at_ms": 1797668422380,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】张湘：2026年1-10月，我国对外承包工程行业业务规模稳步增长；新签1亿美元以上的项目478个，占行业新签合同额近七成，大项目拉动作用显著。",
+      "content_html": "<p>【我的钢铁年会】张湘：2026年1-10月，我国对外承包工程行业业务规模稳步增长；新签1亿美元以上的项目478个，占行业新签合同额近七成，大项目拉动作用显著。</p>",
+      "raw_content": "<p>【我的钢铁年会】张湘：2026年1-10月，我国对外承包工程行业业务规模稳步增长；新签1亿美元以上的项目478个，占行业新签合同额近七成，大项目拉动作用显著。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059571",
+      "published_at": "2026-12-19T08:18:30.784Z",
+      "published_at_ms": 1797668310784,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】中国对外承包工程商会副会长张湘发表《中国对外承包工程行业现状、趋势与供应链协同》主题演讲。",
+      "content_html": "<p>【我的钢铁年会】中国对外承包工程商会副会长张湘发表《中国对外承包工程行业现状、趋势与供应链协同》主题演讲。</p>",
+      "raw_content": "<p>【我的钢铁年会】中国对外承包工程商会副会长张湘发表《中国对外承包工程行业现状、趋势与供应链协同》主题演讲。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221060,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059570",
+      "published_at": "2026-12-19T08:17:09.371Z",
+      "published_at_ms": 1797668229371,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】邵宇：明年的经济会不会有压力，取决于两件事。第一是人工智能的泡沫会不会破灭，要仔细观察整个半导体投资的周期；第二是美联储的政策会不会进一步收紧，明年如果再加息可能有风险。",
+      "content_html": "<p>【我的钢铁年会】邵宇：明年的经济会不会有压力，取决于两件事。第一是人工智能的泡沫会不会破灭，要仔细观察整个半导体投资的周期；第二是美联储的政策会不会进一步收紧，明年如果再加息可能有风险。</p>",
+      "raw_content": "<p>【我的钢铁年会】邵宇：明年的经济会不会有压力，取决于两件事。第一是人工智能的泡沫会不会破灭，要仔细观察整个半导体投资的周期；第二是美联储的政策会不会进一步收紧，明年如果再加息可能有风险。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": "http://www.mysteel.com/a/26121916/B5B4C85EB8942122.html",
+      "in_article_url": "http://www.mysteel.com/a/26121916/B5B4C85EB8942122.html",
+      "out_article_url": null,
+      "in_article_title": "邵宇：新质生产力将带来超前机遇，人工智能要服务物流与生产",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 46723136,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": []
+    },
+    {
+      "news_id": "5059569",
+      "published_at": "2026-12-19T08:13:09.247Z",
+      "published_at_ms": 1797667989247,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】邵宇：要抓住新质生产力，这是未来核心的财富密码，包含四个环节——科技创新0到1、产业与产品、新一代基础设施、行业的应用。但这一代的基础设施与铁公基不同，五年内预计投资26万亿元，算电一体是重点方向，传统行业要向这些赛道靠近或升级。",
+      "content_html": "<p>【我的钢铁年会】邵宇：要抓住新质生产力，这是未来核心的财富密码，包含四个环节——科技创新0到1、产业与产品、新一代基础设施、行业的应用。但这一代的基础设施与铁公基不同，五年内预计投资26万亿元，算电一体是重点方向，传统行业要向这些赛道靠近或升级。</p>",
+      "raw_content": "<p>【我的钢铁年会】邵宇：要抓住新质生产力，这是未来核心的财富密码，包含四个环节——科技创新0到1、产业与产品、新一代基础设施、行业的应用。但这一代的基础设施与铁公基不同，五年内预计投资26万亿元，算电一体是重点方向，传统行业要向这些赛道靠近或升级。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059568",
+      "published_at": "2026-12-19T08:09:58.512Z",
+      "published_at_ms": 1797667798512,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】邵宇：判断未来十年人民币兑美元汇率可能触及1:5。如果相持阶段中国能够稳定下来的话，不出大的风险人民币会有持续升值的动量在。国家层面的调整已经启动。",
+      "content_html": "<p>【我的钢铁年会】邵宇：判断未来十年人民币兑美元汇率可能触及1:5。如果相持阶段中国能够稳定下来的话，不出大的风险人民币会有持续升值的动量在。国家层面的调整已经启动。</p>",
+      "raw_content": "<p>【我的钢铁年会】邵宇：判断未来十年人民币兑美元汇率可能触及1:5。如果相持阶段中国能够稳定下来的话，不出大的风险人民币会有持续升值的动量在。国家层面的调整已经启动。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059567",
+      "published_at": "2026-12-19T08:03:32.205Z",
+      "published_at_ms": 1797667412205,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】邵宇：在战略相持阶段，大国竞争聚焦四件事——第一是供应链，核心是供应链是否完整，以及出海时供应链如何部署；第二是技术创新，这是所有竞争的核心，也可能是最有红利的方向；第三是关键资源，包括稀土、铜、铟等算力金属，钢铁的战略属性虽不及前述品种，但同样重要；第四是金融竞争，不仅涉及美元与人民币，还包括对黄金的重新构建以及未来由主权货币、数字货币、数字人民币与美元稳定币共同构成的全新全球货币体系架构。",
+      "content_html": "<p>【我的钢铁年会】邵宇：在战略相持阶段，大国竞争聚焦四件事——第一是供应链，核心是供应链是否完整，以及出海时供应链如何部署；第二是技术创新，这是所有竞争的核心，也可能是最有红利的方向；第三是关键资源，包括稀土、铜、铟等算力金属，钢铁的战略属性虽不及前述品种，但同样重要；第四是金融竞争，不仅涉及美元与人民币，还包括对黄金的重新构建以及未来由主权货币、数字货币、数字人民币与美元稳定币共同构成的全新全球货币体系架构。</p>",
+      "raw_content": "<p>【我的钢铁年会】邵宇：在战略相持阶段，大国竞争聚焦四件事——第一是供应链，核心是供应链是否完整，以及出海时供应链如何部署；第二是技术创新，这是所有竞争的核心，也可能是最有红利的方向；第三是关键资源，包括稀土、铜、铟等算力金属，钢铁的战略属性虽不及前述品种，但同样重要；第四是金融竞争，不仅涉及美元与人民币，还包括对黄金的重新构建以及未来由主权货币、数字货币、数字人民币与美元稳定币共同构成的全新全球货币体系架构。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [
+        {
+          "id": "铟",
+          "name": "铟",
+          "source": "breedTag"
+        },
+        {
+          "id": "铜",
+          "name": "铜",
+          "source": "breedTag"
+        },
+        {
+          "id": "稀土",
+          "name": "稀土",
+          "source": "breedTag"
+        },
+        {
+          "id": "黄金",
+          "name": "黄金",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059566",
+      "published_at": "2026-12-19T07:56:33.736Z",
+      "published_at_ms": 1797666993736,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】邵宇：解读中央经济工作会议，从明年开始，人间烟火和柴米油盐的重要性不会低于星辰大海。过去几年大量资源从房地产、基建转向人工智能和科技竞赛，对整个经济形成了比较大的影响——K形的分化，高科技领域盆满钵满，房地产和一般消费领域压力巨大。",
+      "content_html": "<p>【我的钢铁年会】邵宇：解读中央经济工作会议，从明年开始，人间烟火和柴米油盐的重要性不会低于星辰大海。过去几年大量资源从房地产、基建转向人工智能和科技竞赛，对整个经济形成了比较大的影响——K形的分化，高科技领域盆满钵满，房地产和一般消费领域压力巨大。</p>",
+      "raw_content": "<p>【我的钢铁年会】邵宇：解读中央经济工作会议，从明年开始，人间烟火和柴米油盐的重要性不会低于星辰大海。过去几年大量资源从房地产、基建转向人工智能和科技竞赛，对整个经济形成了比较大的影响——K形的分化，高科技领域盆满钵满，房地产和一般消费领域压力巨大。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059565",
+      "published_at": "2026-12-19T07:52:07.669Z",
+      "published_at_ms": 1797666727669,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】国家金融与发展实验室特聘高级研究员，中国首席经济学家论坛副理事长，复旦大学管理学院科创中心首席经济学家邵宇发表《全球宏观经济、地缘政治及航运格局演变趋势》主题演讲。",
+      "content_html": "<p>【我的钢铁年会】国家金融与发展实验室特聘高级研究员，中国首席经济学家论坛副理事长，复旦大学管理学院科创中心首席经济学家邵宇发表《全球宏观经济、地缘政治及航运格局演变趋势》主题演讲。</p>",
+      "raw_content": "<p>【我的钢铁年会】国家金融与发展实验室特聘高级研究员，中国首席经济学家论坛副理事长，复旦大学管理学院科创中心首席经济学家邵宇发表《全球宏观经济、地缘政治及航运格局演变趋势》主题演讲。</p>",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 221740,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059564",
+      "published_at": "2026-12-19T07:31:08.119Z",
+      "published_at_ms": 1797665468119,
+      "timezone": "Asia/Shanghai",
+      "content_text": "【我的钢铁年会】14时20分，上海钢联电子商务股份有限公司副总裁任竹倩宣布下午议程开始。",
+      "content_html": "【我的钢铁年会】14时20分，上海钢联电子商务股份有限公司副总裁任竹倩宣布下午议程开始。",
+      "raw_content": "【我的钢铁年会】14时20分，上海钢联电子商务股份有限公司副总裁任竹倩宣布下午议程开始。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 15,
+        "name": "15"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 0,
+      "publisher_id": 220399,
+      "relation_id": 0,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059563",
+      "published_at": "2026-12-19T07:22:27.443Z",
+      "published_at_ms": 1797664947443,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月19日唐山迁安松汀钢铁普方坯资源稳，执行2790含税出厂。（元/吨）",
+      "content_html": "12月19日唐山迁安松汀钢铁普方坯资源稳，执行2790含税出厂。（元/吨）",
+      "raw_content": "12月19日唐山迁安松汀钢铁普方坯资源稳，执行2790含税出厂。（元/吨）",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 7,
+        "name": "7"
+      },
+      "products": [
+        {
+          "id": "0307",
+          "name": "钢坯",
+          "source": "relationBreed"
+        },
+        {
+          "id": "方坯",
+          "name": "方坯",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010403",
+          "name": "河北"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221387,
+      "relation_id": 7823328,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5059562",
+      "published_at": "2026-12-19T07:09:50.235Z",
+      "published_at_ms": 1797664190235,
+      "timezone": "Asia/Shanghai",
+      "content_text": "焦炭提涨落地强化成本支撑，但淡季需求加速走弱，建筑钢材采购量环比降超9%。宏观政策托底与海外美元走强博弈，钢市供需双弱，部分品种库存现拐点。预计短期钢价在多空交织下延续弱势震荡运行。",
+      "content_html": "焦炭提涨落地强化成本支撑，但淡季需求加速走弱，建筑钢材采购量环比降超9%。宏观政策托底与海外美元走强博弈，钢市供需双弱，部分品种库存现拐点。预计短期钢价在多空交织下延续弱势震荡运行。",
+      "raw_content": "焦炭提涨落地强化成本支撑，但淡季需求加速走弱，建筑钢材采购量环比降超9%。宏观政策托底与海外美元走强博弈，钢市供需双弱，部分品种库存现拐点。预计短期钢价在多空交织下延续弱势震荡运行。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 6,
+        "name": "6"
+      },
+      "products": [
+        {
+          "id": "010109",
+          "name": "钢管",
+          "source": "relationBreed"
+        },
+        {
+          "id": "焦炭",
+          "name": "焦炭",
+          "source": "breedTag"
+        },
+        {
+          "id": "建筑钢材",
+          "name": "建筑钢材",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01",
+          "name": "国内"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": "http://gc.mysteel.com/a/26121915/6D9DB9E5EE7A3256.html",
+      "in_article_url": "http://gc.mysteel.com/a/26121915/6D9DB9E5EE7A3256.html",
+      "out_article_url": null,
+      "in_article_title": "【聚焦周末】焦炭提涨叠加淡季需求转弱 钢价或弱势震荡运行",
+      "out_article_title": null,
+      "source_link_status": "article_link",
+      "data_source": 1,
+      "publisher_id": 212150,
+      "relation_id": 46723122,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": []
+    },
     {
       "news_id": "5059561",
       "published_at": "2026-12-19T05:41:44.842Z",
@@ -97,21 +2021,19 @@
       "products": [],
       "regions": [],
       "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
+      "source_url": "http://www.mysteel.com/a/26121913/AEEF28D67E9CECB0.html",
+      "in_article_url": "http://www.mysteel.com/a/26121913/AEEF28D67E9CECB0.html",
       "out_article_url": null,
-      "in_article_title": null,
+      "in_article_title": "郭君：上海钢联大宗商品行业“数据和AI生产力双中心”正式发布",
       "out_article_title": null,
-      "source_link_status": "no_link",
+      "source_link_status": "article_link",
       "data_source": 0,
       "publisher_id": 221740,
-      "relation_id": 0,
+      "relation_id": 46723120,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "unmapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
+      "quality_flags": []
     },
     {
       "news_id": "5059559",
@@ -3154,13 +5076,13 @@
     }
   ],
   "quality": {
-    "raw_count": 100,
-    "accepted_count": 71,
-    "rejected_count": 29,
+    "raw_count": 200,
+    "accepted_count": 117,
+    "rejected_count": 83,
     "deduped_count": 0,
-    "missing_source_link_count": 54,
-    "missing_product_count": 39,
-    "malformed_content_count": 29,
+    "missing_source_link_count": 88,
+    "missing_product_count": 70,
+    "malformed_content_count": 83,
     "duplicate_group_count": 0,
     "warnings": [
       "API 报告总量超过本次分页采集量；快照仅覆盖目标日期窗口，需按分类/地区拆分请求补全。"
