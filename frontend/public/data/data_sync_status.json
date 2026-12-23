@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-23T05:51:42.682Z",
+  "generated_at": "2026-12-23T07:02:38.876Z",
   "schedule": "全量每天 18:00；我的钢铁网快讯每天 08:10、09:00；潮汐早报与霍尔木兹专题每天 09:00（Asia/Shanghai）",
   "scheduler": "cron 或 launchd（由部署环境安装；本仓库不自动启动后台服务）",
   "sources": {
@@ -86,9 +86,9 @@
       "quality_warnings": [
         "API 报告总量超过本次分页采集量；快照仅覆盖目标日期窗口，需按分类/地区拆分请求补全。"
       ],
-      "attempted_at": "2026-12-23T05:51:26.078Z",
-      "success_at": "2026-12-23T05:51:42.682Z",
-      "snapshot_captured_at": "2026-12-23T05:51:42.580Z",
+      "attempted_at": "2026-12-23T07:02:19.223Z",
+      "success_at": "2026-12-23T07:02:36.335Z",
+      "snapshot_captured_at": "2026-12-23T07:02:36.222Z",
       "coverage_end": "2026-12-23",
       "retry": {
         "attempts": 2,
@@ -106,9 +106,9 @@
         "历史上的今天：未取得可验证的人物/事件结构化数据，未虚构内容；请检查 Kagi 历史批次页访问与解析状态"
       ],
       "history_status": "unavailable",
-      "attempted_at": "2026-12-22T17:25:26.154Z",
-      "success_at": "2026-12-22T17:26:31.837Z",
-      "snapshot_captured_at": "2026-12-22T17:26:26.218Z",
+      "attempted_at": "2026-12-23T07:02:19.223Z",
+      "success_at": "2026-12-23T07:02:38.876Z",
+      "snapshot_captured_at": "2026-12-23T07:02:36.365Z",
       "coverage_end": "2026-12-22T03:49:29.000Z",
       "retry": {
         "attempts": 2,
