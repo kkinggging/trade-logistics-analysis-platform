@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-26T07:09:55.864Z",
+  "generated_at": "2026-12-26T16:04:25.184Z",
   "schedule": "全量每天 18:00；我的钢铁网快讯每天 08:10、09:00；潮汐早报与霍尔木兹专题每天 09:00（Asia/Shanghai）",
   "scheduler": "cron 或 launchd（由部署环境安装；本仓库不自动启动后台服务）",
   "sources": {
@@ -9,9 +9,9 @@
       "state": "fresh",
       "quality_state": "complete",
       "quality_warnings": [],
-      "attempted_at": "2026-12-25T17:06:34.287Z",
-      "success_at": "2026-12-25T17:06:36.629Z",
-      "snapshot_captured_at": "2026-12-25T17:06:36.573Z",
+      "attempted_at": "2026-12-26T16:03:21.502Z",
+      "success_at": "2026-12-26T16:03:23.623Z",
+      "snapshot_captured_at": "2026-12-26T16:03:23.578Z",
       "coverage_end": "2026-12-25",
       "retry": {
         "attempts": 2,
@@ -25,9 +25,9 @@
       "state": "fresh",
       "quality_state": "complete",
       "quality_warnings": [],
-      "attempted_at": "2026-12-25T17:06:34.287Z",
-      "success_at": "2026-12-25T17:06:50.081Z",
-      "snapshot_captured_at": "2026-12-25T17:06:49.981Z",
+      "attempted_at": "2026-12-26T16:03:21.502Z",
+      "success_at": "2026-12-26T16:03:38.333Z",
+      "snapshot_captured_at": "2026-12-26T16:03:38.283Z",
       "coverage_end": "2026-11",
       "retry": {
         "attempts": 2,
@@ -41,9 +41,9 @@
       "state": "fresh",
       "quality_state": "complete",
       "quality_warnings": [],
-      "attempted_at": "2026-12-25T17:06:34.287Z",
-      "success_at": "2026-12-25T17:06:52.788Z",
-      "snapshot_captured_at": "2026-12-25T17:06:52.768Z",
+      "attempted_at": "2026-12-26T16:03:21.502Z",
+      "success_at": "2026-12-26T16:03:40.799Z",
+      "snapshot_captured_at": "2026-12-26T16:03:40.784Z",
       "coverage_end": "2026-12-24",
       "retry": {
         "attempts": 2,
@@ -55,7 +55,7 @@
     "taric-quota-dashboard-public": {
       "source_id": "taric-quota-dashboard-public",
       "state": "fallback",
-      "attempted_at": "2026-12-25T17:06:34.287Z",
+      "attempted_at": "2026-12-26T16:03:21.502Z",
       "success_at": "2026-09-23T14:44:35.500Z",
       "snapshot_captured_at": "2026-09-23T14:44:29.428Z",
       "coverage_end": "2026-09-09",
@@ -64,7 +64,7 @@
     "shipping-index-dashboard-public": {
       "source_id": "shipping-index-dashboard-public",
       "state": "fallback",
-      "attempted_at": "2026-12-25T17:06:34.287Z",
+      "attempted_at": "2026-12-26T16:03:21.502Z",
       "success_at": "2026-09-08T14:12:07.358Z",
       "snapshot_captured_at": "2026-09-08T14:12:07.286Z",
       "coverage_end": "2026-09-07",
@@ -73,7 +73,7 @@
     "trade-remedy-dashboard-public": {
       "source_id": "trade-remedy-dashboard-public",
       "state": "fallback",
-      "attempted_at": "2026-12-25T17:06:34.287Z",
+      "attempted_at": "2026-12-26T16:03:21.502Z",
       "success_at": "2026-09-08T14:12:13.320Z",
       "snapshot_captured_at": "2026-09-08T14:12:13.237Z",
       "coverage_end": "2026-09-04",
@@ -82,7 +82,7 @@
     "mysteel-fast-news": {
       "source_id": "mysteel-fast-news",
       "state": "fallback",
-      "attempted_at": "2026-12-26T07:08:40.525Z",
+      "attempted_at": "2026-12-26T16:03:21.502Z",
       "success_at": "2026-12-26T05:42:13.980Z",
       "snapshot_captured_at": "2026-12-26T05:42:13.961Z",
       "coverage_end": "2026-12-26",
@@ -97,10 +97,10 @@
         "历史上的今天：未取得可验证的人物/事件结构化数据，未虚构内容；请检查 Kagi 历史批次页访问与解析状态"
       ],
       "history_status": "unavailable",
-      "attempted_at": "2026-12-26T07:08:40.525Z",
-      "success_at": "2026-12-26T07:09:55.864Z",
-      "snapshot_captured_at": "2026-12-26T07:09:51.545Z",
-      "coverage_end": "2026-12-25T06:23:28.000Z",
+      "attempted_at": "2026-12-26T16:03:21.502Z",
+      "success_at": "2026-12-26T16:04:25.184Z",
+      "snapshot_captured_at": "2026-12-26T16:04:22.195Z",
+      "coverage_end": "2026-12-26T06:27:54.000Z",
       "retry": {
         "attempts": 2,
         "timeoutMs": 180000,
