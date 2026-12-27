@@ -6,15 +6,15 @@
     "dashboard_url": "https://www.mysteel.com/fastcomment/#/",
     "api_url": "https://openapi.mysteel.com/without_sign/newsflash/flashnews/query_by_tags.htm",
     "taxonomy_url": "https://a.mysteelcdn.com/common/publish/newsflash/newsflash_column.json",
-    "captured_at": "2026-12-26T05:42:13.961Z",
-    "coverage_start": "2026-12-26",
-    "coverage_end": "2026-12-26",
-    "latest_published_at": "2026-12-26T05:28:38.567Z",
+    "captured_at": "2026-12-27T05:31:36.182Z",
+    "coverage_start": "2026-12-27",
+    "coverage_end": "2026-12-27",
+    "latest_published_at": "2026-12-27T05:16:38.278Z",
     "timezone": "Asia/Shanghai",
     "fetch_mode": "api",
     "request_params": {
       "pageSize": 100,
-      "target_date": "2026-12-26",
+      "target_date": "2026-12-27",
       "columnIds": [
         [
           2,
@@ -23,17 +23,17 @@
         ]
       ]
     },
-    "raw_sha256": "5ba4a474ae4a2d91931ede2bbdd6a15a2945dd9aac620f9f97e18b4b0d2b330d",
+    "raw_sha256": "47f6145aecccb3a592966a42351e4c334aaced5a2fe33074f2b3eeb8075c1588",
     "taxonomy_sha256": "c98f5bfdacde3401c98ea8f43bac3ca63d35b569f6aad3e1fff2f39b58a0dbf3",
     "response_sha256": [
-      "bec35a0c81064bbe44cd45383c8cf8f8d21484d06c939158bd7c2832c0d2a363"
+      "374eabf8d8d278781b3a616d5d1e87a9b445f8a84317aa717dd786a38825ae03"
     ],
     "page_count": 1,
     "reported_total": 10000,
     "truncation_detected": true,
     "watermark": {
-      "publisher_time_ms": 1798262918567,
-      "id": "5074617"
+      "publisher_time_ms": 1798348598278,
+      "id": "5074662"
     },
     "retry": {
       "attempts": 3,
@@ -44,248 +44,13 @@
   },
   "items": [
     {
-      "news_id": "5074617",
-      "published_at": "2026-12-26T05:28:38.567Z",
-      "published_at_ms": 1798262918567,
+      "news_id": "5074662",
+      "published_at": "2026-12-27T05:16:38.278Z",
+      "published_at_ms": 1798348598278,
       "timezone": "Asia/Shanghai",
-      "content_text": "全国工业和信息化工作会议部署2027年任务，强调坚持稳中求进，推进新型工业化。重点工作包括：保持工业经济平稳增长，实施“人工智能+三品”行动；推进产业链供应链自主可控；加快发展新一代智能制造；推进科技创新与产业创新融合；促进产业提质升级；推进工业绿色低碳转型；持续推进信息通信业高质量发展，积极推进6G创新发展，建设超大规模智算集群；增强中小企业活力；加强行业治理，做好光伏、锂电池产能调控；深化国际交流与合作。",
-      "content_html": "全国工业和信息化工作会议部署2027年任务，强调坚持稳中求进，推进新型工业化。重点工作包括：保持工业经济平稳增长，实施“人工智能+三品”行动；推进产业链供应链自主可控；加快发展新一代智能制造；推进科技创新与产业创新融合；促进产业提质升级；推进工业绿色低碳转型；持续推进信息通信业高质量发展，积极推进6G创新发展，建设超大规模智算集群；增强中小企业活力；加强行业治理，做好光伏、锂电池产能调控；深化国际交流与合作。",
-      "raw_content": "全国工业和信息化工作会议部署2027年任务，强调坚持稳中求进，推进新型工业化。重点工作包括：保持工业经济平稳增长，实施“人工智能+三品”行动；推进产业链供应链自主可控；加快发展新一代智能制造；推进科技创新与产业创新融合；促进产业提质升级；推进工业绿色低碳转型；持续推进信息通信业高质量发展，积极推进6G创新发展，建设超大规模智算集群；增强中小企业活力；加强行业治理，做好光伏、锂电池产能调控；深化国际交流与合作。",
-      "category": {
-        "id": 1,
-        "name": "1"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [
-        {
-          "id": "锂电池",
-          "name": "锂电池",
-          "source": "breedTag"
-        },
-        {
-          "id": "光伏材料",
-          "name": "光伏材料",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [],
-      "source_name": "工信微报",
-      "source_url": null,
-      "in_article_url": "//news.mysteel.com/a/26122613/E9D3E0111B0878D6.html",
-      "out_article_url": null,
-      "in_article_title": "工信部：积极推进6G创新发展，建设超大规模智算集群",
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 1,
-      "publisher_id": 221060,
-      "relation_id": 46778207,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074616",
-      "published_at": "2026-12-26T05:23:29.415Z",
-      "published_at_ms": 1798262609415,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日起，江西电力现货市场转入正式运行，成为继山西、广东、山东、甘肃、蒙西、湖北、浙江、河北南网、安徽、陕西、福建、南方区域、江苏之后，第14个实现电力现货市场正式运行的地区。",
-      "content_html": "12月26日起，江西电力现货市场转入正式运行，成为继山西、广东、山东、甘肃、蒙西、湖北、浙江、河北南网、安徽、陕西、福建、南方区域、江苏之后，第14个实现电力现货市场正式运行的地区。",
-      "raw_content": "12月26日起，江西电力现货市场转入正式运行，成为继山西、广东、山东、甘肃、蒙西、湖北、浙江、河北南网、安徽、陕西、福建、南方区域、江苏之后，第14个实现电力现货市场正式运行的地区。",
-      "category": {
-        "id": 18,
-        "name": "18"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://news.mysteel.com/a/26122613/A26EAE32F9960406.html",
-      "in_article_url": "https://news.mysteel.com/a/26122613/A26EAE32F9960406.html",
-      "out_article_url": null,
-      "in_article_title": "全国第14个！江西电力现货市场自12月26日起转入正式运行",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216059,
-      "relation_id": 46778206,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "unmapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074615",
-      "published_at": "2026-12-26T05:19:19.418Z",
-      "published_at_ms": 1798262359418,
-      "timezone": "Asia/Shanghai",
-      "content_text": "《北京市“十五五”时期金融业发展规划》印发，聚焦八个方面系统部署了“十五五”时期北京金融业发展的30项重点任务。其中提到，健全现代金融市场体系。包括4项任务：积极发展多层次股权市场，加强北股交与新三板、新三板与北交所的衔接；强化债券市场融资功能，健全支撑首都战略需求的债券融资服务体系；更好发挥货币、外汇市场功能；稳步发展期货和衍生品市场。",
-      "content_html": "《北京市“十五五”时期金融业发展规划》印发，聚焦八个方面系统部署了“十五五”时期北京金融业发展的30项重点任务。其中提到，健全现代金融市场体系。包括4项任务：积极发展多层次股权市场，加强北股交与新三板、新三板与北交所的衔接；强化债券市场融资功能，健全支撑首都战略需求的债券融资服务体系；更好发挥货币、外汇市场功能；稳步发展期货和衍生品市场。",
-      "raw_content": "《北京市“十五五”时期金融业发展规划》印发，聚焦八个方面系统部署了“十五五”时期北京金融业发展的30项重点任务。其中提到，健全现代金融市场体系。包括4项任务：积极发展多层次股权市场，加强北股交与新三板、新三板与北交所的衔接；强化债券市场融资功能，健全支撑首都战略需求的债券融资服务体系；更好发挥货币、外汇市场功能；稳步发展期货和衍生品市场。",
-      "category": {
-        "id": 1,
-        "name": "1"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [],
-      "regions": [],
-      "source_name": "北京金管局",
-      "source_url": null,
-      "in_article_url": "//news.mysteel.com/a/26122613/438BA5B498C34074.html",
-      "out_article_url": null,
-      "in_article_title": "《北京市“十五五”时期金融业发展规划》印发",
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 1,
-      "publisher_id": 221060,
-      "relation_id": 46778205,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "unmapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074614",
-      "published_at": "2026-12-26T05:15:07.236Z",
-      "published_at_ms": 1798262107236,
-      "timezone": "Asia/Shanghai",
-      "content_text": "据中电联，2026年11月，全国非化石能源发电综合指数为196.9，同比增长7.7%；新能源发电综合指数为303.6，同比增长11.8%。非化石能源发电装机规模指数268.3，同比增长14.0%，比重升至62.9%；新能源发电装机规模指数374.6，同比增长16.8%，比重达50.3%。非化石能源发电量规模指数186.7，同比增长4.1%；新能源发电量规模指数324.4，同比增长10.5%。同期化石能源发电综合指数108.2，同比增长3.1%，装机比重降至37.1%。",
-      "content_html": "据中电联，2026年11月，全国非化石能源发电综合指数为196.9，同比增长7.7%；新能源发电综合指数为303.6，同比增长11.8%。非化石能源发电装机规模指数268.3，同比增长14.0%，比重升至62.9%；新能源发电装机规模指数374.6，同比增长16.8%，比重达50.3%。非化石能源发电量规模指数186.7，同比增长4.1%；新能源发电量规模指数324.4，同比增长10.5%。同期化石能源发电综合指数108.2，同比增长3.1%，装机比重降至37.1%。",
-      "raw_content": "据中电联，2026年11月，全国非化石能源发电综合指数为196.9，同比增长7.7%；新能源发电综合指数为303.6，同比增长11.8%。非化石能源发电装机规模指数268.3，同比增长14.0%，比重升至62.9%；新能源发电装机规模指数374.6，同比增长16.8%，比重达50.3%。非化石能源发电量规模指数186.7，同比增长4.1%；新能源发电量规模指数324.4，同比增长10.5%。同期化石能源发电综合指数108.2，同比增长3.1%，装机比重降至37.1%。",
-      "category": {
-        "id": 18,
-        "name": "18"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://news.mysteel.com/a/26122613/5229027947C82BBE.html",
-      "in_article_url": "https://news.mysteel.com/a/26122613/5229027947C82BBE.html",
-      "out_article_url": null,
-      "in_article_title": "中电联：11月全国非化石能源发电综合指数同比增7.7%",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216059,
-      "relation_id": 46778204,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "unmapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074613",
-      "published_at": "2026-12-26T05:08:00.982Z",
-      "published_at_ms": 1798261680982,
-      "timezone": "Asia/Shanghai",
-      "content_text": "全国砂石均价微涨0.2%至83.35元/吨，发货量连降创近期新低。两湖停采致供给收紧支撑价格，但产能利用率下滑、库存压力累积，需求持续走弱。预计下周行情高位趋稳，涨幅收窄，天然砂偏强，碎石承压。",
-      "content_html": "全国砂石均价微涨0.2%至83.35元/吨，发货量连降创近期新低。两湖停采致供给收紧支撑价格，但产能利用率下滑、库存压力累积，需求持续走弱。预计下周行情高位趋稳，涨幅收窄，天然砂偏强，碎石承压。",
-      "raw_content": "全国砂石均价微涨0.2%至83.35元/吨，发货量连降创近期新低。两湖停采致供给收紧支撑价格，但产能利用率下滑、库存压力累积，需求持续走弱。预计下周行情高位趋稳，涨幅收窄，天然砂偏强，碎石承压。",
-      "category": {
-        "id": 6,
-        "name": "6"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "1006",
-          "name": "砂石",
-          "source": "relationBreed"
-        },
-        {
-          "id": "天然砂",
-          "name": "天然砂",
-          "source": "breedTag"
-        },
-        {
-          "id": "碎石",
-          "name": "碎石",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01",
-          "name": "国内"
-        },
-        {
-          "id": "0101",
-          "name": "华东"
-        },
-        {
-          "id": "010101",
-          "name": "上海"
-        },
-        {
-          "id": "010102",
-          "name": "山东"
-        },
-        {
-          "id": "01010201",
-          "name": "济南"
-        },
-        {
-          "id": "010103",
-          "name": "江苏"
-        },
-        {
-          "id": "01010304",
-          "name": "南京"
-        },
-        {
-          "id": "010107",
-          "name": "安徽"
-        },
-        {
-          "id": "01010701",
-          "name": "合肥"
-        }
-      ],
-      "source_name": "百年建筑网",
-      "source_url": null,
-      "in_article_url": "//www.100njz.com/a/26122519/E00CC81268C32B1E.html",
-      "out_article_url": null,
-      "in_article_title": "百年建筑周报：建筑砂石供需持续收窄 利润挤压砂石行情低位震荡上行（12.19-12.25）",
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 1,
-      "publisher_id": 207050,
-      "relation_id": 46778004,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074612",
-      "published_at": "2026-12-26T05:07:11.497Z",
-      "published_at_ms": 1798261631497,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日石家庄澳森废钢价格：花铁压块2105-2160，打包带压块2105，钢筋压块2170，重A15厚2205，重A10厚2190，重A6厚2170，重A4厚2125，重B15厚2170，重B10厚2155，重B6厚2120，马蹄铁一级2130，钢筋切头、坯头2205，剪切料一级1910，不含税。",
-      "content_html": "12月26日石家庄澳森废钢价格：花铁压块2105-2160，打包带压块2105，钢筋压块2170，重A15厚2205，重A10厚2190，重A6厚2170，重A4厚2125，重B15厚2170，重B10厚2155，重B6厚2120，马蹄铁一级2130，钢筋切头、坯头2205，剪切料一级1910，不含税。",
-      "raw_content": "12月26日石家庄澳森废钢价格：花铁压块2105-2160，打包带压块2105，钢筋压块2170，重A15厚2205，重A10厚2190，重A6厚2170，重A4厚2125，重B15厚2170，重B10厚2155，重B6厚2120，马蹄铁一级2130，钢筋切头、坯头2205，剪切料一级1910，不含税。",
+      "content_text": "12月27日唐山纵横执行价涨20：模具钢2350法兰片2350大转子弓子板2290优质一级2350重A2250，重B2190,优质铸铁2230，钢板料一级2320，钢筋压块2230不含税。",
+      "content_html": "12月27日唐山纵横执行价涨20：模具钢2350法兰片2350大转子弓子板2290优质一级2350重A2250，重B2190,优质铸铁2230，钢板料一级2320，钢筋压块2230不含税。",
+      "raw_content": "12月27日唐山纵横执行价涨20：模具钢2350法兰片2350大转子弓子板2290优质一级2350重A2250，重B2190,优质铸铁2230，钢板料一级2320，钢筋压块2230不含税。",
       "category": {
         "id": 2,
         "name": "2"
@@ -301,8 +66,144 @@
           "source": "relationBreed"
         },
         {
-          "id": "钢筋头",
-          "name": "钢筋头",
+          "id": "模具钢",
+          "name": "模具钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢板料",
+          "name": "钢板料",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040302",
+          "name": "唐山"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221086,
+      "relation_id": 7839177,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074661",
+      "published_at": "2026-12-27T05:11:52.508Z",
+      "published_at_ms": 1798348312508,
+      "timezone": "Asia/Shanghai",
+      "content_text": "国家统计局：1-11月份，我国航天、海洋产业链条向好。其中，航天器及运载火箭制造、航空航天器修理、其他航空航天器制造行业利润分别增长34.7%、24.5%、19.2%。",
+      "content_html": "国家统计局：1-11月份，我国航天、海洋产业链条向好。其中，航天器及运载火箭制造、航空航天器修理、其他航空航天器制造行业利润分别增长34.7%、24.5%、19.2%。",
+      "raw_content": "国家统计局：1-11月份，我国航天、海洋产业链条向好。其中，航天器及运载火箭制造、航空航天器修理、其他航空航天器制造行业利润分别增长34.7%、24.5%、19.2%。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122712/5954A5415940539A.html",
+      "out_article_url": null,
+      "in_article_title": "国家统计局：1-11月我国航天器及运载火箭制造行业利润增34.7%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46778383,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074660",
+      "published_at": "2026-12-27T05:06:02.334Z",
+      "published_at_ms": 1798347962334,
+      "timezone": "Asia/Shanghai",
+      "content_text": "全日空（ANA）宣布，将从2028年起逐步为旗下执行国际和日本国内航线的波音787机队配备SpaceX旗下卫星互联网服务星链（Starlink）。届时，所有舱位乘客均可免费使用机上Wi-Fi。",
+      "content_html": "全日空（ANA）宣布，将从2028年起逐步为旗下执行国际和日本国内航线的波音787机队配备SpaceX旗下卫星互联网服务星链（Starlink）。届时，所有舱位乘客均可免费使用机上Wi-Fi。",
+      "raw_content": "全日空（ANA）宣布，将从2028年起逐步为旗下执行国际和日本国内航线的波音787机队配备SpaceX旗下卫星互联网服务星链（Starlink）。届时，所有舱位乘客均可免费使用机上Wi-Fi。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122511/79D7528C9A901B7B.html",
+      "out_article_url": null,
+      "in_article_title": "全日空将从2028年起为波音787机队配备SpaceX星链",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46772415,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074659",
+      "published_at": "2026-12-27T05:01:55.572Z",
+      "published_at_ms": 1798347715572,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月27日沧州中铁执行价格：模具钢2370法兰片2370大转子、弓子板2300优质一级2370优质二级2350，优质三级2330，重A2270，重B2210，优质铸铁2240，钢板料一级2350钢筋切粒2350，钢筋压块2240，不含税。",
+      "content_html": "12月27日沧州中铁执行价格：模具钢2370法兰片2370大转子、弓子板2300优质一级2370优质二级2350，优质三级2330，重A2270，重B2210，优质铸铁2240，钢板料一级2350钢筋切粒2350，钢筋压块2240，不含税。",
+      "raw_content": "12月27日沧州中铁执行价格：模具钢2370法兰片2370大转子、弓子板2300优质一级2370优质二级2350，优质三级2330，重A2270，重B2210，优质铸铁2240，钢板料一级2350钢筋切粒2350，钢筋压块2240，不含税。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "模具钢",
+          "name": "模具钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢板料",
+          "name": "钢板料",
           "source": "breedTag"
         },
         {
@@ -311,8 +212,109 @@
           "source": "breedTag"
         },
         {
-          "id": "铸造废钢",
-          "name": "铸造废钢",
+          "id": "钢筋切粒",
+          "name": "钢筋切粒",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040309",
+          "name": "沧州"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221086,
+      "relation_id": 7839176,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074658",
+      "published_at": "2026-12-27T04:57:29.749Z",
+      "published_at_ms": 1798347449749,
+      "timezone": "Asia/Shanghai",
+      "content_text": "2026年12月27日，捷龙三号运载火箭成功发射一箭12星，吉利星座一期规划的72颗卫星全部部署完成。我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网，形成面向全球用户提供通信服务的能力。",
+      "content_html": "2026年12月27日，捷龙三号运载火箭成功发射一箭12星，吉利星座一期规划的72颗卫星全部部署完成。我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网，形成面向全球用户提供通信服务的能力。",
+      "raw_content": "2026年12月27日，捷龙三号运载火箭成功发射一箭12星，吉利星座一期规划的72颗卫星全部部署完成。我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网，形成面向全球用户提供通信服务的能力。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122712/4833544A1404E43A.html",
+      "out_article_url": null,
+      "in_article_title": "吉利星座完成一期组网收官，有能力向全球用户提供通信服务",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46778381,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074657",
+      "published_at": "2026-12-27T04:55:31.984Z",
+      "published_at_ms": 1798347331984,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月27日珠海粤裕丰废钢部分涨10-30，矽钢片2370，冲花料2370，钢筋压块2480，精料废钢2410，优重废钢2400，冲子料2390，工业重废2390，小剪料2280。含税价。",
+      "content_html": "12月27日珠海粤裕丰废钢部分涨10-30，矽钢片2370，冲花料2370，钢筋压块2480，精料废钢2410，优重废钢2400，冲子料2390，工业重废2390，小剪料2280。含税价。",
+      "raw_content": "12月27日珠海粤裕丰废钢部分涨10-30，矽钢片2370，冲花料2370，钢筋压块2480，精料废钢2410，优重废钢2400，冲子料2390，工业重废2390，小剪料2280。含税价。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "030604",
+          "name": "普碳废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "小废",
+          "name": "小废",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "冲花料",
+          "name": "冲花料",
+          "source": "breedTag"
+        },
+        {
+          "id": "冲子",
+          "name": "冲子",
           "source": "breedTag"
         },
         {
@@ -323,8 +325,8 @@
       ],
       "regions": [
         {
-          "id": "01040301",
-          "name": "石家庄"
+          "id": "01020109",
+          "name": "珠海"
         }
       ],
       "source_name": null,
@@ -335,8 +337,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 215826,
-      "relation_id": 7839148,
+      "publisher_id": 209768,
+      "relation_id": 7839175,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -345,282 +347,37 @@
       ]
     },
     {
-      "news_id": "5074611",
-      "published_at": "2026-12-26T05:06:46.103Z",
-      "published_at_ms": 1798261606103,
+      "news_id": "5074656",
+      "published_at": "2026-12-27T04:50:29.021Z",
+      "published_at_ms": 1798347029021,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月25日，海南电力交易中心发布2027年海南电力市场保底售电有关事项。保底售电公司须经营稳定、信用良好、资金储备充足，按售电量分数×50%+担保额度分数×50%排序，推荐前8家（5正选、3备选）报省发展改革委审核发布。启动后按排序表循环匹配，因售电公司原因启动当月执行现货实时市场价格。正选公司须5个工作日内缴纳履约保障凭证，首缴不低于200万元；用户执行满一个月后可自主签订新零售合同或直接参与批发交易。",
-      "content_html": "12月25日，海南电力交易中心发布2027年海南电力市场保底售电有关事项。保底售电公司须经营稳定、信用良好、资金储备充足，按售电量分数×50%+担保额度分数×50%排序，推荐前8家（5正选、3备选）报省发展改革委审核发布。启动后按排序表循环匹配，因售电公司原因启动当月执行现货实时市场价格。正选公司须5个工作日内缴纳履约保障凭证，首缴不低于200万元；用户执行满一个月后可自主签订新零售合同或直接参与批发交易。",
-      "raw_content": "12月25日，海南电力交易中心发布2027年海南电力市场保底售电有关事项。保底售电公司须经营稳定、信用良好、资金储备充足，按售电量分数×50%+担保额度分数×50%排序，推荐前8家（5正选、3备选）报省发展改革委审核发布。启动后按排序表循环匹配，因售电公司原因启动当月执行现货实时市场价格。正选公司须5个工作日内缴纳履约保障凭证，首缴不低于200万元；用户执行满一个月后可自主签订新零售合同或直接参与批发交易。",
+      "content_text": "12月27日沧州中铁13：00起废钢上调20元具体以价格表为准！",
+      "content_html": "12月27日沧州中铁13：00起废钢上调20元具体以价格表为准！",
+      "raw_content": "12月27日沧州中铁13：00起废钢上调20元具体以价格表为准！",
       "category": {
-        "id": 18,
-        "name": "18"
+        "id": 2,
+        "name": "2"
       },
       "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://dianli.mysteel.com/a/26122613/E46E63AAC83D3BBC.html",
-      "in_article_url": "https://dianli.mysteel.com/a/26122613/E46E63AAC83D3BBC.html",
-      "out_article_url": null,
-      "in_article_title": "一图读懂 | 2027年海南电力市场保底售电有关事项",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216059,
-      "relation_id": 46778202,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "unmapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074610",
-      "published_at": "2026-12-26T04:59:30.938Z",
-      "published_at_ms": 1798261170938,
-      "timezone": "Asia/Shanghai",
-      "content_text": "贵州电力交易中心发布2027年度批发侧签约风险提示，交易窗口将于2026年12月28日15:00关闭。要求燃煤发电企业年度中长期合同签约电量不低于上一年实际上网电量的70%。提示经营主体及时完成合同签订，强化批零匹配管理，防范偏差及现货敞口风险。强调严守市场交易秩序，不得串通报价或违规操作，需独立开展报价决策，理性研判市场形势，合规参与交易。",
-      "content_html": "贵州电力交易中心发布2027年度批发侧签约风险提示，交易窗口将于2026年12月28日15:00关闭。要求燃煤发电企业年度中长期合同签约电量不低于上一年实际上网电量的70%。提示经营主体及时完成合同签订，强化批零匹配管理，防范偏差及现货敞口风险。强调严守市场交易秩序，不得串通报价或违规操作，需独立开展报价决策，理性研判市场形势，合规参与交易。",
-      "raw_content": "贵州电力交易中心发布2027年度批发侧签约风险提示，交易窗口将于2026年12月28日15:00关闭。要求燃煤发电企业年度中长期合同签约电量不低于上一年实际上网电量的70%。提示经营主体及时完成合同签订，强化批零匹配管理，防范偏差及现货敞口风险。强调严守市场交易秩序，不得串通报价或违规操作，需独立开展报价决策，理性研判市场形势，合规参与交易。",
-      "category": {
-        "id": 18,
-        "name": "18"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://dianli.mysteel.com/a/26122612/348E0635B963EF1A.html",
-      "in_article_url": "https://dianli.mysteel.com/a/26122612/348E0635B963EF1A.html",
-      "out_article_url": null,
-      "in_article_title": "贵州电力交易中心发布2027年度批发侧签约的风险提示",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216059,
-      "relation_id": 46778201,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "unmapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074609",
-      "published_at": "2026-12-26T04:56:58.003Z",
-      "published_at_ms": 1798261018003,
-      "timezone": "Asia/Shanghai",
-      "content_text": "贵州开展2027年增量新能源项目机制电价竞价交易，分风电、光伏两类，机制电量总规模111亿千瓦时，其中风电73亿千瓦时、光伏38亿千瓦时。申报充足率下限均为125%，单个项目机制电量申报上限比例为90%。竞价上限风电0.335元/千瓦时、光伏0.345元/千瓦时；下限风电0.19元/千瓦时、光伏0.25元/千瓦时。",
-      "content_html": "贵州开展2027年增量新能源项目机制电价竞价交易，分风电、光伏两类，机制电量总规模111亿千瓦时，其中风电73亿千瓦时、光伏38亿千瓦时。申报充足率下限均为125%，单个项目机制电量申报上限比例为90%。竞价上限风电0.335元/千瓦时、光伏0.345元/千瓦时；下限风电0.19元/千瓦时、光伏0.25元/千瓦时。",
-      "raw_content": "贵州开展2027年增量新能源项目机制电价竞价交易，分风电、光伏两类，机制电量总规模111亿千瓦时，其中风电73亿千瓦时、光伏38亿千瓦时。申报充足率下限均为125%，单个项目机制电量申报上限比例为90%。竞价上限风电0.335元/千瓦时、光伏0.345元/千瓦时；下限风电0.19元/千瓦时、光伏0.25元/千瓦时。",
-      "category": {
-        "id": 18,
-        "name": "18"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
+        "id": 9,
+        "name": "9"
       },
       "products": [
         {
-          "id": "光伏组件",
-          "name": "光伏组件",
-          "source": "breedTag"
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
         },
         {
-          "id": "光伏电池片",
-          "name": "光伏电池片",
+          "id": "再生金属",
+          "name": "再生金属",
           "source": "breedTag"
-        }
-      ],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://news.mysteel.com/a/26122612/0246D1A77C66F98B.html",
-      "in_article_url": "https://news.mysteel.com/a/26122612/0246D1A77C66F98B.html",
-      "out_article_url": null,
-      "in_article_title": "贵州开展2027年增量新能源项目机制电价竞价交易",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216059,
-      "relation_id": 46778200,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074608",
-      "published_at": "2026-12-26T04:53:31.921Z",
-      "published_at_ms": 1798260811921,
-      "timezone": "Asia/Shanghai",
-      "content_text": "2027年全国数据工作会议在京召开。会议总结2026年工作，部署2027年9项重点任务：统筹推进数字中国建设；推动数字经济和数字社会建设；深化数据资源开发利用；深化全国一体化数据市场建设；深化数据要素赋能人工智能创新发展，深入推进全国一体化算力网建设；深化数据技术标准人才工作；深化数据集团高质量发展；深化数据领域国际合作；深化数据领域投资工作。",
-      "content_html": "2027年全国数据工作会议在京召开。会议总结2026年工作，部署2027年9项重点任务：统筹推进数字中国建设；推动数字经济和数字社会建设；深化数据资源开发利用；深化全国一体化数据市场建设；深化数据要素赋能人工智能创新发展，深入推进全国一体化算力网建设；深化数据技术标准人才工作；深化数据集团高质量发展；深化数据领域国际合作；深化数据领域投资工作。",
-      "raw_content": "2027年全国数据工作会议在京召开。会议总结2026年工作，部署2027年9项重点任务：统筹推进数字中国建设；推动数字经济和数字社会建设；深化数据资源开发利用；深化全国一体化数据市场建设；深化数据要素赋能人工智能创新发展，深入推进全国一体化算力网建设；深化数据技术标准人才工作；深化数据集团高质量发展；深化数据领域国际合作；深化数据领域投资工作。",
-      "category": {
-        "id": 18,
-        "name": "18"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://news.mysteel.com/a/26122612/FADA8DBAFD80E65A.html",
-      "in_article_url": "https://news.mysteel.com/a/26122612/FADA8DBAFD80E65A.html",
-      "out_article_url": null,
-      "in_article_title": "2027年全国数据工作会议在京召开：深入推进全国一体化算力网建设",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216059,
-      "relation_id": 46778199,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "unmapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074607",
-      "published_at": "2026-12-26T04:50:46.672Z",
-      "published_at_ms": 1798260646672,
-      "timezone": "Asia/Shanghai",
-      "content_text": "四川2027年电力市场年度交易顺利收官，批发市场交易电量达2003.52亿千瓦时，占2027年预计省内市场交易规模的80%。参与年度交易的经营主体数量首次超9.8万家，包括水火风光发电企业320家、独立储能9家、售电公司266家、虚拟电厂6家、批发用户304家、零售用户97901家，入市规模持续扩大。",
-      "content_html": "四川2027年电力市场年度交易顺利收官，批发市场交易电量达2003.52亿千瓦时，占2027年预计省内市场交易规模的80%。参与年度交易的经营主体数量首次超9.8万家，包括水火风光发电企业320家、独立储能9家、售电公司266家、虚拟电厂6家、批发用户304家、零售用户97901家，入市规模持续扩大。",
-      "raw_content": "四川2027年电力市场年度交易顺利收官，批发市场交易电量达2003.52亿千瓦时，占2027年预计省内市场交易规模的80%。参与年度交易的经营主体数量首次超9.8万家，包括水火风光发电企业320家、独立储能9家、售电公司266家、虚拟电厂6家、批发用户304家、零售用户97901家，入市规模持续扩大。",
-      "category": {
-        "id": 18,
-        "name": "18"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://news.mysteel.com/a/26122612/AFECA5353CC36455.html",
-      "in_article_url": "https://news.mysteel.com/a/26122612/AFECA5353CC36455.html",
-      "out_article_url": null,
-      "in_article_title": "四川2027年电力市场年度交易顺利收官",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216059,
-      "relation_id": 46778198,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "unmapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074606",
-      "published_at": "2026-12-26T04:49:03.473Z",
-      "published_at_ms": 1798260543473,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月25日，中国华电举办电力装机突破3亿千瓦发布会。董事长、党组书记叶向东指出，公司仅用3年半实现从2亿千瓦到3亿千瓦跨越，境内清洁能源装机占比达63.4%，新能源装机达1.29亿千瓦。西北“沙戈荒”大基地、西南水风光一体化及海上风电等布局推进，绿色转型迈上新台阶，能源保障能力提升。",
-      "content_html": "12月25日，中国华电举办电力装机突破3亿千瓦发布会。董事长、党组书记叶向东指出，公司仅用3年半实现从2亿千瓦到3亿千瓦跨越，境内清洁能源装机占比达63.4%，新能源装机达1.29亿千瓦。西北“沙戈荒”大基地、西南水风光一体化及海上风电等布局推进，绿色转型迈上新台阶，能源保障能力提升。",
-      "raw_content": "12月25日，中国华电举办电力装机突破3亿千瓦发布会。董事长、党组书记叶向东指出，公司仅用3年半实现从2亿千瓦到3亿千瓦跨越，境内清洁能源装机占比达63.4%，新能源装机达1.29亿千瓦。西北“沙戈荒”大基地、西南水风光一体化及海上风电等布局推进，绿色转型迈上新台阶，能源保障能力提升。",
-      "category": {
-        "id": 18,
-        "name": "18"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://news.mysteel.com/a/26122612/6F8F634D1DFAD9AE.html",
-      "in_article_url": "https://news.mysteel.com/a/26122612/6F8F634D1DFAD9AE.html",
-      "out_article_url": null,
-      "in_article_title": "中国华电电力装机突破3亿千瓦",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 216059,
-      "relation_id": 46778197,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "unmapped",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074605",
-      "published_at": "2026-12-26T04:03:09.729Z",
-      "published_at_ms": 1798257789729,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日天津荣程82B(现汇含税出厂)12月结算价格为3380元/吨，送到天津3435元/吨。",
-      "content_html": "12月26日天津荣程82B(现汇含税出厂)12月结算价格为3380元/吨，送到天津3435元/吨。",
-      "raw_content": "12月26日天津荣程82B(现汇含税出厂)12月结算价格为3380元/吨，送到天津3435元/吨。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010218",
-          "name": "工业线材",
-          "source": "relationBreed"
-        }
-      ],
-      "regions": [],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 224681,
-      "relation_id": 7839147,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074604",
-      "published_at": "2026-12-26T03:47:35.869Z",
-      "published_at_ms": 1798256855869,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日辛集澳森82B送到天津12月结算价格为3435元/吨",
-      "content_html": "12月26日辛集澳森82B送到天津12月结算价格为3435元/吨",
-      "raw_content": "12月26日辛集澳森82B送到天津12月结算价格为3435元/吨",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010212",
-          "name": "优焊线",
-          "source": "relationBreed"
         }
       ],
       "regions": [
         {
-          "id": "010403",
-          "name": "河北"
+          "id": "01040309",
+          "name": "沧州"
         }
       ],
       "source_name": null,
@@ -631,8 +388,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 224681,
-      "relation_id": 7839146,
+      "publisher_id": 221086,
+      "relation_id": 7839174,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -641,13 +398,294 @@
       ]
     },
     {
-      "news_id": "5074603",
-      "published_at": "2026-12-26T03:29:18.438Z",
-      "published_at_ms": 1798255758438,
+      "news_id": "5074655",
+      "published_at": "2026-12-27T04:38:24.209Z",
+      "published_at_ms": 1798346304209,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月26日唐山瑞丰带钢报价全线稳：485-645报2990，685-885报3005，1000-1230报3020，含税出厂。（元/吨）",
-      "content_html": "12月26日唐山瑞丰带钢报价全线稳：485-645报2990，685-885报3005，1000-1230报3020，含税出厂。（元/吨）",
-      "raw_content": "12月26日唐山瑞丰带钢报价全线稳：485-645报2990，685-885报3005，1000-1230报3020，含税出厂。（元/吨）",
+      "content_text": "2026年我国人形机器人产量创新高，出货量占全球九成以上。前9个月智能仿生机器人出口近1.7万台，价值14.17亿元。",
+      "content_html": "2026年我国人形机器人产量创新高，出货量占全球九成以上。前9个月智能仿生机器人出口近1.7万台，价值14.17亿元。",
+      "raw_content": "2026年我国人形机器人产量创新高，出货量占全球九成以上。前9个月智能仿生机器人出口近1.7万台，价值14.17亿元。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122712/D50B08325F36D93C.html",
+      "out_article_url": null,
+      "in_article_title": "2026年我国人形机器人出货量占全球九成以上",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46778382,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074654",
+      "published_at": "2026-12-27T04:36:56.396Z",
+      "published_at_ms": 1798346216396,
+      "timezone": "Asia/Shanghai",
+      "content_text": "河北邯郸拟投资近1.5亿元建设具身智能数据训练基地，拟采购247台异构机器人、88台本体设备及1000余台无本体采集设备。",
+      "content_html": "河北邯郸拟投资近1.5亿元建设具身智能数据训练基地，拟采购247台异构机器人、88台本体设备及1000余台无本体采集设备。",
+      "raw_content": "河北邯郸拟投资近1.5亿元建设具身智能数据训练基地，拟采购247台异构机器人、88台本体设备及1000余台无本体采集设备。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122712/46D9FBBAA2B7DCA2.html",
+      "out_article_url": null,
+      "in_article_title": "河北邯郸拟投资近1.5亿元建设具身智能数据训练基地",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46778385,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074653",
+      "published_at": "2026-12-27T04:32:19.152Z",
+      "published_at_ms": 1798345939152,
+      "timezone": "Asia/Shanghai",
+      "content_text": "国家统计局数据显示，2026年1-11月全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。机械工业主要涉及行业大类利润总额1增4降。其中，通用设备制造业利润总额同比增长3.3%。",
+      "content_html": "国家统计局数据显示，2026年1-11月全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。机械工业主要涉及行业大类利润总额1增4降。其中，通用设备制造业利润总额同比增长3.3%。",
+      "raw_content": "国家统计局数据显示，2026年1-11月全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。机械工业主要涉及行业大类利润总额1增4降。其中，通用设备制造业利润总额同比增长3.3%。",
+      "category": {
+        "id": 13,
+        "name": "13"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122712/06B2C9460D4E19A0.html",
+      "out_article_url": null,
+      "in_article_title": "国家统计局：1-11月机械工业主要行业企业利润出炉",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 216274,
+      "relation_id": 46778384,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074652",
+      "published_at": "2026-12-27T04:31:08.792Z",
+      "published_at_ms": 1798345868792,
+      "timezone": "Asia/Shanghai",
+      "content_text": "黎巴嫩真主党12月27日发表声明说，其武装参谋长比拉尔·阿布·伊萨在以色列对黎巴嫩的袭击中身亡。",
+      "content_html": "黎巴嫩真主党12月27日发表声明说，其武装参谋长比拉尔·阿布·伊萨在以色列对黎巴嫩的袭击中身亡。",
+      "raw_content": "黎巴嫩真主党12月27日发表声明说，其武装参谋长比拉尔·阿布·伊萨在以色列对黎巴嫩的袭击中身亡。",
+      "category": {
+        "id": 1,
+        "name": "1"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122712/C63F30925970103F.html",
+      "out_article_url": null,
+      "in_article_title": "黎巴嫩真主党证实其武装参谋长遭袭身亡",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46778380,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074651",
+      "published_at": "2026-12-27T04:24:44.772Z",
+      "published_at_ms": 1798345484772,
+      "timezone": "Asia/Shanghai",
+      "content_text": "市场研究公司Omdia报告预测，英伟达在HBM总需求中的份额将从去年的71%下降至今年的57%，明年将进一步降至43%，两年内下降28个百分点。",
+      "content_html": "市场研究公司Omdia报告预测，英伟达在HBM总需求中的份额将从去年的71%下降至今年的57%，明年将进一步降至43%，两年内下降28个百分点。",
+      "raw_content": "市场研究公司Omdia报告预测，英伟达在HBM总需求中的份额将从去年的71%下降至今年的57%，明年将进一步降至43%，两年内下降28个百分点。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122712/EBDBE9D0ADFB802F.html",
+      "out_article_url": null,
+      "in_article_title": "英伟达在HBM市场份额连续下跌，占需求总额明年预计降至43%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46778379,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074650",
+      "published_at": "2026-12-27T03:17:54.658Z",
+      "published_at_ms": 1798341474658,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月27日卷板厂废钢最新价：特级破碎料2210，特一级破碎料2190，一级-破碎料2170；一级电炉料2280，二级电炉料2250，三级电炉料2210，旧镀锌压块、纯龙骨压块1930，新08铝压块、冷板压块2080，钢筋小压块2200，生铁2150，生铁暖气片2160，钢筋头2240，架子管2150，冲料2060；破碎原A2125，破碎原料B2105，破碎原料C2045，破碎原料D1935。",
+      "content_html": "12月27日卷板厂废钢最新价：特级破碎料2210，特一级破碎料2190，一级-破碎料2170；一级电炉料2280，二级电炉料2250，三级电炉料2210，旧镀锌压块、纯龙骨压块1930，新08铝压块、冷板压块2080，钢筋小压块2200，生铁2150，生铁暖气片2160，钢筋头2240，架子管2150，冲料2060；破碎原A2125，破碎原料B2105，破碎原料C2045，破碎原料D1935。",
+      "raw_content": "12月27日卷板厂废钢最新价：特级破碎料2210，特一级破碎料2190，一级-破碎料2170；一级电炉料2280，二级电炉料2250，三级电炉料2210，旧镀锌压块、纯龙骨压块1930，新08铝压块、冷板压块2080，钢筋小压块2200，生铁2150，生铁暖气片2160，钢筋头2240，架子管2150，冲料2060；破碎原A2125，破碎原料B2105，破碎原料C2045，破碎原料D1935。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "030604",
+          "name": "普碳废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "二级破碎料",
+          "name": "二级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "三级破碎料",
+          "name": "三级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "特级破碎料",
+          "name": "特级破碎料",
+          "source": "breedTag"
+        },
+        {
+          "id": "生铁",
+          "name": "生铁",
+          "source": "breedTag"
+        },
+        {
+          "id": "冲子",
+          "name": "冲子",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋头",
+          "name": "钢筋头",
+          "source": "breedTag"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "08铝压块",
+          "name": "08铝压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "镀锌压块",
+          "name": "镀锌压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "冷板压块",
+          "name": "冷板压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "脚手架管",
+          "name": "脚手架管",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040302",
+          "name": "唐山"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221086,
+      "relation_id": 7839172,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074649",
+      "published_at": "2026-12-27T02:34:12.750Z",
+      "published_at_ms": 1798338852750,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月27日唐山瑞丰带钢报价全线稳：485-645报2990，685-885报3005，1000-1230报3020，含税出厂。（元/吨）",
+      "content_html": "12月27日唐山瑞丰带钢报价全线稳：485-645报2990，685-885报3005，1000-1230报3020，含税出厂。（元/吨）",
+      "raw_content": "12月27日唐山瑞丰带钢报价全线稳：485-645报2990，685-885报3005，1000-1230报3020，含税出厂。（元/吨）",
       "category": {
         "id": 2,
         "name": "2"
@@ -678,7 +716,7 @@
       "source_link_status": "no_link",
       "data_source": 2,
       "publisher_id": 225930,
-      "relation_id": 7839144,
+      "relation_id": 7839170,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -687,260 +725,13 @@
       ]
     },
     {
-      "news_id": "5074602",
-      "published_at": "2026-12-26T03:05:00.000Z",
-      "published_at_ms": 1798254300000,
+      "news_id": "5074648",
+      "published_at": "2026-12-27T02:07:20.028Z",
+      "published_at_ms": 1798337240028,
       "timezone": "Asia/Shanghai",
-      "content_text": "西南钢价震荡偏弱，库存压力增。川东北煤电项目进度过半，重庆前11月重点投资近4700亿。云南丽宁高速通车。四川两高速招标总额580亿，中铁十六局中标贵州8.6亿选煤项目，云南建投拟中5标，中交三公局拟中重庆两项目。",
-      "content_html": "西南钢价震荡偏弱，库存压力增。川东北煤电项目进度过半，重庆前11月重点投资近4700亿。云南丽宁高速通车。四川两高速招标总额580亿，中铁十六局中标贵州8.6亿选煤项目，云南建投拟中5标，中交三公局拟中重庆两项目。",
-      "raw_content": "西南钢价震荡偏弱，库存压力增。川东北煤电项目进度过半，重庆前11月重点投资近4700亿。云南丽宁高速通车。四川两高速招标总额580亿，中铁十六局中标贵州8.6亿选煤项目，云南建投拟中5标，中交三公局拟中重庆两项目。",
-      "category": {
-        "id": 16,
-        "name": "16"
-      },
-      "section": {
-        "id": 8,
-        "name": "8"
-      },
-      "products": [
-        {
-          "id": "01010101",
-          "name": "螺纹钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "01010103",
-          "name": "盘螺",
-          "source": "relationBreed"
-        },
-        {
-          "id": "煤炭",
-          "name": "煤炭",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢材",
-          "name": "钢材",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "0106",
-          "name": "西南"
-        },
-        {
-          "id": "010601",
-          "name": "重庆"
-        },
-        {
-          "id": "010602",
-          "name": "四川"
-        },
-        {
-          "id": "01060201",
-          "name": "成都"
-        },
-        {
-          "id": "010603",
-          "name": "贵州"
-        },
-        {
-          "id": "01060301",
-          "name": "贵阳"
-        },
-        {
-          "id": "010604",
-          "name": "云南"
-        },
-        {
-          "id": "01060401",
-          "name": "昆明"
-        }
-      ],
-      "source_name": "我的钢铁网(Mysteel)",
-      "source_url": "http://gc.mysteel.com/a/26122515/D58A9CD4B2829722.html",
-      "in_article_url": "http://gc.mysteel.com/a/26122515/D58A9CD4B2829722.html",
-      "out_article_url": null,
-      "in_article_title": "Mysteel周报：西南一周产经——西南建筑钢材价格持续跌势 库存压力增加",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 219019,
-      "relation_id": 46776010,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074601",
-      "published_at": "2026-12-26T02:39:21.898Z",
-      "published_at_ms": 1798252761898,
-      "timezone": "Asia/Shanghai",
-      "content_text": "黑色系多空博弈，整体震荡。铁矿石成本端弱支撑，但港口库存累积，预计偏弱震荡。焦炭首轮提涨落地，价格稳中偏强。炼焦煤高位盘整，供需博弈加剧。钢坯、热轧、中厚板、冷轧及型钢等钢材品种因冬储意愿低迷、需求收尾，价格窄幅震荡或偏弱运行。央行开展2000亿元MLF操作。日本上调GDP增速预期。LME下调铝现货升水上限。",
-      "content_html": "黑色系多空博弈，整体震荡。铁矿石成本端弱支撑，但港口库存累积，预计偏弱震荡。焦炭首轮提涨落地，价格稳中偏强。炼焦煤高位盘整，供需博弈加剧。钢坯、热轧、中厚板、冷轧及型钢等钢材品种因冬储意愿低迷、需求收尾，价格窄幅震荡或偏弱运行。央行开展2000亿元MLF操作。日本上调GDP增速预期。LME下调铝现货升水上限。",
-      "raw_content": "黑色系多空博弈，整体震荡。铁矿石成本端弱支撑，但港口库存累积，预计偏弱震荡。焦炭首轮提涨落地，价格稳中偏强。炼焦煤高位盘整，供需博弈加剧。钢坯、热轧、中厚板、冷轧及型钢等钢材品种因冬储意愿低迷、需求收尾，价格窄幅震荡或偏弱运行。央行开展2000亿元MLF操作。日本上调GDP增速预期。LME下调铝现货升水上限。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 4,
-        "name": "4"
-      },
-      "products": [
-        {
-          "id": "010108",
-          "name": "带钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "010109",
-          "name": "钢管",
-          "source": "relationBreed"
-        },
-        {
-          "id": "焦炭",
-          "name": "焦炭",
-          "source": "breedTag"
-        },
-        {
-          "id": "炼焦煤",
-          "name": "炼焦煤",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢坯",
-          "name": "钢坯",
-          "source": "breedTag"
-        },
-        {
-          "id": "型钢",
-          "name": "型钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "中厚板",
-          "name": "中厚板",
-          "source": "breedTag"
-        },
-        {
-          "id": "热轧板卷",
-          "name": "热轧板卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "铁矿石",
-          "name": "铁矿石",
-          "source": "breedTag"
-        },
-        {
-          "id": "冷轧板卷",
-          "name": "冷轧板卷",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01",
-          "name": "国内"
-        }
-      ],
-      "source_name": "我的钢铁网(Mysteel)",
-      "source_url": null,
-      "in_article_url": "//gg.mysteel.com/a/26122610/EAAE8559F58EC2F9.html",
-      "out_article_url": null,
-      "in_article_title": "【周末聚焦】黑色系多空博弈 整体震荡为主",
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 1,
-      "publisher_id": 213726,
-      "relation_id": 46778130,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074600",
-      "published_at": "2026-12-26T02:30:03.563Z",
-      "published_at_ms": 1798252203563,
-      "timezone": "Asia/Shanghai",
-      "content_text": "溧阳市荣竣物资｜废钢收购报价（2026年12月26日价格）。 欢迎带票销售，公司所有自然人实行反向开票，无法办理反向的-10元/吨 ①精品新钢板料2100 ②钢筋切粒合格料：2100 ③工业边角料合格料（角钢、槽钢、工字钢、钢管等）：2080 ④重废合格料：2010 ⑤中废合格料：1930 ⑥剪切合格料：1880 ⑦冷热轧冲皮 / 激光板/黑色08铝汽车料＞1mm：2010 ⑧冷热轧冲皮 / 激光板2mm-6mm：2030 ⑨汽车切片：1960 ⑩工业镀锌 / 冲皮：1860 ⑪镀锌扁丝 / 镀锌风管：1750 ⑫白户圈 / 打包带：1750 ⑬常州东方特钢带票接单-30 ⑭沙钢带票接单-30 ⑮常州东方特钢没票接单-105 备注：量大议价，其他看货给价 卸货打款或现金，反向账户，带票都可。节假日顺延 业务电话：史18168817632 方 17715954320 主管电话：姚 15190504828 地址：溧阳市别桥镇湖边大桥西南。",
-      "content_html": "溧阳市荣竣物资｜废钢收购报价（2026年12月26日价格）。\n \n欢迎带票销售，公司所有自然人实行反向开票，无法办理反向的-10元/吨 \n①精品新钢板料2100\n②钢筋切粒合格料：2100\n③工业边角料合格料（角钢、槽钢、工字钢、钢管等）：2080\n④重废合格料：2010\n⑤中废合格料：1930\n⑥剪切合格料：1880\n⑦冷热轧冲皮 / 激光板/黑色08铝汽车料＞1mm：2010\n⑧冷热轧冲皮 / 激光板2mm-6mm：2030\n⑨汽车切片：1960\n⑩工业镀锌 / 冲皮：1860\n⑪镀锌扁丝 / 镀锌风管：1750\n⑫白户圈 / 打包带：1750\n⑬常州东方特钢带票接单-30\n⑭沙钢带票接单-30\n⑮常州东方特钢没票接单-105\n\n 备注：量大议价，其他看货给价\n卸货打款或现金，反向账户，带票都可。节假日顺延\n\n业务电话：史18168817632   方 17715954320\n主管电话：姚 15190504828\n\n 地址：溧阳市别桥镇湖边大桥西南。",
-      "raw_content": "溧阳市荣竣物资｜废钢收购报价（2026年12月26日价格）。\n \n欢迎带票销售，公司所有自然人实行反向开票，无法办理反向的-10元/吨 \n①精品新钢板料2100\n②钢筋切粒合格料：2100\n③工业边角料合格料（角钢、槽钢、工字钢、钢管等）：2080\n④重废合格料：2010\n⑤中废合格料：1930\n⑥剪切合格料：1880\n⑦冷热轧冲皮 / 激光板/黑色08铝汽车料＞1mm：2010\n⑧冷热轧冲皮 / 激光板2mm-6mm：2030\n⑨汽车切片：1960\n⑩工业镀锌 / 冲皮：1860\n⑪镀锌扁丝 / 镀锌风管：1750\n⑫白户圈 / 打包带：1750\n⑬常州东方特钢带票接单-30\n⑭沙钢带票接单-30\n⑮常州东方特钢没票接单-105\n\n 备注：量大议价，其他看货给价\n卸货打款或现金，反向账户，带票都可。节假日顺延\n\n业务电话：史18168817632   方 17715954320\n主管电话：姚 15190504828\n\n 地址：溧阳市别桥镇湖边大桥西南。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "03061402",
-          "name": "其它废料",
-          "source": "relationBreed"
-        },
-        {
-          "id": "中废",
-          "name": "中废",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢筋切粒",
-          "name": "钢筋切粒",
-          "source": "breedTag"
-        },
-        {
-          "id": "再生金属",
-          "name": "再生金属",
-          "source": "breedTag"
-        },
-        {
-          "id": "废工角槽钢",
-          "name": "废工角槽钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢板料",
-          "name": "钢板料",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01010305",
-          "name": "常州"
-        }
-      ],
-      "source_name": "我的钢铁网",
-      "source_url": "https://feigang.mysteel.com/a/26122610/6ADC1F2DFE16B457.html",
-      "in_article_url": "https://feigang.mysteel.com/a/26122610/6ADC1F2DFE16B457.html",
-      "out_article_url": null,
-      "in_article_title": "26日常州溧阳市荣竣物资废钢采购价格调整信息",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 220087,
-      "relation_id": 46778125,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074599",
-      "published_at": "2026-12-26T02:21:30.007Z",
-      "published_at_ms": 1798251690007,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日唐山热轧带钢价格较昨稳，现2.5*355主流宏兴2980元/吨，鑫达2970元/吨；3.0*685佰工3030元/吨，天柱3020元/吨。",
-      "content_html": "12月26日唐山热轧带钢价格较昨稳，现2.5*355主流宏兴2980元/吨，鑫达2970元/吨；3.0*685佰工3030元/吨，天柱3020元/吨。",
-      "raw_content": "12月26日唐山热轧带钢价格较昨稳，现2.5*355主流宏兴2980元/吨，鑫达2970元/吨；3.0*685佰工3030元/吨，天柱3020元/吨。",
+      "content_text": "12月27日唐山热轧带钢价格较昨稳，现2.5*355主流宏兴2980元/吨，鑫达2970元/吨；3.0*685佰工3030元/吨，天柱3020元/吨。",
+      "content_html": "12月27日唐山热轧带钢价格较昨稳，现2.5*355主流宏兴2980元/吨，鑫达2970元/吨；3.0*685佰工3030元/吨，天柱3020元/吨。",
+      "raw_content": "12月27日唐山热轧带钢价格较昨稳，现2.5*355主流宏兴2980元/吨，鑫达2970元/吨；3.0*685佰工3030元/吨，天柱3020元/吨。",
       "category": {
         "id": 2,
         "name": "2"
@@ -970,8 +761,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 222636,
-      "relation_id": 7839142,
+      "publisher_id": 225930,
+      "relation_id": 7839169,
       "ai_flag": 0,
       "platform_product_line": "hot-rolled",
       "mapping_status": "mapped",
@@ -980,105 +771,13 @@
       ]
     },
     {
-      "news_id": "5074598",
-      "published_at": "2026-12-26T02:21:08.543Z",
-      "published_at_ms": 1798251668543,
+      "news_id": "5074647",
+      "published_at": "2026-12-27T02:05:30.576Z",
+      "published_at_ms": 1798337130576,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月26日晨间蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平。杭吉-满都拉口岸短盘运费价格指数报80.0元/吨，较上一通关日持平。",
-      "content_html": "12月26日晨间蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平。杭吉-满都拉口岸短盘运费价格指数报80.0元/吨，较上一通关日持平。",
-      "raw_content": "12月26日晨间蒙古国煤炭查干哈达-甘其毛都口岸短盘运费价格指数报82.0元/吨，较上一通关日持平。杭吉-满都拉口岸短盘运费价格指数报80.0元/吨，较上一通关日持平。",
-      "category": {
-        "id": 12,
-        "name": "12"
-      },
-      "section": {
-        "id": 6,
-        "name": "6"
-      },
-      "products": [
-        {
-          "id": "0502",
-          "name": "煤炭",
-          "source": "relationBreed"
-        },
-        {
-          "id": "进口煤",
-          "name": "进口煤",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "02",
-          "name": "国外"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 221633,
-      "relation_id": 7839141,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074597",
-      "published_at": "2026-12-26T02:08:37.038Z",
-      "published_at_ms": 1798250917038,
-      "timezone": "Asia/Shanghai",
-      "content_text": "据 Mysteel 调研（华北 10 家主流管厂）显示， 2026年12月第4周（12.21–12.25）华北管厂出库量环比增加。本周华北管厂日均出库量27045吨，周环比增加728吨，增幅2.77%，同比增长0.77%。",
-      "content_html": "据 Mysteel 调研（华北 10 家主流管厂）显示， 2026年12月第4周（12.21–12.25）华北管厂出库量环比增加。本周华北管厂日均出库量27045吨，周环比增加728吨，增幅2.77%，同比增长0.77%。",
-      "raw_content": "据 Mysteel 调研（华北 10 家主流管厂）显示， 2026年12月第4周（12.21–12.25）华北管厂出库量环比增加。本周华北管厂日均出库量27045吨，周环比增加728吨，增幅2.77%，同比增长0.77%。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 4,
-        "name": "4"
-      },
-      "products": [
-        {
-          "id": "010109",
-          "name": "钢管",
-          "source": "relationBreed"
-        }
-      ],
-      "regions": [],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 0,
-      "publisher_id": 208846,
-      "relation_id": 0,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074596",
-      "published_at": "2026-12-26T02:07:53.192Z",
-      "published_at_ms": 1798250873192,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日唐山建筑钢材市场价格早盘稳，现三级大螺纹2940元/吨，三级小螺纹2970元/吨，盘螺3180元/吨。（元/吨）",
-      "content_html": "12月26日唐山建筑钢材市场价格早盘稳，现三级大螺纹2940元/吨，三级小螺纹2970元/吨，盘螺3180元/吨。（元/吨）",
-      "raw_content": "12月26日唐山建筑钢材市场价格早盘稳，现三级大螺纹2940元/吨，三级小螺纹2970元/吨，盘螺3180元/吨。（元/吨）",
+      "content_text": "12月27日唐山建筑钢材市场价格早盘稳，现三级大螺纹2940元/吨，三级小螺纹2970元/吨，盘螺3180元/吨。（元/吨）",
+      "content_html": "12月27日唐山建筑钢材市场价格早盘稳，现三级大螺纹2940元/吨，三级小螺纹2970元/吨，盘螺3180元/吨。（元/吨）",
+      "raw_content": "12月27日唐山建筑钢材市场价格早盘稳，现三级大螺纹2940元/吨，三级小螺纹2970元/吨，盘螺3180元/吨。（元/吨）",
       "category": {
         "id": 2,
         "name": "2"
@@ -1118,8 +817,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 222636,
-      "relation_id": 7839140,
+      "publisher_id": 225930,
+      "relation_id": 7839168,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -1128,59 +827,48 @@
       ]
     },
     {
-      "news_id": "5074595",
-      "published_at": "2026-12-26T02:00:49.670Z",
-      "published_at_ms": 1798250449670,
+      "news_id": "5074646",
+      "published_at": "2026-12-27T01:59:34.605Z",
+      "published_at_ms": 1798336774605,
       "timezone": "Asia/Shanghai",
-      "content_text": "据 Mysteel 调研（全国 178 家焊管贸易商）显示，2026 年12月第4周（12.21-12.25）全国焊管成交量环比增长。本周全国焊管日均成交量11240吨，环比增加312吨，增幅2.8%，同比下降19.1%。",
-      "content_html": "据 Mysteel 调研（全国 178 家焊管贸易商）显示，2026 年12月第4周（12.21-12.25）全国焊管成交量环比增长。本周全国焊管日均成交量11240吨，环比增加312吨，增幅2.8%，同比下降19.1%。",
-      "raw_content": "据 Mysteel 调研（全国 178 家焊管贸易商）显示，2026 年12月第4周（12.21-12.25）全国焊管成交量环比增长。本周全国焊管日均成交量11240吨，环比增加312吨，增幅2.8%，同比下降19.1%。",
+      "content_text": "12月25日，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布通知，明确自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0；自2026年12月29日结算时起，国债作为保证金的折扣比率调整为90%，标准仓单维持80%不变。",
+      "content_html": "12月25日，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布通知，明确自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0；自2026年12月29日结算时起，国债作为保证金的折扣比率调整为90%，标准仓单维持80%不变。",
+      "raw_content": "12月25日，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布通知，明确自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0；自2026年12月29日结算时起，国债作为保证金的折扣比率调整为90%，标准仓单维持80%不变。",
       "category": {
-        "id": 2,
-        "name": "2"
+        "id": 1,
+        "name": "1"
       },
       "section": {
-        "id": 4,
-        "name": "4"
+        "id": 8,
+        "name": "8"
       },
-      "products": [
-        {
-          "id": "010109",
-          "name": "钢管",
-          "source": "relationBreed"
-        },
-        {
-          "id": "焊管",
-          "name": "焊管",
-          "source": "breedTag"
-        }
-      ],
+      "products": [],
       "regions": [],
-      "source_name": null,
+      "source_name": "财联社",
       "source_url": null,
-      "in_article_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122709/5EA700DF25E8F5F8.html",
       "out_article_url": null,
-      "in_article_title": null,
+      "in_article_title": "下周二起，五大交易所标准仓单和国债作为保证金业务手续费标准调整为0",
       "out_article_title": null,
       "source_link_status": "no_link",
-      "data_source": 0,
-      "publisher_id": 208846,
-      "relation_id": 0,
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46778304,
       "ai_flag": 0,
       "platform_product_line": null,
-      "mapping_status": "ambiguous",
+      "mapping_status": "unmapped",
       "quality_flags": [
         "source_link_missing"
       ]
     },
     {
-      "news_id": "5074594",
-      "published_at": "2026-12-26T01:55:14.834Z",
-      "published_at_ms": 1798250114834,
+      "news_id": "5074645",
+      "published_at": "2026-12-27T01:58:27.586Z",
+      "published_at_ms": 1798336707586,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月26日唐山槽钢主流市场价格持稳：5#3170，6.3#3140，8-20#3110-3160，22-30#3170-3220，32#3320。（元/吨)",
-      "content_html": "12月26日唐山槽钢主流市场价格持稳：5#3170，6.3#3140，8-20#3110-3160，22-30#3170-3220，32#3320。（元/吨)",
-      "raw_content": "12月26日唐山槽钢主流市场价格持稳：5#3170，6.3#3140，8-20#3110-3160，22-30#3170-3220，32#3320。（元/吨)",
+      "content_text": "12月27日唐山槽钢主流市场价格持稳：5#3170，6.3#3140，8-20#3110-3160，22-30#3170-3220，32#3320。（元/吨)",
+      "content_html": "12月27日唐山槽钢主流市场价格持稳：5#3170，6.3#3140，8-20#3110-3160，22-30#3170-3220，32#3320。（元/吨)",
+      "raw_content": "12月27日唐山槽钢主流市场价格持稳：5#3170，6.3#3140，8-20#3110-3160，22-30#3170-3220，32#3320。（元/吨)",
       "category": {
         "id": 2,
         "name": "2"
@@ -1215,8 +903,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 222636,
-      "relation_id": 7839138,
+      "publisher_id": 225930,
+      "relation_id": 7839167,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -1225,13 +913,94 @@
       ]
     },
     {
-      "news_id": "5074593",
-      "published_at": "2026-12-26T01:48:44.356Z",
-      "published_at_ms": 1798249724356,
+      "news_id": "5074644",
+      "published_at": "2026-12-27T01:47:58.899Z",
+      "published_at_ms": 1798336078899,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月26日唐山中厚板市场价格稳，14-20普板河钢中厚板3180，低合金报3330。（元/吨）",
-      "content_html": "12月26日唐山中厚板市场价格稳，14-20普板河钢中厚板3180，低合金报3330。（元/吨）",
-      "raw_content": "12月26日唐山中厚板市场价格稳，14-20普板河钢中厚板3180，低合金报3330。（元/吨）",
+      "content_text": "国家统计局数据显示，1-11月，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。其中，采矿业利润增长38.3%，制造业利润增长16.4%；电力、热力、燃气及水生产和供应业利润下降17.6%。计算机、通信和其他电子设备制造业利润同比增长1.0倍，有色金属冶炼和压延加工业增长62.4%，煤炭开采和洗选业增长61.0%。营业收入131.27万亿元，同比增长6.6%；营业收入利润率为5.68%，同比提高0.41个百分点。",
+      "content_html": "国家统计局数据显示，1-11月，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。其中，采矿业利润增长38.3%，制造业利润增长16.4%；电力、热力、燃气及水生产和供应业利润下降17.6%。计算机、通信和其他电子设备制造业利润同比增长1.0倍，有色金属冶炼和压延加工业增长62.4%，煤炭开采和洗选业增长61.0%。营业收入131.27万亿元，同比增长6.6%；营业收入利润率为5.68%，同比提高0.41个百分点。",
+      "raw_content": "国家统计局数据显示，1-11月，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。其中，采矿业利润增长38.3%，制造业利润增长16.4%；电力、热力、燃气及水生产和供应业利润下降17.6%。计算机、通信和其他电子设备制造业利润同比增长1.0倍，有色金属冶炼和压延加工业增长62.4%，煤炭开采和洗选业增长61.0%。营业收入131.27万亿元，同比增长6.6%；营业收入利润率为5.68%，同比提高0.41个百分点。",
+      "category": {
+        "id": 1,
+        "name": "1"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [
+        {
+          "id": "煤炭",
+          "name": "煤炭",
+          "source": "breedTag"
+        },
+        {
+          "id": "有色金属",
+          "name": "有色金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [],
+      "source_name": "国家统计局",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122709/EBB4B9061997846B.html",
+      "out_article_url": null,
+      "in_article_title": "中国1-11月规模以上工业企业利润增长14.8%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46778290,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074643",
+      "published_at": "2026-12-27T01:47:54.662Z",
+      "published_at_ms": 1798336074662,
+      "timezone": "Asia/Shanghai",
+      "content_text": "国家统计局数据显示，1—11月份全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。其中，黑色金属冶炼和压延加工业（钢铁行业）实现利润总额760.1亿元，同比下降25.4%。",
+      "content_html": "国家统计局数据显示，1—11月份全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。其中，黑色金属冶炼和压延加工业（钢铁行业）实现利润总额760.1亿元，同比下降25.4%。",
+      "raw_content": "国家统计局数据显示，1—11月份全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。其中，黑色金属冶炼和压延加工业（钢铁行业）实现利润总额760.1亿元，同比下降25.4%。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "国家统计局",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122709/F930B8539B88F0FD.html",
+      "out_article_url": null,
+      "in_article_title": "国家统计局：1-11月钢铁行业实现盈利760.1亿元",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 207700,
+      "relation_id": 46778296,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074642",
+      "published_at": "2026-12-27T01:44:43.261Z",
+      "published_at_ms": 1798335883261,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月27日唐山中厚板市场价格稳，14-20普板河钢中厚板3180，低合金报3330。（元/吨）",
+      "content_html": "12月27日唐山中厚板市场价格稳，14-20普板河钢中厚板3180，低合金报3330。（元/吨）",
+      "raw_content": "12月27日唐山中厚板市场价格稳，14-20普板河钢中厚板3180，低合金报3330。（元/吨）",
       "category": {
         "id": 2,
         "name": "2"
@@ -1245,11 +1014,6 @@
           "id": "010102",
           "name": "中板",
           "source": "relationBreed"
-        },
-        {
-          "id": "低合金钢",
-          "name": "低合金钢",
-          "source": "breedTag"
         },
         {
           "id": "中厚板",
@@ -1271,8 +1035,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 222636,
-      "relation_id": 7839136,
+      "publisher_id": 225930,
+      "relation_id": 7839165,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -1281,16 +1045,86 @@
       ]
     },
     {
-      "news_id": "5074592",
-      "published_at": "2026-12-26T01:43:55.708Z",
-      "published_at_ms": 1798249435708,
+      "news_id": "5074641",
+      "published_at": "2026-12-27T01:39:45.298Z",
+      "published_at_ms": 1798335585298,
       "timezone": "Asia/Shanghai",
-      "content_text": "常州埃亨冶金炉料（工信准入） 业务支持：常州中天、南通中天、沙钢、永钢等钢厂含税接单，量大可议，欢迎来电洽谈。 联系电话：13906127010朱 13861159096冯 门市收购价（以下均为不含税价格，支持带票，可自提）： ①钢板料最高2040 ②8个厚以下冷热混普通激光板1980-2000 ③3个厚以下低锰激光板1970-1990 ④角铁槽钢2000 ⑤优质冷板酸洗冲条冲皮2080 ⑥普通低锰冷板酸洗冲条冲皮2040-2060 ⑦低碳低锰冲子最高1980-2020 ⑧中高锰冷热冲子2000 ⑨废矽钢片2060 联系电话：13861159096冯 地址：江苏常州钟楼区新闸新前路98。",
-      "content_html": "常州埃亨冶金炉料（工信准入）\n业务支持：常州中天、南通中天、沙钢、永钢等钢厂含税接单，量大可议，欢迎来电洽谈。\n联系电话：13906127010朱  13861159096冯\n门市收购价（以下均为不含税价格，支持带票，可自提）：\n①钢板料最高2040           \n②8个厚以下冷热混普通激光板1980-2000\n③3个厚以下低锰激光板1970-1990\n④角铁槽钢2000\n⑤优质冷板酸洗冲条冲皮2080\n⑥普通低锰冷板酸洗冲条冲皮2040-2060\n⑦低碳低锰冲子最高1980-2020\n⑧中高锰冷热冲子2000\n⑨废矽钢片2060\n联系电话：13861159096冯\n地址：江苏常州钟楼区新闸新前路98。",
-      "raw_content": "常州埃亨冶金炉料（工信准入）\n业务支持：常州中天、南通中天、沙钢、永钢等钢厂含税接单，量大可议，欢迎来电洽谈。\n联系电话：13906127010朱  13861159096冯\n门市收购价（以下均为不含税价格，支持带票，可自提）：\n①钢板料最高2040           \n②8个厚以下冷热混普通激光板1980-2000\n③3个厚以下低锰激光板1970-1990\n④角铁槽钢2000\n⑤优质冷板酸洗冲条冲皮2080\n⑥普通低锰冷板酸洗冲条冲皮2040-2060\n⑦低碳低锰冲子最高1980-2020\n⑧中高锰冷热冲子2000\n⑨废矽钢片2060\n联系电话：13861159096冯\n地址：江苏常州钟楼区新闸新前路98。",
+      "content_text": "国家统计局数据显示，1—11月份，全国工业生产平稳，新动能加快成长壮大，规模以上工业企业利润同比增长14.8%。从三大门类看，采矿业利润增长38.3%，制造业利润增长16.4%，电力、热力、燃气及水生产和供应业利润下降17.6%。11月份，全国规模以上工业企业利润同比增长4.9%。",
+      "content_html": "国家统计局数据显示，1—11月份，全国工业生产平稳，新动能加快成长壮大，规模以上工业企业利润同比增长14.8%。从三大门类看，采矿业利润增长38.3%，制造业利润增长16.4%，电力、热力、燃气及水生产和供应业利润下降17.6%。11月份，全国规模以上工业企业利润同比增长4.9%。",
+      "raw_content": "国家统计局数据显示，1—11月份，全国工业生产平稳，新动能加快成长壮大，规模以上工业企业利润同比增长14.8%。从三大门类看，采矿业利润增长38.3%，制造业利润增长16.4%，电力、热力、燃气及水生产和供应业利润下降17.6%。11月份，全国规模以上工业企业利润同比增长4.9%。",
       "category": {
-        "id": 2,
-        "name": "2"
+        "id": 1,
+        "name": "1"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "国家统计局",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122709/EBB4B9061997846B.html",
+      "out_article_url": null,
+      "in_article_title": "国家统计局：1-11月全国规模以上工业企业利润增长14.8%",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46778290,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074640",
+      "published_at": "2026-12-27T01:31:32.437Z",
+      "published_at_ms": 1798335092437,
+      "timezone": "Asia/Shanghai",
+      "content_text": "截至2026年11月底，我国日均词元调用量已超过1200万亿。2027年全国数据工作会议日前在北京举行，国家数据局局长刘烈宏在会上介绍，我国词元服务新业态加快发展，围绕词元生产、流通、消费的产业生态正逐步构建，以词元为表征的新经济形态加快培育成型，适合词元调用的新型数据产品不断涌现。",
+      "content_html": "截至2026年11月底，我国日均词元调用量已超过1200万亿。2027年全国数据工作会议日前在北京举行，国家数据局局长刘烈宏在会上介绍，我国词元服务新业态加快发展，围绕词元生产、流通、消费的产业生态正逐步构建，以词元为表征的新经济形态加快培育成型，适合词元调用的新型数据产品不断涌现。",
+      "raw_content": "截至2026年11月底，我国日均词元调用量已超过1200万亿。2027年全国数据工作会议日前在北京举行，国家数据局局长刘烈宏在会上介绍，我国词元服务新业态加快发展，围绕词元生产、流通、消费的产业生态正逐步构建，以词元为表征的新经济形态加快培育成型，适合词元调用的新型数据产品不断涌现。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "新华财经",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122709/05A42ABB29992BE7.html",
+      "out_article_url": null,
+      "in_article_title": "我国日均词元调用量超1200万亿",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46778280,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074639",
+      "published_at": "2026-12-27T01:30:43.345Z",
+      "published_at_ms": 1798335043345,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月27日，黑龙江哈尔滨拉林鸡蛋价格下跌0.10元/斤，30斤筐装褐壳大码主流到户价3.70元/斤。货源正常，走货正常，蛋价下跌。",
+      "content_html": "12月27日，黑龙江哈尔滨拉林鸡蛋价格下跌0.10元/斤，30斤筐装褐壳大码主流到户价3.70元/斤。货源正常，走货正常，蛋价下跌。",
+      "raw_content": "12月27日，黑龙江哈尔滨拉林鸡蛋价格下跌0.10元/斤，30斤筐装褐壳大码主流到户价3.70元/斤。货源正常，走货正常，蛋价下跌。",
+      "category": {
+        "id": 5,
+        "name": "5"
       },
       "section": {
         "id": 7,
@@ -1298,80 +1132,42 @@
       },
       "products": [
         {
-          "id": "03061402",
-          "name": "其它废料",
+          "id": "07120301",
+          "name": "鸡蛋",
           "source": "relationBreed"
-        },
-        {
-          "id": "槽钢",
-          "name": "槽钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "角钢",
-          "name": "角钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "冲子",
-          "name": "冲子",
-          "source": "breedTag"
-        },
-        {
-          "id": "再生金属",
-          "name": "再生金属",
-          "source": "breedTag"
-        },
-        {
-          "id": "冷轧料",
-          "name": "冷轧料",
-          "source": "breedTag"
-        },
-        {
-          "id": "废工角槽钢",
-          "name": "废工角槽钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢板料",
-          "name": "钢板料",
-          "source": "breedTag"
-        },
-        {
-          "id": "合金废钢",
-          "name": "合金废钢",
-          "source": "breedTag"
         }
       ],
       "regions": [
         {
-          "id": "01010305",
-          "name": "常州"
+          "id": "010503",
+          "name": "黑龙江"
         }
       ],
-      "source_name": "我的钢铁网",
-      "source_url": "https://feigang.mysteel.com/a/26122609/ECA4E046C6041C22.html",
-      "in_article_url": "https://feigang.mysteel.com/a/26122609/ECA4E046C6041C22.html",
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//ncp.mysteel.com/a/26122709/DA1B7C7F6DFB7644.html",
       "out_article_url": null,
-      "in_article_title": "26日常州埃亨冶金炉料废钢采购价格调整信息",
+      "in_article_title": "Mysteel：黑龙江拉林鸡蛋价格下跌",
       "out_article_title": null,
-      "source_link_status": "article_link",
+      "source_link_status": "no_link",
       "data_source": 1,
-      "publisher_id": 220087,
-      "relation_id": 46778094,
+      "publisher_id": 219287,
+      "relation_id": 46778279,
       "ai_flag": 0,
-      "platform_product_line": "cold-rolled",
-      "mapping_status": "mapped",
-      "quality_flags": []
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
     },
     {
-      "news_id": "5074591",
-      "published_at": "2026-12-26T01:40:06.055Z",
-      "published_at_ms": 1798249206055,
+      "news_id": "5074638",
+      "published_at": "2026-12-27T01:00:23.248Z",
+      "published_at_ms": 1798333223248,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月26日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3070元/吨，含税出厂。（元/吨）",
-      "content_html": "12月26日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3070元/吨，含税出厂。（元/吨）",
-      "raw_content": "12月26日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3070元/吨，含税出厂。（元/吨）",
+      "content_text": "12月27日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3070元/吨，含税出厂。（元/吨）",
+      "content_html": "12月27日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3070元/吨，含税出厂。（元/吨）",
+      "raw_content": "12月27日唐山主流145热轧带钢钢厂早盘价格较昨稳，现2.5*145报价3070元/吨，含税出厂。（元/吨）",
       "category": {
         "id": 2,
         "name": "2"
@@ -1406,8 +1202,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 222636,
-      "relation_id": 7839135,
+      "publisher_id": 225930,
+      "relation_id": 7839164,
       "ai_flag": 0,
       "platform_product_line": "hot-rolled",
       "mapping_status": "mapped",
@@ -1416,71 +1212,13 @@
       ]
     },
     {
-      "news_id": "5074590",
-      "published_at": "2026-12-26T01:30:00.000Z",
-      "published_at_ms": 1798248600000,
+      "news_id": "5074637",
+      "published_at": "2026-12-27T01:00:02.098Z",
+      "published_at_ms": 1798333202098,
       "timezone": "Asia/Shanghai",
-      "content_text": "2026年无缝管供需双弱，价格阴跌。虽出口微增但中东市场失速，去库源于钢厂主动压产。展望2027年，市场将延续低位震荡，修复聚焦产品结构：低端普管出清，高端油套管、合金锅炉管等率先企稳，行业转机在于结构调整而非总量回升。",
-      "content_html": "2026年无缝管供需双弱，价格阴跌。虽出口微增但中东市场失速，去库源于钢厂主动压产。展望2027年，市场将延续低位震荡，修复聚焦产品结构：低端普管出清，高端油套管、合金锅炉管等率先企稳，行业转机在于结构调整而非总量回升。",
-      "raw_content": "2026年无缝管供需双弱，价格阴跌。虽出口微增但中东市场失速，去库源于钢厂主动压产。展望2027年，市场将延续低位震荡，修复聚焦产品结构：低端普管出清，高端油套管、合金锅炉管等率先企稳，行业转机在于结构调整而非总量回升。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 6,
-        "name": "6"
-      },
-      "products": [
-        {
-          "id": "01010901",
-          "name": "无缝管",
-          "source": "relationBreed"
-        },
-        {
-          "id": "石油管",
-          "name": "石油管",
-          "source": "breedTag"
-        },
-        {
-          "id": "锅炉管",
-          "name": "锅炉管",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01",
-          "name": "国内"
-        },
-        {
-          "id": "0101",
-          "name": "华东"
-        }
-      ],
-      "source_name": "我的钢铁网(Mysteel)",
-      "source_url": "http://gc.mysteel.com/a/26122517/5AA65CA55BBFD5FA.html",
-      "in_article_url": "http://gc.mysteel.com/a/26122517/5AA65CA55BBFD5FA.html",
-      "out_article_url": null,
-      "in_article_title": "Mysteel：供需双弱的无缝管，2027靠什么翻身？",
-      "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 215885,
-      "relation_id": 46777677,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": []
-    },
-    {
-      "news_id": "5074589",
-      "published_at": "2026-12-26T01:20:58.484Z",
-      "published_at_ms": 1798248058484,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日唐山角钢主流市场价格部分上调10，5#3110-3160，6.3-10#3160，11-12.5#3200，14-20#3200。（元/吨）",
-      "content_html": "12月26日唐山角钢主流市场价格部分上调10，5#3110-3160，6.3-10#3160，11-12.5#3200，14-20#3200。（元/吨）",
-      "raw_content": "12月26日唐山角钢主流市场价格部分上调10，5#3110-3160，6.3-10#3160，11-12.5#3200，14-20#3200。（元/吨）",
+      "content_text": "12月27日唐山角钢主流市场价格部分下跌10，5#3100-3160，6.3-10#3160，11-12.5#3200，14-20#3200。（元/吨）",
+      "content_html": "12月27日唐山角钢主流市场价格部分下跌10，5#3100-3160，6.3-10#3160，11-12.5#3200，14-20#3200。（元/吨）",
+      "raw_content": "12月27日唐山角钢主流市场价格部分下跌10，5#3100-3160，6.3-10#3160，11-12.5#3200，14-20#3200。（元/吨）",
       "category": {
         "id": 2,
         "name": "2"
@@ -1515,8 +1253,8 @@
       "out_article_title": null,
       "source_link_status": "no_link",
       "data_source": 2,
-      "publisher_id": 222636,
-      "relation_id": 7839134,
+      "publisher_id": 225930,
+      "relation_id": 7839163,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
@@ -1525,59 +1263,95 @@
       ]
     },
     {
-      "news_id": "5074588",
-      "published_at": "2026-12-26T01:13:02.933Z",
-      "published_at_ms": 1798247582933,
+      "news_id": "5074636",
+      "published_at": "2026-12-27T01:00:00.000Z",
+      "published_at_ms": 1798333200000,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月26日，黑龙江哈尔滨拉林鸡蛋价格走稳，30斤筐装褐壳大码主流到户价3.80元/斤。货源正常，走货正常，蛋价稳定。",
-      "content_html": "12月26日，黑龙江哈尔滨拉林鸡蛋价格走稳，30斤筐装褐壳大码主流到户价3.80元/斤。货源正常，走货正常，蛋价稳定。",
-      "raw_content": "12月26日，黑龙江哈尔滨拉林鸡蛋价格走稳，30斤筐装褐壳大码主流到户价3.80元/斤。货源正常，走货正常，蛋价稳定。",
+      "content_text": "本周螺纹钢均价微跌，产量四连降但需求下滑更快，社库由降转增确认累库拐点。受冬储意愿偏弱及淡季需求加速下行影响，低产与成本支撑限制跌幅，预计下周钢价低位震荡运行。",
+      "content_html": "本周螺纹钢均价微跌，产量四连降但需求下滑更快，社库由降转增确认累库拐点。受冬储意愿偏弱及淡季需求加速下行影响，低产与成本支撑限制跌幅，预计下周钢价低位震荡运行。",
+      "raw_content": "本周螺纹钢均价微跌，产量四连降但需求下滑更快，社库由降转增确认累库拐点。受冬储意愿偏弱及淡季需求加速下行影响，低产与成本支撑限制跌幅，预计下周钢价低位震荡运行。",
       "category": {
-        "id": 5,
-        "name": "5"
+        "id": 2,
+        "name": "2"
       },
       "section": {
-        "id": 7,
-        "name": "7"
+        "id": 6,
+        "name": "6"
       },
       "products": [
         {
-          "id": "07120301",
-          "name": "鸡蛋",
+          "id": "01010101",
+          "name": "螺纹钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "01010102",
+          "name": "线材",
+          "source": "relationBreed"
+        },
+        {
+          "id": "01010103",
+          "name": "盘螺",
           "source": "relationBreed"
         }
       ],
       "regions": [
         {
-          "id": "010503",
-          "name": "黑龙江"
+          "id": "0106",
+          "name": "西南"
+        },
+        {
+          "id": "010601",
+          "name": "重庆"
+        },
+        {
+          "id": "010602",
+          "name": "四川"
+        },
+        {
+          "id": "01060201",
+          "name": "成都"
+        },
+        {
+          "id": "010603",
+          "name": "贵州"
+        },
+        {
+          "id": "01060301",
+          "name": "贵阳"
+        },
+        {
+          "id": "010604",
+          "name": "云南"
+        },
+        {
+          "id": "01060401",
+          "name": "昆明"
         }
       ],
       "source_name": "我的钢铁网(Mysteel)",
-      "source_url": null,
-      "in_article_url": "//ncp.mysteel.com/a/26122609/3BC6922ACC7E50F2.html",
+      "source_url": "http://gc.mysteel.com/a/26122614/23544EB6A1450F2B.html",
+      "in_article_url": "http://gc.mysteel.com/a/26122614/23544EB6A1450F2B.html",
       "out_article_url": null,
-      "in_article_title": "Mysteel：黑龙江拉林鸡蛋价格走稳",
+      "in_article_title": "Mysteel全国钢市周度洞察：冬储意愿偏弱 需求加快下行 产库与成本支撑中市场压力有限 预计下周价格或低位震荡运行（12.21-12.25）",
       "out_article_title": null,
-      "source_link_status": "no_link",
+      "source_link_status": "article_link",
       "data_source": 1,
-      "publisher_id": 219287,
-      "relation_id": 46778062,
+      "publisher_id": 227419,
+      "relation_id": 46778217,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
+      "quality_flags": []
     },
     {
-      "news_id": "5074587",
-      "published_at": "2026-12-26T01:09:44.786Z",
-      "published_at_ms": 1798247384786,
+      "news_id": "5074635",
+      "published_at": "2026-12-27T00:59:12.065Z",
+      "published_at_ms": 1798333152065,
       "timezone": "Asia/Shanghai",
-      "content_text": "26日陶庄13号码头大量收购，脚手架钢管1960，工角槽钢2010，白矽钢片2010，含税价更高，业务联系电话，15306464402赵，15366805693季，卸货电话:13616738087于。",
-      "content_html": "26日陶庄13号码头大量收购，脚手架钢管1960，工角槽钢2010，白矽钢片2010，含税价更高，业务联系电话，15306464402赵，15366805693季，卸货电话:13616738087于。",
-      "raw_content": "26日陶庄13号码头大量收购，脚手架钢管1960，工角槽钢2010，白矽钢片2010，含税价更高，业务联系电话，15306464402赵，15366805693季，卸货电话:13616738087于。",
+      "content_text": "12月27日唐山工字钢主流市场价格持稳， 10-12#3170，14-22#3150，25#3180。(元/吨)",
+      "content_html": "12月27日唐山工字钢主流市场价格持稳， 10-12#3170，14-22#3150，25#3180。(元/吨)",
+      "raw_content": "12月27日唐山工字钢主流市场价格持稳， 10-12#3170，14-22#3150，25#3180。(元/吨)",
       "category": {
         "id": 2,
         "name": "2"
@@ -1588,40 +1362,138 @@
       },
       "products": [
         {
-          "id": "脚手架管",
-          "name": "脚手架管",
-          "source": "breedTag"
+          "id": "010107",
+          "name": "型钢",
+          "source": "relationBreed"
         },
         {
-          "id": "工角槽",
-          "name": "工角槽",
+          "id": "工字钢",
+          "name": "工字钢",
           "source": "breedTag"
         }
       ],
-      "regions": [],
-      "source_name": "我的钢铁网",
-      "source_url": "https://feigang.mysteel.com/a/26122609/AB08926617342B0B.html",
-      "in_article_url": "https://feigang.mysteel.com/a/26122609/AB08926617342B0B.html",
+      "regions": [
+        {
+          "id": "010403",
+          "name": "河北"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
       "out_article_url": null,
-      "in_article_title": "26日陶庄13号码头废钢采购价格调整信息",
+      "in_article_title": null,
       "out_article_title": null,
-      "source_link_status": "article_link",
-      "data_source": 1,
-      "publisher_id": 215447,
-      "relation_id": 46778058,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 225930,
+      "relation_id": 7839162,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
-      "quality_flags": []
+      "quality_flags": [
+        "source_link_missing"
+      ]
     },
     {
-      "news_id": "5074586",
-      "published_at": "2026-12-26T00:40:53.357Z",
-      "published_at_ms": 1798245653357,
+      "news_id": "5074634",
+      "published_at": "2026-12-27T00:46:39.228Z",
+      "published_at_ms": 1798332399228,
       "timezone": "Asia/Shanghai",
-      "content_text": "12月26日统计华东主导钢企废钢到货昨卸8380吨，较前一日减少5.52%，今统计到船25条，大小车63车。",
-      "content_html": "12月26日统计华东主导钢企废钢到货昨卸8380吨，较前一日减少5.52%，今统计到船25条，大小车63车。",
-      "raw_content": "12月26日统计华东主导钢企废钢到货昨卸8380吨，较前一日减少5.52%，今统计到船25条，大小车63车。",
+      "content_text": "12月27日金鼎钢铁废钢涨20，具体以厂家价格表为准。接货人:李亚朋15133029999。",
+      "content_html": "12月27日金鼎钢铁废钢涨20，具体以厂家价格表为准。接货人:李亚朋15133029999。",
+      "raw_content": "12月27日金鼎钢铁废钢涨20，具体以厂家价格表为准。接货人:李亚朋15133029999。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "030604",
+          "name": "普碳废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "废钢",
+          "name": "废钢",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040304",
+          "name": "邯郸"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221086,
+      "relation_id": 7839160,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074633",
+      "published_at": "2026-12-27T00:43:51.693Z",
+      "published_at_ms": 1798332231693,
+      "timezone": "Asia/Shanghai",
+      "content_text": "SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上一代HBM4，性能和能效均实现全面提升。",
+      "content_html": "SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上一代HBM4，性能和能效均实现全面提升。",
+      "raw_content": "SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上一代HBM4，性能和能效均实现全面提升。",
+      "category": {
+        "id": 18,
+        "name": "18"
+      },
+      "section": {
+        "id": 8,
+        "name": "8"
+      },
+      "products": [],
+      "regions": [],
+      "source_name": "财联社",
+      "source_url": null,
+      "in_article_url": "//news.mysteel.com/a/26122708/955E63DE3E9A40D1.html",
+      "out_article_url": null,
+      "in_article_title": "SK海力士宣布完成HBM4E的研发并提前启动量产",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 220399,
+      "relation_id": 46778248,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "unmapped",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5074632",
+      "published_at": "2026-12-27T00:34:09.931Z",
+      "published_at_ms": 1798331649931,
+      "timezone": "Asia/Shanghai",
+      "content_text": "12月27日统计华东主导钢企废钢到货昨卸8519吨，较前一日增加1.66%，今统计到船22条，大小车53车。",
+      "content_html": "12月27日统计华东主导钢企废钢到货昨卸8519吨，较前一日增加1.66%，今统计到船22条，大小车53车。",
+      "raw_content": "12月27日统计华东主导钢企废钢到货昨卸8519吨，较前一日增加1.66%，今统计到船22条，大小车53车。",
       "category": {
         "id": 2,
         "name": "2"
@@ -1657,233 +1529,10 @@
       "source_link_status": "no_link",
       "data_source": 2,
       "publisher_id": 220087,
-      "relation_id": 7839132,
+      "relation_id": 7839159,
       "ai_flag": 0,
       "platform_product_line": null,
       "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074585",
-      "published_at": "2026-12-26T00:35:31.960Z",
-      "published_at_ms": 1798245331960,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日，山东济宁泗水、汶上、梁山褐壳鸡蛋价格持稳。主流到户价4.00元/斤，市场货源稳定，走货正常，蛋价整体企稳。",
-      "content_html": "12月26日，山东济宁泗水、汶上、梁山褐壳鸡蛋价格持稳。主流到户价4.00元/斤，市场货源稳定，走货正常，蛋价整体企稳。",
-      "raw_content": "12月26日，山东济宁泗水、汶上、梁山褐壳鸡蛋价格持稳。主流到户价4.00元/斤，市场货源稳定，走货正常，蛋价整体企稳。",
-      "category": {
-        "id": 5,
-        "name": "5"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "07120301",
-          "name": "鸡蛋",
-          "source": "relationBreed"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010102",
-          "name": "山东"
-        }
-      ],
-      "source_name": "我的钢铁网(Mysteel)",
-      "source_url": null,
-      "in_article_url": "//ncp.mysteel.com/a/26122608/8689F25D1304F8BB.html",
-      "out_article_url": null,
-      "in_article_title": "Mysteel：山东济宁泗水、汶上、梁山鸡蛋价格稳",
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 1,
-      "publisher_id": 221001,
-      "relation_id": 46778042,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074584",
-      "published_at": "2026-12-26T00:34:47.705Z",
-      "published_at_ms": 1798245287705,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日唐山工字钢主流市场价格持稳， 10-12#3170，14-22#3150，25#3180。(元/吨)",
-      "content_html": "12月26日唐山工字钢主流市场价格持稳， 10-12#3170，14-22#3150，25#3180。(元/吨)",
-      "raw_content": "12月26日唐山工字钢主流市场价格持稳， 10-12#3170，14-22#3150，25#3180。(元/吨)",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 7,
-        "name": "7"
-      },
-      "products": [
-        {
-          "id": "010107",
-          "name": "型钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "工字钢",
-          "name": "工字钢",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "010403",
-          "name": "河北"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 222636,
-      "relation_id": 7839131,
-      "ai_flag": 0,
-      "platform_product_line": null,
-      "mapping_status": "ambiguous",
-      "quality_flags": [
-        "source_link_missing"
-      ]
-    },
-    {
-      "news_id": "5074583",
-      "published_at": "2026-12-26T00:03:33.329Z",
-      "published_at_ms": 1798243413329,
-      "timezone": "Asia/Shanghai",
-      "content_text": "12月26日河源德润废钢最新价执行价，钢筋切粒2140，边角料（新钢板料）2140；直钢筋、纯钢筋头2140；料头圆钢、轨道钢、火车轮2130；碎料冲子2080；冷轧、热轧2040，；纯钢筋压块2040，优重2110；模具钢2110锻打料、马蹄铁2140；重废2070；机械生铁、高碳钢、铸钢件、生熟混装2110；厚剪2020，中剪1980，小剪、打包料1850，普刨花1940，薄剪1630不含税。",
-      "content_html": "12月26日河源德润废钢最新价执行价，钢筋切粒2140，边角料（新钢板料）2140；直钢筋、纯钢筋头2140；料头圆钢、轨道钢、火车轮2130；碎料冲子2080；冷轧、热轧2040，；纯钢筋压块2040，优重2110；模具钢2110锻打料、马蹄铁2140；重废2070；机械生铁、高碳钢、铸钢件、生熟混装2110；厚剪2020，中剪1980，小剪、打包料1850，普刨花1940，薄剪1630不含税。",
-      "raw_content": "12月26日河源德润废钢最新价执行价，钢筋切粒2140，边角料（新钢板料）2140；直钢筋、纯钢筋头2140；料头圆钢、轨道钢、火车轮2130；碎料冲子2080；冷轧、热轧2040，；纯钢筋压块2040，优重2110；模具钢2110锻打料、马蹄铁2140；重废2070；机械生铁、高碳钢、铸钢件、生熟混装2110；厚剪2020，中剪1980，小剪、打包料1850，普刨花1940，薄剪1630不含税。",
-      "category": {
-        "id": 2,
-        "name": "2"
-      },
-      "section": {
-        "id": 9,
-        "name": "9"
-      },
-      "products": [
-        {
-          "id": "0306",
-          "name": "废钢",
-          "source": "relationBreed"
-        },
-        {
-          "id": "圆钢",
-          "name": "圆钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "小废",
-          "name": "小废",
-          "source": "breedTag"
-        },
-        {
-          "id": "中废",
-          "name": "中废",
-          "source": "breedTag"
-        },
-        {
-          "id": "轨道钢",
-          "name": "轨道钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "边角料",
-          "name": "边角料",
-          "source": "breedTag"
-        },
-        {
-          "id": "冲子",
-          "name": "冲子",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢筋切粒",
-          "name": "钢筋切粒",
-          "source": "breedTag"
-        },
-        {
-          "id": "废钢刨花",
-          "name": "废钢刨花",
-          "source": "breedTag"
-        },
-        {
-          "id": "再生金属",
-          "name": "再生金属",
-          "source": "breedTag"
-        },
-        {
-          "id": "冷轧料",
-          "name": "冷轧料",
-          "source": "breedTag"
-        },
-        {
-          "id": "模具钢",
-          "name": "模具钢",
-          "source": "breedTag"
-        },
-        {
-          "id": "钢筋压块",
-          "name": "钢筋压块",
-          "source": "breedTag"
-        },
-        {
-          "id": "统废",
-          "name": "统废",
-          "source": "breedTag"
-        },
-        {
-          "id": "机械生铁",
-          "name": "机械生铁",
-          "source": "breedTag"
-        },
-        {
-          "id": "热轧板卷",
-          "name": "热轧板卷",
-          "source": "breedTag"
-        },
-        {
-          "id": "铸造废钢",
-          "name": "铸造废钢",
-          "source": "breedTag"
-        }
-      ],
-      "regions": [
-        {
-          "id": "01020112",
-          "name": "河源"
-        }
-      ],
-      "source_name": null,
-      "source_url": null,
-      "in_article_url": null,
-      "out_article_url": null,
-      "in_article_title": null,
-      "out_article_title": null,
-      "source_link_status": "no_link",
-      "data_source": 2,
-      "publisher_id": 221419,
-      "relation_id": 7839130,
-      "ai_flag": 0,
-      "platform_product_line": "hot-rolled",
-      "mapping_status": "mapped",
       "quality_flags": [
         "source_link_missing"
       ]
@@ -1891,12 +1540,12 @@
   ],
   "quality": {
     "raw_count": 100,
-    "accepted_count": 35,
-    "rejected_count": 65,
+    "accepted_count": 31,
+    "rejected_count": 69,
     "deduped_count": 0,
-    "missing_source_link_count": 22,
-    "missing_product_count": 8,
-    "malformed_content_count": 65,
+    "missing_source_link_count": 30,
+    "missing_product_count": 13,
+    "malformed_content_count": 69,
     "duplicate_group_count": 0,
     "warnings": [
       "API 报告总量超过本次分页采集量；快照仅覆盖目标日期窗口，需按分类/地区拆分请求补全。"
