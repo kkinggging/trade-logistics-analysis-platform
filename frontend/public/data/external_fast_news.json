@@ -6,10 +6,10 @@
     "dashboard_url": "https://www.mysteel.com/fastcomment/#/",
     "api_url": "https://openapi.mysteel.com/without_sign/newsflash/flashnews/query_by_tags.htm",
     "taxonomy_url": "https://a.mysteelcdn.com/common/publish/newsflash/newsflash_column.json",
-    "captured_at": "2027-01-02T05:55:25.262Z",
+    "captured_at": "2027-01-02T07:40:08.595Z",
     "coverage_start": "2027-01-02",
     "coverage_end": "2027-01-02",
-    "latest_published_at": "2027-01-02T05:04:46.716Z",
+    "latest_published_at": "2027-01-02T06:25:36.623Z",
     "timezone": "Asia/Shanghai",
     "fetch_mode": "api",
     "request_params": {
@@ -23,17 +23,17 @@
         ]
       ]
     },
-    "raw_sha256": "356a4eb3ca0d345d4ead025ebdcceb4400b729972857c8ceae30a0d242595715",
+    "raw_sha256": "b669554575bafedb2b4517b8b758b94cbb1a8c5b6b83abdd416e46d5ce533e78",
     "taxonomy_sha256": "c98f5bfdacde3401c98ea8f43bac3ca63d35b569f6aad3e1fff2f39b58a0dbf3",
     "response_sha256": [
-      "09e25cf07fbc9cf4887facb6267d1677a375b4f7475eece9f4e2feb567f28af3"
+      "6510aeaa4448e00db9240148b79a836cb6c682c07918547df2d5de1e2d3d859f"
     ],
     "page_count": 1,
     "reported_total": 10000,
     "truncation_detected": true,
     "watermark": {
-      "publisher_time_ms": 1798866286716,
-      "id": "5086806"
+      "publisher_time_ms": 1798871136623,
+      "id": "5086809"
     },
     "retry": {
       "attempts": 3,
@@ -43,6 +43,224 @@
     }
   },
   "items": [
+    {
+      "news_id": "5086809",
+      "published_at": "2027-01-02T06:25:36.623Z",
+      "published_at_ms": 1798871136623,
+      "timezone": "Asia/Shanghai",
+      "content_text": "1月2日元宝山最新价格 -钢筋压块 6mm 2145元 -花铁压块 6mm 2188元 -花铁压块 4mm2154元 -废钢压块 3mm 2089元 -重废压块 5mm 2103元 -模板压块5.75mm 2128元 -优质压块 6mm 2128元 -拆厂料 3-6mm 2103元，接货人:李亚朋15133029999。",
+      "content_html": "1月2日元宝山最新价格\n-钢筋压块    6mm   2145元\n-花铁压块    6mm   2188元\n-花铁压块    4mm2154元\n-废钢压块   3mm    2089元\n-重废压块     5mm  2103元\n-模板压块5.75mm  2128元\n-优质压块   6mm    2128元\n-拆厂料     3-6mm   2103元，接货人:李亚朋15133029999。",
+      "raw_content": "1月2日元宝山最新价格\n-钢筋压块    6mm   2145元\n-花铁压块    6mm   2188元\n-花铁压块    4mm2154元\n-废钢压块   3mm    2089元\n-重废压块     5mm  2103元\n-模板压块5.75mm  2128元\n-优质压块   6mm    2128元\n-拆厂料     3-6mm   2103元，接货人:李亚朋15133029999。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "模板",
+          "name": "模板",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040304",
+          "name": "邯郸"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221086,
+      "relation_id": 7851900,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5086808",
+      "published_at": "2027-01-02T06:25:01.174Z",
+      "published_at_ms": 1798871101174,
+      "timezone": "Asia/Shanghai",
+      "content_text": "1月2日普阳钢厂最新价格，税率上调 -钢筋压块 6mm 2145元 -花铁压块 6mm 2188元 -废钢压块 3mm 2069元 -重废压块 5mm 2103元 -模板压块5.75mm 2128元 -钢板下角料15mm 2238元 -钢板下脚料 10mm 2195元 -管 头 10mm 2225元，接货人:李亚朋15133029999。",
+      "content_html": "1月2日普阳钢厂最新价格，税率上调\n-钢筋压块    6mm   2145元\n-花铁压块    6mm   2188元\n-废钢压块   3mm    2069元\n-重废压块     5mm  2103元\n-模板压块5.75mm  2128元\n-钢板下角料15mm  2238元\n-钢板下脚料 10mm 2195元\n-管 头   10mm 2225元，接货人:李亚朋15133029999。",
+      "raw_content": "1月2日普阳钢厂最新价格，税率上调\n-钢筋压块    6mm   2145元\n-花铁压块    6mm   2188元\n-废钢压块   3mm    2069元\n-重废压块     5mm  2103元\n-模板压块5.75mm  2128元\n-钢板下角料15mm  2238元\n-钢板下脚料 10mm 2195元\n-管 头   10mm 2225元，接货人:李亚朋15133029999。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 9,
+        "name": "9"
+      },
+      "products": [
+        {
+          "id": "0306",
+          "name": "废钢",
+          "source": "relationBreed"
+        },
+        {
+          "id": "钢筋压块",
+          "name": "钢筋压块",
+          "source": "breedTag"
+        },
+        {
+          "id": "再生金属",
+          "name": "再生金属",
+          "source": "breedTag"
+        }
+      ],
+      "regions": [
+        {
+          "id": "01040304",
+          "name": "邯郸"
+        }
+      ],
+      "source_name": null,
+      "source_url": null,
+      "in_article_url": null,
+      "out_article_url": null,
+      "in_article_title": null,
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 2,
+      "publisher_id": 221086,
+      "relation_id": 7851899,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
+    {
+      "news_id": "5086807",
+      "published_at": "2027-01-02T06:09:59.029Z",
+      "published_at_ms": 1798870199029,
+      "timezone": "Asia/Shanghai",
+      "content_text": "1月份建筑钢材市场价格或继续探底，核心变化是减产空间收窄、累库压力显性化。上旬成本端和低产量仍有阶段性托底，但需求走弱仍是市场核心矛盾，价格弱势小幅下行为主；中下旬累库显性化、冬储博弈升温，但市场已经进入低成交状态，市场将逐步进入休市状态。",
+      "content_html": "1月份建筑钢材市场价格或继续探底，核心变化是减产空间收窄、累库压力显性化。上旬成本端和低产量仍有阶段性托底，但需求走弱仍是市场核心矛盾，价格弱势小幅下行为主；中下旬累库显性化、冬储博弈升温，但市场已经进入低成交状态，市场将逐步进入休市状态。",
+      "raw_content": "1月份建筑钢材市场价格或继续探底，核心变化是减产空间收窄、累库压力显性化。上旬成本端和低产量仍有阶段性托底，但需求走弱仍是市场核心矛盾，价格弱势小幅下行为主；中下旬累库显性化、冬储博弈升温，但市场已经进入低成交状态，市场将逐步进入休市状态。",
+      "category": {
+        "id": 2,
+        "name": "2"
+      },
+      "section": {
+        "id": 6,
+        "name": "6"
+      },
+      "products": [
+        {
+          "id": "010101",
+          "name": "建筑钢材",
+          "source": "relationBreed"
+        }
+      ],
+      "regions": [
+        {
+          "id": "010101",
+          "name": "上海"
+        },
+        {
+          "id": "010102",
+          "name": "山东"
+        },
+        {
+          "id": "01010201",
+          "name": "济南"
+        },
+        {
+          "id": "010103",
+          "name": "江苏"
+        },
+        {
+          "id": "01010304",
+          "name": "南京"
+        },
+        {
+          "id": "010104",
+          "name": "浙江"
+        },
+        {
+          "id": "01010401",
+          "name": "杭州"
+        },
+        {
+          "id": "010107",
+          "name": "安徽"
+        },
+        {
+          "id": "01010701",
+          "name": "合肥"
+        },
+        {
+          "id": "010201",
+          "name": "广东"
+        },
+        {
+          "id": "01020101",
+          "name": "广州"
+        },
+        {
+          "id": "010302",
+          "name": "湖北"
+        },
+        {
+          "id": "010401",
+          "name": "北京"
+        },
+        {
+          "id": "010501",
+          "name": "辽宁"
+        },
+        {
+          "id": "010602",
+          "name": "四川"
+        },
+        {
+          "id": "010701",
+          "name": "陕西"
+        }
+      ],
+      "source_name": "我的钢铁网(Mysteel)",
+      "source_url": null,
+      "in_article_url": "//gc.mysteel.com/a/27010214/C84CFA6929823916.html",
+      "out_article_url": null,
+      "in_article_title": "Mysteel月报：1月份低供给与低库存对对价格形成底部支撑",
+      "out_article_title": null,
+      "source_link_status": "no_link",
+      "data_source": 1,
+      "publisher_id": 205939,
+      "relation_id": 46823560,
+      "ai_flag": 0,
+      "platform_product_line": null,
+      "mapping_status": "ambiguous",
+      "quality_flags": [
+        "source_link_missing"
+      ]
+    },
     {
       "news_id": "5086806",
       "published_at": "2027-01-02T05:04:46.716Z",
@@ -1452,12 +1670,12 @@
   ],
   "quality": {
     "raw_count": 100,
-    "accepted_count": 27,
-    "rejected_count": 73,
+    "accepted_count": 30,
+    "rejected_count": 70,
     "deduped_count": 0,
-    "missing_source_link_count": 21,
+    "missing_source_link_count": 24,
     "missing_product_count": 4,
-    "malformed_content_count": 73,
+    "malformed_content_count": 70,
     "duplicate_group_count": 0,
     "warnings": [
       "API 报告总量超过本次分页采集量；快照仅覆盖目标日期窗口，需按分类/地区拆分请求补全。"
